@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevPortfolio | ვებ-დეველოპერის სტუდია</title>
+  <link rel="stylesheet" href="https://cdn.web-fonts.ge/fonts/bpg-nino-mtavruli-bold/css/bpg-nino-mtavruli-bold.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      background-color: #f4f1ea;
+      /* წერტილოვანი გრაფიკული ბადე ფონზე */
+      background-image: radial-gradient(#000000 1px, transparent 1px);
+      background-size: 24px 24px;
+      color: #111111;
+      font-family: 'Noto Sans Georgian', sans-serif;
+      line-height: 1.6;
+    }
+
+    /* ნავიგაცია */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 8%;
+      background-color: #ffde59; /* მზიანი ყვითელი პანელი */
+      border-bottom: 3px solid #000000;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .logo {
+      font-family: 'BPG Nino Mtavruli Bold', sans-serif;
+      font-size: 24px;
+      background-color: #ffffff;
+      padding: 6px 16px;
+      border: 3px solid #000000;
+      box-shadow: 4px 4px 0px #000000;
+    }
+    nav a {
+      color: #000000;
+      text-decoration: none;
+      margin-left: 22px;
+      font-weight: 800;
+      font-size: 15px;
+      padding: 6px 12px;
+      border: 2px solid transparent;
+      transition: all 0.15s ease;
+    }
+    nav a:hover {
+      background-color: #ffffff;
+      border: 2px solid #000000;
+      box-shadow: 3px 3px 0px #000000;
+    }
+
+    /* მთავარი ბანერი */
+    .hero {
+      padding: 80px 8%;
+      display: flex;
+      justify-content: center;
+    }
+    .hero-box {
+      background-color: #ffffff;
+      border: 3px solid #000000;
+      box-shadow: 10px 10px 0px #000000;
+      padding: 55px 45px;
+      max-width: 850px;
+      width: 100%;
+    }
+    .badge {
+      display: inline-block;
+      background-color: #c4b5fd; /* იასამნისფერი ბეიჯი */
+      border: 2px solid #000000;
+      padding: 4px 14px;
+      font-weight: 800;
+      font-size: 13px;
+      margin-bottom: 20px;
+      box-shadow: 3px 3px 0px #000000;
+    }
+    .hero h1 {
+      font-family: 'BPG Nino Mtavruli Bold', sans-serif;
+      font-size: 46px;
+      line-height: 1.25;
+      margin-bottom: 20px;
+      color: #000000;
+    }
+    .highlight-word {
+      background-color: #6ee7b7; /* პიტნისფერი მწვანე */
+      padding: 0 10px;
+      border: 2px solid #000000;
+      display: inline-block;
+      transform: rotate(-1deg);
+    }
+    .hero p {
+      font-size: 18px;
+      color: #222222;
+      max-width: 600px;
+      margin-bottom: 35px;
+    }
+    .btn-brutal {
+      display: inline-block;
+      background-color: #ff90e8; /* კაშკაშა ვარდისფერი ღილაკი */
+      color: #000000;
+      border: 3px solid #000000;
+      padding: 15px 35px;
+      font-size: 16px;
+      font-weight: 800;
+      text-decoration: none;
+      box-shadow: 6px 6px 0px #000000;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .btn-brutal:hover {
+      transform: translate(-3px, -3px);
+      box-shadow: 9px 9px 0px #000000;
+    }
+    .btn-brutal:active {
+      transform: translate(3px, 3px);
+      box-shadow: 2px 2px 0px #000000;
+    }
+
+    /* სექციები */
+    section {
+      padding: 60px 8%;
+    }
+    .section-title {
+      font-family: 'BPG Nino Mtavruli Bold', sans-serif;
+      font-size: 32px;
+      background-color: #ffffff;
+      border: 3px solid #000000;
+      box-shadow: 5px 5px 0px #000000;
+      padding: 10px 24px;
+      display: inline-block;
+      margin-bottom: 40px;
+    }
+
+    /* სერვისების ბარათები */
+    .cards {
+      display: flex;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+    .card {
+      background-color: #6ee7b7; /* პიტნისფერი */
+      border: 3px solid #000000;
+      box-shadow: 7px 7px 0px #000000;
+      padding: 32px 28px;
+      width: 300px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card:nth-child(2) {
+      background-color: #c4b5fd; /* იასამნისფერი */
+    }
+    .card:nth-child(3) {
+      background-color: #fde047; /* ყვითელი */
+    }
+    .card:hover {
+      transform: translate(-4px, -4px);
+      box-shadow: 11px 11px 0px #000000;
+    }
+    .card h3 {
+      font-family: 'BPG Nino Mtavruli Bold', sans-serif;
+      font-size: 22px;
+      margin-bottom: 12px;
+      color: #000000;
+    }
+    .card p {
+      font-size: 15px;
+      color: #111111;
+    }
+
+    /* ნამუშევრები (Portfolio) */
+    .project-card {
+      background-color: #ffffff;
+      border: 3px solid #000000;
+      box-shadow: 8px 8px 0px #000000;
+      padding: 35px;
+      max-width: 460px;
+      transition: transform 0.2s ease;
+    }
+    .project-card:hover {
+      transform: translate(-3px, -3px);
+      box-shadow: 11px 11px 0px #000000;
+    }
+    .project-tag {
+      display: inline-block;
+      background-color: #ffde59;
+      border: 2px solid #000000;
+      padding: 3px 12px;
+      font-size: 12px;
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+    .project-card h3 {
+      font-family: 'BPG Nino Mtavruli Bold', sans-serif;
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+    .project-card p {
+      font-size: 15px;
+      color: #333333;
+      margin-bottom: 22px;
+    }
+    .project-link {
+      display: inline-block;
+      background-color: #000000;
+      color: #ffffff;
+      padding: 10px 22px;
+      font-weight: 800;
+      text-decoration: none;
+      border: 2px solid #000000;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    .project-link:hover {
+      background-color: #6ee7b7;
+      color: #000000;
+    }
+
+    /* ფასის კალკულატორი */
+    .calc-box {
+      background-color: #93c5fd; /* ნათელი ცისფერი */
+      border: 3px solid #000000;
+      box-shadow: 8px 8px 0px #000000;
+      padding: 38px;
+      max-width: 480px;
+    }
+    .calc-box p {
+      font-size: 15px;
+      margin-bottom: 18px;
+      color: #000000;
+    }
+    .calc-box input {
+      width: 100%;
+      padding: 14px 16px;
+      margin-bottom: 18px;
+      background-color: #ffffff;
+      border: 3px solid #000000;
+      box-shadow: 4px 4px 0px #000000;
+      font-size: 16px;
+      font-weight: 600;
+      font-family: 'Noto Sans Georgian', sans-serif;
+      outline: none;
+    }
+    .calc-box button {
+      width: 100%;
+      background-color: #ffde59;
+      color: #000000;
+      border: 3px solid #000000;
+      box-shadow: 5px 5px 0px #000000;
+      padding: 14px;
+      font-size: 16px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .calc-box button:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 7px 7px 0px #000000;
+    }
+    #pasuxi {
+      margin-top: 20px;
+      font-weight: 800;
+      font-size: 16px;
+      background-color: #ffffff;
+      padding: 10px 14px;
+      border: 2px solid #000000;
+      display: none; /* გამოჩნდება დათვლის შემდეგ */
+    }
+
+    /* ქვედა პანელი */
+    footer {
+      background-color: #000000;
+      color: #ffffff;
+      text-align: center;
+      padding: 30px 20px;
+      font-weight: 600;
+      font-size: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">DEV // PORTFOLIO</div>
+    <nav>
+      <a href="#services">სერვისები</a>
+      <a href="#projects">ნამუშევრები</a>
+      <a href="#calculator">ფასის დათვლა</a>
+      <a href="#contact">კონტაქტი</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div class="hero-box">
+      <div class="badge">✦ WEB DESIGN &amp; DEVELOPMENT</div>
+      <h1>ვქმნი თანამედროვე <span class="highlight-word">ვებსაიტებს</span> თქვენი ბიზნესისთვის</h1>
+      <p>სწრაფი, გამორჩეული ვიზუალისა და ყველა მოწყობილობაზე მორგებული ვებგვერდები, რომლებიც კლიენტებს პირველივე წამიდან ამახსოვრდებათ.</p>
+      <a href="#calculator" class="btn-brutal">გამოთვალე საიტის ფასი →</a>
+    </div>
+  </div>
+
+  <section id="services">
+    <h2 class="section-title">რას გთავაზობთ</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>01. სავიზიტო საიტი</h3>
+        <p>ერთგვერდიანი ეფექტური საიტი (Landing Page) თქვენი სერვისის ან პროდუქტის სწრაფად გასაყიდად.</p>
+      </div>
+      <div class="card">
+        <h3>02. ბიზნეს ვებსაიტი</h3>
+        <p>მრავალგვერდიანი საიტი კომპანიებისთვის — სერვისების აღწერით, მენიუთი და ჯავშნის სისტემით.</p>
+      </div>
+      <div class="card">
+        <h3>03. მობილური ვერსია</h3>
+        <p>ყველა საიტი იდეალურად ერგება როგორც კომპიუტერის ეკრანს, ისე სმარტფონსა და პლანშეტს.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2 class="section-title">ჩემი ნამუშევრები</h2>
+    <div class="project-card">
+      <span class="project-tag">LUXURY დიზაინი</span>
+      <h3>Aroma Reserve — ყავის სახლი</h3>
+      <p>პრემიუმ დიზაინის ვებსაიტი მენიუს კოლექციითა და მაგიდის ონლაინ დაჯავშნის ფუნქციონალით.</p>
+      <a href="https://ttmikhanashvili-ship-it.github.io/cafe/" target="_blank" class="project-link">საიტის ნახვა ↗</a>
+    </div>
+  </section>
+
+  <section id="calculator">
+    <h2 class="section-title">გამოთვალეთ საიტის ღირებულება</h2>
+    <div class="calc-box">
+      <p>1 გვერდის ფასი: <strong>100₾</strong> (5-ზე მეტ გვერდზე მოქმედებს <strong>20% ფასდაკლება</strong>)</p>
+      <input type="number" id="gverdebisRaodenoba" placeholder="შეიყვანეთ გვერდების რაოდენობა...">
+      <button onclick="gamotvale()">ფასის დათვლა</button>
+      <div id="pasuxi"></div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <p>📞 +995 555 00 00 00 &nbsp;|&nbsp; ✉ info@devportfolio.ge &nbsp;|&nbsp; 2026</p>
+  </footer>
+
+  <script>
+    function gamotvale() {
+      let raodenoba = document.getElementById("gverdebisRaodenoba").value;
+      let pasuxisAdgili = document.getElementById("pasuxi");
+      pasuxisAdgili.style.display = "block";
+
+      if (raodenoba <= 0) {
+        pasuxisAdgili.innerText = "✖ გთხოვთ, შეიყვანოთ მინიმუმ 1 გვერდი!";
+        pasuxisAdgili.style.backgroundColor = "#fecaca";
+      } else if (raodenoba > 5) {
+        let jami = (raodenoba * 100) * 0.8;
+        pasuxisAdgili.innerText = "✔ ფასდაკლებით (20%): " + jami + " ლარი!";
+        pasuxisAdgili.style.backgroundColor = "#6ee7b7";
+      } else {
+        let jami = raodenoba * 100;
+        pasuxisAdgili.innerText = "✔ სავარაუდო ფასი: " + jami + " ლარი";
+        pasuxisAdgili.style.backgroundColor = "#ffde59";
+      }
+    }
+  </script>
+
+</body>
+</html>
