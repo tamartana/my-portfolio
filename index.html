@@ -4,8 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>DevPortfolio | 3D Digital Studio</title>
-  <link rel="stylesheet" href="https://cdn.web-fonts.ge/fonts/bpg-nino-mtavruli/css/bpg-nino-mtavruli.min.css">
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@300;400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
   <style>
     * {
       margin: 0;
@@ -18,13 +17,13 @@
     body {
       background-color: #090d16;
       color: #ffffff;
-      font-family: 'Noto Sans Georgian', sans-serif;
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Georgian', sans-serif;
       line-height: 1.7;
       overflow-x: hidden;
       position: relative;
     }
 
-    /* ფონზე მცურავი 3D ფერადი სფეროები (გამჭვირვალე მინის ეფექტისთვის) */
+    /* ფონზე მცურავი 3D ფერადი სფეროები */
     .orb {
       position: fixed;
       border-radius: 50%;
@@ -62,7 +61,7 @@
       100% { transform: translate(30px, 40px) scale(1.08); }
     }
 
-    /* გამჭვირვალე ნავიგაცია */
+    /* ნავიგაცია */
     header {
       display: flex;
       justify-content: space-between;
@@ -77,23 +76,54 @@
       z-index: 100;
     }
     .logo {
-      font-family: 'BPG Nino Mtavruli', sans-serif;
-      font-size: 24px;
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Georgian', sans-serif;
+      font-weight: 800;
+      font-size: 22px;
       letter-spacing: 2px;
       background: linear-gradient(90deg, #60a5fa, #e879f9);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
+    .nav-group {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
     nav a {
-      color: rgba(255, 255, 255, 0.8);
+      color: rgba(255, 255, 255, 0.82);
       text-decoration: none;
-      margin-left: 28px;
+      margin-left: 22px;
       font-size: 15px;
-      font-weight: 500;
+      font-weight: 600;
       transition: color 0.3s ease;
     }
     nav a:hover {
       color: #60a5fa;
+    }
+
+    /* ენის გადამრთველი ღილაკები */
+    .lang-switch {
+      display: flex;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 50px;
+      padding: 3px;
+    }
+    .lang-btn {
+      background: transparent;
+      border: none;
+      color: rgba(255, 255, 255, 0.7);
+      padding: 5px 12px;
+      border-radius: 50px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+    .lang-btn.active {
+      background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+      color: #ffffff;
+      box-shadow: 0 2px 10px rgba(99, 102, 241, 0.5);
     }
 
     /* მთავარი 3D მინის ბანერი */
@@ -129,13 +159,16 @@
       padding: 6px 16px;
       border-radius: 50px;
       font-size: 13px;
+      font-weight: 600;
       letter-spacing: 1px;
       margin-bottom: 22px;
     }
     .hero h1 {
-      font-family: 'BPG Nino Mtavruli', sans-serif;
-      font-size: 46px;
-      line-height: 1.3;
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Georgian', sans-serif;
+      font-weight: 800;
+      font-size: 42px;
+      line-height: 1.28;
+      letter-spacing: -0.5px;
       margin-bottom: 20px;
       color: #ffffff;
     }
@@ -146,7 +179,8 @@
     }
     .hero p {
       font-size: 17px;
-      color: rgba(255, 255, 255, 0.75);
+      font-weight: 400;
+      color: rgba(255, 255, 255, 0.78);
       max-width: 600px;
       margin-bottom: 38px;
     }
@@ -157,7 +191,7 @@
       padding: 15px 36px;
       border-radius: 14px;
       font-size: 16px;
-      font-weight: 600;
+      font-weight: 700;
       text-decoration: none;
       border-top: 1px solid rgba(255, 255, 255, 0.45);
       box-shadow: 0 10px 25px rgba(99, 102, 241, 0.45),
@@ -169,22 +203,18 @@
       box-shadow: 0 15px 35px rgba(139, 92, 246, 0.6),
                   0 6px 0px #4338ca;
     }
-    .btn-3d:active {
-      transform: translateY(2px);
-      box-shadow: 0 4px 10px rgba(99, 102, 241, 0.4),
-                  0 1px 0px #4338ca;
-    }
 
     /* სექციები */
     section {
       padding: 60px 8%;
     }
     .section-title {
-      font-family: 'BPG Nino Mtavruli', sans-serif;
-      font-size: 32px;
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Georgian', sans-serif;
+      font-weight: 700;
+      font-size: 30px;
+      letter-spacing: -0.3px;
       margin-bottom: 40px;
       color: #ffffff;
-      letter-spacing: 1px;
     }
 
     /* 3D მინის ბარათები */
@@ -224,14 +254,15 @@
       box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
     }
     .glass-card h3 {
-      font-family: 'BPG Nino Mtavruli', sans-serif;
-      font-size: 21px;
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Georgian', sans-serif;
+      font-weight: 700;
+      font-size: 20px;
       margin-bottom: 12px;
       color: #ffffff;
     }
     .glass-card p {
-      font-size: 14px;
-      color: rgba(255, 255, 255, 0.72);
+      font-size: 14.5px;
+      color: rgba(255, 255, 255, 0.75);
     }
 
     /* ნამუშევრების 3D ბარათი */
@@ -257,15 +288,17 @@
       padding: 4px 14px;
       border-radius: 50px;
       font-size: 12px;
+      font-weight: 700;
       margin-bottom: 14px;
     }
     .project-card h3 {
-      font-family: 'BPG Nino Mtavruli', sans-serif;
-      font-size: 23px;
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Georgian', sans-serif;
+      font-weight: 700;
+      font-size: 22px;
       margin-bottom: 10px;
     }
     .project-card p {
-      font-size: 14px;
+      font-size: 14.5px;
       color: rgba(255, 255, 255, 0.75);
       margin-bottom: 24px;
     }
@@ -298,7 +331,7 @@
     }
     .calc-box p {
       font-size: 15px;
-      color: rgba(255, 255, 255, 0.8);
+      color: rgba(255, 255, 255, 0.82);
       margin-bottom: 20px;
     }
     .calc-box input {
@@ -310,7 +343,7 @@
       border-radius: 12px;
       color: #ffffff;
       font-size: 16px;
-      font-family: 'Noto Sans Georgian', sans-serif;
+      font-family: inherit;
       outline: none;
       transition: border-color 0.3s ease, box-shadow 0.3s ease;
     }
@@ -328,6 +361,7 @@
       padding: 15px;
       font-size: 16px;
       font-weight: 700;
+      font-family: inherit;
       cursor: pointer;
       box-shadow: 0 8px 20px rgba(6, 182, 212, 0.35),
                   0 4px 0px #1d4ed8;
@@ -360,71 +394,82 @@
       font-size: 14px;
       margin-top: 50px;
     }
+
+    @media (max-width: 768px) {
+      header { flex-direction: column; gap: 14px; }
+      nav a { margin: 0 10px; font-size: 14px; }
+      .hero h1 { font-size: 32px; }
+    }
   </style>
 </head>
 <body>
 
-  <!-- ფონის მცურავი 3D სფეროები -->
   <div class="orb orb-1"></div>
   <div class="orb orb-2"></div>
   <div class="orb orb-3"></div>
 
   <header>
     <div class="logo">DEVPORTFOLIO</div>
-    <nav>
-      <a href="#services">სერვისები</a>
-      <a href="#projects">ნამუშევრები</a>
-      <a href="#calculator">ფასის დათვლა</a>
-      <a href="#contact">კონტაქტი</a>
-    </nav>
+    <div class="nav-group">
+      <nav>
+        <a href="#services" id="nav-services">სერვისები</a>
+        <a href="#projects" id="nav-projects">ნამუშევრები</a>
+        <a href="#calculator" id="nav-calc">ფასის დათვლა</a>
+        <a href="#contact" id="nav-contact">კონტაქტი</a>
+      </nav>
+      <div class="lang-switch">
+        <button class="lang-btn active" id="btn-ka" onclick="setLanguage('ka')">KA</button>
+        <button class="lang-btn" id="btn-en" onclick="setLanguage('en')">EN</button>
+      </div>
+    </div>
   </header>
 
   <div class="hero">
     <div class="glass-hero">
       <div class="pill-badge">✦ 3D GLASS &amp; WEB ARCHITECTURE</div>
-      <h1>ვქმნი თანამედროვე <span class="gradient-text">ვებსაიტებს</span> თქვენი ბიზნესისთვის</h1>
-      <p>გამჭვირვალე, სიღრმისეული 3D ვიზუალისა და სწრაფი ფუნქციონალის მქონე ვებგვერდები, რომლებიც თქვენს ბრენდს გამორჩეულს ხდის.</p>
-      <a href="#calculator" class="btn-3d">გამოთვალე საიტის ფასი →</a>
+      <h1 id="hero-title">ვქმნი თანამედროვე <span class="gradient-text">ვებსაიტებს</span> თქვენი ბიზნესისთვის</h1>
+      <p id="hero-desc">გამჭვირვალე, სიღრმისეული 3D ვიზუალისა და სწრაფი ფუნქციონალის მქონე ვებგვერდები, რომლებიც თქვენს ბრენდს გამორჩეულს ხდის.</p>
+      <a href="#calculator" class="btn-3d" id="hero-btn">გამოთვალე საიტის ფასი →</a>
     </div>
   </div>
 
   <section id="services">
-    <h2 class="section-title">რას გთავაზობთ</h2>
+    <h2 class="section-title" id="services-title">რას გთავაზობთ</h2>
     <div class="cards">
       <div class="glass-card">
         <div class="card-icon">💎</div>
-        <h3>სავიზიტო საიტი</h3>
-        <p>ერთგვერდიანი ეფექტური საიტი (Landing Page) თქვენი სერვისის ან პროდუქტის სწრაფად გასაყიდად.</p>
+        <h3 id="srv1-title">სავიზიტო საიტი</h3>
+        <p id="srv1-desc">ერთგვერდიანი ეფექტური საიტი (Landing Page) თქვენი სერვისის ან პროდუქტის სწრაფად გასაყიდად.</p>
       </div>
       <div class="glass-card">
         <div class="card-icon">🚀</div>
-        <h3>ბიზნეს ვებსაიტი</h3>
-        <p>მრავალგვერდიანი საიტი კომპანიებისთვის — სერვისების აღწერით, მენიუთი და ჯავშნის სისტემით.</p>
+        <h3 id="srv2-title">ბიზნეს ვებსაიტი</h3>
+        <p id="srv2-desc">მრავალგვერდიანი საიტი კომპანიებისთვის — სერვისების აღწერით, მენიუთი და ჯავშნის სისტემით.</p>
       </div>
       <div class="glass-card">
         <div class="card-icon">📱</div>
-        <h3>მობილური ადაპტაცია</h3>
-        <p>ყველა საიტი იდეალურად ერგება როგორც კომპიუტერის ეკრანს, ისე სმარტფონსა და პლანშეტს.</p>
+        <h3 id="srv3-title">მობილური ადაპტაცია</h3>
+        <p id="srv3-desc">ყველა საიტი იდეალურად ერგება როგორც კომპიუტერის ეკრანს, ისე სმარტფონსა და პლანშეტს.</p>
       </div>
     </div>
   </section>
 
   <section id="projects">
-    <h2 class="section-title">ჩემი ნამუშევრები</h2>
+    <h2 class="section-title" id="projects-title">ჩემი ნამუშევრები</h2>
     <div class="project-card">
-      <span class="project-tag">LUXURY დიზაინი</span>
-      <h3>Aroma Reserve — ყავის სახლი</h3>
-      <p>პრემიუმ დიზაინის ვებსაიტი მენიუს კოლექციითა და მაგიდის ონლაინ დაჯავშნის ფუნქციონალით.</p>
-      <a href="https://ttmikhanashvili-ship-it.github.io/cafe/" target="_blank" class="project-link">საიტის ნახვა ↗</a>
+      <span class="project-tag" id="proj-tag">LUXURY დიზაინი</span>
+      <h3 id="proj-title">Aroma Reserve — ყავის სახლი</h3>
+      <p id="proj-desc">პრემიუმ დიზაინის ვებსაიტი მენიუს კოლექციითა და მაგიდის ონლაინ დაჯავშნის ფუნქციონალით.</p>
+      <a href="https://ttmikhanashvili-ship-it.github.io/cafe/" target="_blank" class="project-link" id="proj-link">საიტის ნახვა ↗</a>
     </div>
   </section>
 
   <section id="calculator">
-    <h2 class="section-title">გამოთვალეთ საიტის ღირებულება</h2>
+    <h2 class="section-title" id="calc-title">გამოთვალეთ საიტის ღირებულება</h2>
     <div class="calc-box">
-      <p>1 გვერდის ფასი: <strong>100₾</strong> (5-ზე მეტ გვერდზე მოქმედებს <strong>20% ფასდაკლება</strong>)</p>
+      <p id="calc-info">1 გვერდის ფასი: <strong>100₾</strong> (5-ზე მეტ გვერდზე მოქმედებს <strong>20% ფასდაკლება</strong>)</p>
       <input type="number" id="gverdebisRaodenoba" placeholder="შეიყვანეთ გვერდების რაოდენობა...">
-      <button onclick="gamotvale()">ფასის დათვლა</button>
+      <button onclick="gamotvale()" id="calc-btn">ფასის დათვლა</button>
       <div id="pasuxi"></div>
     </div>
   </section>
@@ -434,22 +479,104 @@
   </footer>
 
   <script>
+    let currentLang = 'ka';
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      document.getElementById('btn-ka').classList.toggle('active', lang === 'ka');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('pasuxi').style.display = 'none';
+
+      if (lang === 'en') {
+        document.getElementById('nav-services').innerText = 'Services';
+        document.getElementById('nav-projects').innerText = 'Projects';
+        document.getElementById('nav-calc').innerText = 'Pricing';
+        document.getElementById('nav-contact').innerText = 'Contact';
+
+        document.getElementById('hero-title').innerHTML = 'Building Modern <span class="gradient-text">Websites</span> for Your Business';
+        document.getElementById('hero-desc').innerText = 'Translucent 3D aesthetics and high-speed functionality crafted to make your brand stand out online.';
+        document.getElementById('hero-btn').innerText = 'Calculate Website Price →';
+
+        document.getElementById('services-title').innerText = 'What I Offer';
+        document.getElementById('srv1-title').innerText = 'Landing Page';
+        document.getElementById('srv1-desc').innerText = 'High-converting single-page website designed to showcase and sell your product or service fast.';
+        document.getElementById('srv2-title').innerText = 'Business Website';
+        document.getElementById('srv2-desc').innerText = 'Multi-page corporate website complete with service catalogs, interactive menus, and booking forms.';
+        document.getElementById('srv3-title').innerText = 'Mobile Responsive';
+        document.getElementById('srv3-desc').innerText = 'Every website adapts seamlessly across desktop monitors, smartphones, and tablets.';
+
+        document.getElementById('projects-title').innerText = 'Featured Projects';
+        document.getElementById('proj-tag').innerText = 'LUXURY DESIGN';
+        document.getElementById('proj-title').innerText = 'Aroma Reserve — Coffee Lounge';
+        document.getElementById('proj-desc').innerText = 'Premium boutique coffee house website featuring a curated menu and online table reservation system.';
+        document.getElementById('proj-link').innerText = 'View Live Site ↗';
+
+        document.getElementById('calc-title').innerText = 'Estimate Website Cost';
+        document.getElementById('calc-info').innerHTML = 'Price per page: <strong>$40</strong> (Get <strong>20% OFF</strong> for more than 5 pages)';
+        document.getElementById('gverdebisRaodenoba').placeholder = 'Enter number of pages...';
+        document.getElementById('calc-btn').innerText = 'Calculate Price';
+      } else {
+        document.getElementById('nav-services').innerText = 'სერვისები';
+        document.getElementById('nav-projects').innerText = 'ნამუშევრები';
+        document.getElementById('nav-calc').innerText = 'ფასის დათვლა';
+        document.getElementById('nav-contact').innerText = 'კონტაქტი';
+
+        document.getElementById('hero-title').innerHTML = 'ვქმნი თანამედროვე <span class="gradient-text">ვებსაიტებს</span> თქვენი ბიზნესისთვის';
+        document.getElementById('hero-desc').innerText = 'გამჭვირვალე, სიღრმისეული 3D ვიზუალისა და სწრაფი ფუნქციონალის მქონე ვებგვერდები, რომლებიც თქვენს ბრენდს გამორჩეულს ხდის.';
+        document.getElementById('hero-btn').innerText = 'გამოთვალე საიტის ფასი →';
+
+        document.getElementById('services-title').innerText = 'რას გთავაზობთ';
+        document.getElementById('srv1-title').innerText = 'სავიზიტო საიტი';
+        document.getElementById('srv1-desc').innerText = 'ერთგვერდიანი ეფექტური საიტი (Landing Page) თქვენი სერვისის ან პროდუქტის სწრაფად გასაყიდად.';
+        document.getElementById('srv2-title').innerText = 'ბიზნეს ვებსაიტი';
+        document.getElementById('srv2-desc').innerText = 'მრავალგვერდიანი საიტი კომპანიებისთვის — სერვისების აღწერით, მენიუთი და ჯავშნის სისტემით.';
+        document.getElementById('srv3-title').innerText = 'მობილური ადაპტაცია';
+        document.getElementById('srv3-desc').innerText = 'ყველა საიტი იდეალურად ერგება როგორც კომპიუტერის ეკრანს, ისე სმარტფონსა და პლანშეტს.';
+
+        document.getElementById('projects-title').innerText = 'ჩემი ნამუშევრები';
+        document.getElementById('proj-tag').innerText = 'LUXURY დიზაინი';
+        document.getElementById('proj-title').innerText = 'Aroma Reserve — ყავის სახლი';
+        document.getElementById('proj-desc').innerText = 'პრემიუმ დიზაინის ვებსაიტი მენიუს კოლექციითა და მაგიდის ონლაინ დაჯავშნის ფუნქციონალით.';
+        document.getElementById('proj-link').innerText = 'საიტის ნახვა ↗';
+
+        document.getElementById('calc-title').innerText = 'გამოთვალეთ საიტის ღირებულება';
+        document.getElementById('calc-info').innerHTML = '1 გვერდის ფასი: <strong>100₾</strong> (5-ზე მეტ გვერდზე მოქმედებს <strong>20% ფასდაკლება</strong>)';
+        document.getElementById('gverdebisRaodenoba').placeholder = 'შეიყვანეთ გვერდების რაოდენობა...';
+        document.getElementById('calc-btn').innerText = 'ფასის დათვლა';
+      }
+    }
+
     function gamotvale() {
       let raodenoba = document.getElementById("gverdebisRaodenoba").value;
       let pasuxisAdgili = document.getElementById("pasuxi");
       pasuxisAdgili.style.display = "block";
 
-      if (raodenoba <= 0) {
-        pasuxisAdgili.innerText = "✖ გთხოვთ, შეიყვანოთ მინიმუმ 1 გვერდი!";
-        pasuxisAdgili.style.color = "#fca5a5";
-      } else if (raodenoba > 5) {
-        let jami = (raodenoba * 100) * 0.8;
-        pasuxisAdgili.innerText = "✔ ფასდაკლებით (20%): " + jami + " ლარი!";
-        pasuxisAdgili.style.color = "#6ee7b7";
+      if (currentLang === 'en') {
+        if (raodenoba <= 0) {
+          pasuxisAdgili.innerText = "✖ Please enter at least 1 page!";
+          pasuxisAdgili.style.color = "#fca5a5";
+        } else if (raodenoba > 5) {
+          let jami = (raodenoba * 40) * 0.8;
+          pasuxisAdgili.innerText = "✔ With 20% discount: $" + jami;
+          pasuxisAdgili.style.color = "#6ee7b7";
+        } else {
+          let jami = raodenoba * 40;
+          pasuxisAdgili.innerText = "✔ Estimated price: $" + jami;
+          pasuxisAdgili.style.color = "#93c5fd";
+        }
       } else {
-        let jami = raodenoba * 100;
-        pasuxisAdgili.innerText = "✔ სავარაუდო ფასი: " + jami + " ლარი";
-        pasuxisAdgili.style.color = "#93c5fd";
+        if (raodenoba <= 0) {
+          pasuxisAdgili.innerText = "✖ გთხოვთ, შეიყვანოთ მინიმუმ 1 გვერდი!";
+          pasuxisAdgili.style.color = "#fca5a5";
+        } else if (raodenoba > 5) {
+          let jami = (raodenoba * 100) * 0.8;
+          pasuxisAdgili.innerText = "✔ ფასდაკლებით (20%): " + jami + " ლარი!";
+          pasuxisAdgili.style.color = "#6ee7b7";
+        } else {
+          let jami = raodenoba * 100;
+          pasuxisAdgili.innerText = "✔ სავარაუდო ფასი: " + jami + " ლარი";
+          pasuxisAdgili.style.color = "#93c5fd";
+        }
       }
     }
   </script>
