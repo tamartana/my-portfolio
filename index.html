@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>DevPortfolio | 3D Digital Studio</title>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@300;400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <title>WEB LAB | აქ მზადდება საიტები</title>
+  <link rel="stylesheet" href="https://cdn.web-fonts.ge/fonts/bpg-nino-elite-cond/css/bpg-nino-elite-cond.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=JetBrains+Mono:wght@400;600&family=Noto+Sans+Georgian:wght@400;600;700&display=swap" rel="stylesheet">
   <style>
     * {
       margin: 0;
@@ -15,569 +16,704 @@
       scroll-behavior: smooth;
     }
     body {
-      background-color: #090d16;
-      color: #ffffff;
-      font-family: 'Plus Jakarta Sans', 'Noto Sans Georgian', sans-serif;
+      background-color: #060913;
+      background-image: 
+        radial-gradient(circle at 20% 20%, rgba(0, 245, 212, 0.08) 0%, transparent 45%),
+        radial-gradient(circle at 80% 70%, rgba(139, 92, 246, 0.1) 0%, transparent 50%),
+        linear-gradient(rgba(0, 245, 212, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 245, 212, 0.03) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+      color: #e2e8f0;
+      font-family: 'Noto Sans Georgian', sans-serif;
       line-height: 1.7;
       overflow-x: hidden;
-      position: relative;
     }
 
-    /* ფონზე მცურავი 3D ფერადი სფეროები */
-    .orb {
-      position: fixed;
-      border-radius: 50%;
-      filter: blur(90px);
-      z-index: -1;
-      opacity: 0.65;
-      animation: float 10s infinite alternate ease-in-out;
-    }
-    .orb-1 {
-      width: 420px;
-      height: 420px;
-      background: radial-gradient(circle, #6366f1, #3b82f6);
-      top: -100px;
-      left: -100px;
-    }
-    .orb-2 {
-      width: 380px;
-      height: 380px;
-      background: radial-gradient(circle, #ec4899, #8b5cf6);
-      bottom: 5%;
-      right: -80px;
-      animation-delay: 3s;
-    }
-    .orb-3 {
-      width: 300px;
-      height: 300px;
-      background: radial-gradient(circle, #06b6d4, #10b981);
-      top: 45%;
-      left: 35%;
-      opacity: 0.35;
-      animation-delay: 5s;
-    }
-    @keyframes float {
-      0% { transform: translate(0, 0) scale(1); }
-      100% { transform: translate(30px, 40px) scale(1.08); }
-    }
-
-    /* ნავიგაცია */
+    /* ლაბორატორიული ნავიგაცია */
     header {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 20px 8%;
-      background: rgba(255, 255, 255, 0.04);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 18px 7%;
+      background: rgba(6, 9, 19, 0.88);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(0, 245, 212, 0.2);
       position: sticky;
       top: 0;
       z-index: 100;
     }
-    .logo {
-      font-family: 'Plus Jakarta Sans', 'Noto Sans Georgian', sans-serif;
-      font-weight: 800;
-      font-size: 22px;
-      letter-spacing: 2px;
-      background: linear-gradient(90deg, #60a5fa, #e879f9);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
+    .lab-logo {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      color: #00f5d4;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-shadow: 0 0 15px rgba(0, 245, 212, 0.4);
     }
-    .nav-group {
+    .lab-logo span {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      background: rgba(0, 245, 212, 0.12);
+      border: 1px solid rgba(0, 245, 212, 0.4);
+      padding: 2px 8px;
+      border-radius: 4px;
+      color: #00ff87;
+    }
+    .nav-right {
       display: flex;
       align-items: center;
       gap: 24px;
     }
     nav a {
-      color: rgba(255, 255, 255, 0.82);
+      color: #cbd5e1;
       text-decoration: none;
       margin-left: 22px;
       font-size: 15px;
       font-weight: 600;
-      transition: color 0.3s ease;
+      transition: all 0.3s ease;
     }
     nav a:hover {
-      color: #60a5fa;
+      color: #00f5d4;
+      text-shadow: 0 0 10px rgba(0, 245, 212, 0.5);
     }
-
-    /* ენის გადამრთველი ღილაკები */
     .lang-switch {
       display: flex;
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.2);
-      border-radius: 50px;
-      padding: 3px;
+      border: 1px solid rgba(0, 245, 212, 0.35);
+      border-radius: 20px;
+      overflow: hidden;
     }
     .lang-btn {
       background: transparent;
       border: none;
-      color: rgba(255, 255, 255, 0.7);
+      color: #94a3b8;
       padding: 5px 12px;
-      border-radius: 50px;
-      font-size: 12px;
-      font-weight: 700;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13px;
+      font-weight: 600;
       cursor: pointer;
       transition: all 0.25s ease;
     }
     .lang-btn.active {
-      background: linear-gradient(135deg, #3b82f6, #8b5cf6);
-      color: #ffffff;
-      box-shadow: 0 2px 10px rgba(99, 102, 241, 0.5);
+      background: #00f5d4;
+      color: #060913;
     }
 
-    /* მთავარი 3D მინის ბანერი */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 7%;
+    }
+
+    /* HERO სექცია */
     .hero {
-      padding: 90px 8% 70px;
+      padding: 85px 0 70px;
       display: flex;
-      justify-content: center;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
     }
-    .glass-hero {
-      background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.03));
-      backdrop-filter: blur(22px);
-      -webkit-backdrop-filter: blur(22px);
-      border: 1px solid rgba(255, 255, 255, 0.18);
-      border-top: 1px solid rgba(255, 255, 255, 0.35);
-      border-left: 1px solid rgba(255, 255, 255, 0.35);
-      border-radius: 24px;
-      padding: 60px 50px;
-      max-width: 880px;
-      width: 100%;
-      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.6),
-                  inset 0 1px 1px rgba(255, 255, 255, 0.25);
-      transform-style: preserve-3d;
-      transition: transform 0.4s ease;
+    .hero-text {
+      max-width: 600px;
     }
-    .glass-hero:hover {
-      transform: perspective(1000px) rotateX(2deg) rotateY(-2deg) translateY(-5px);
-    }
-    .pill-badge {
-      display: inline-block;
-      background: rgba(96, 165, 250, 0.15);
-      border: 1px solid rgba(96, 165, 250, 0.4);
-      color: #93c5fd;
-      padding: 6px 16px;
-      border-radius: 50px;
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'JetBrains Mono', monospace;
       font-size: 13px;
-      font-weight: 600;
-      letter-spacing: 1px;
-      margin-bottom: 22px;
+      color: #00ff87;
+      background: rgba(0, 255, 135, 0.08);
+      border: 1px solid rgba(0, 255, 135, 0.35);
+      padding: 6px 14px;
+      border-radius: 30px;
+      margin-bottom: 20px;
+    }
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      background: #00ff87;
+      border-radius: 50%;
+      box-shadow: 0 0 10px #00ff87;
+      animation: pulse 1.5s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.4); opacity: 0.5; }
     }
     .hero h1 {
-      font-family: 'Plus Jakarta Sans', 'Noto Sans Georgian', sans-serif;
-      font-weight: 800;
-      font-size: 42px;
-      line-height: 1.28;
-      letter-spacing: -0.5px;
+      font-size: 52px;
+      line-height: 1.15;
+      font-weight: 700;
       margin-bottom: 20px;
-      color: #ffffff;
-    }
-    .gradient-text {
-      background: linear-gradient(90deg, #38bdf8, #c084fc, #f472b6);
+      background: linear-gradient(135deg, #ffffff 30%, #00f5d4 70%, #8b5cf6 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
     .hero p {
       font-size: 17px;
-      font-weight: 400;
-      color: rgba(255, 255, 255, 0.78);
-      max-width: 600px;
-      margin-bottom: 38px;
+      color: #94a3b8;
+      margin-bottom: 34px;
     }
-    .btn-3d {
-      display: inline-block;
-      background: linear-gradient(135deg, #3b82f6, #8b5cf6);
-      color: #ffffff;
-      padding: 15px 36px;
-      border-radius: 14px;
-      font-size: 16px;
+    .hero-btns {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .btn-neon {
+      background: linear-gradient(90deg, #00f5d4, #00ff87);
+      color: #060913;
+      padding: 13px 30px;
+      border-radius: 6px;
       font-weight: 700;
+      font-size: 16px;
       text-decoration: none;
-      border-top: 1px solid rgba(255, 255, 255, 0.45);
-      box-shadow: 0 10px 25px rgba(99, 102, 241, 0.45),
-                  0 4px 0px #4338ca;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 0 25px rgba(0, 245, 212, 0.35);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .btn-neon:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 0 35px rgba(0, 245, 212, 0.6);
+    }
+    .btn-ghost {
+      background: rgba(139, 92, 246, 0.1);
+      color: #c4b5fd;
+      border: 1px solid rgba(139, 92, 246, 0.45);
+      padding: 13px 28px;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 16px;
+      text-decoration: none;
       transition: all 0.25s ease;
     }
-    .btn-3d:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 15px 35px rgba(139, 92, 246, 0.6),
-                  0 6px 0px #4338ca;
+    .btn-ghost:hover {
+      background: rgba(139, 92, 246, 0.22);
+      border-color: #a78bfa;
+    }
+
+    /* ანიმაციური ქიმიური კოლბა და ატომური ორბიტები */
+    .lab-visual {
+      width: 420px;
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .bubble {
+      animation: rise 3s infinite ease-in;
+    }
+    .b1 { animation-delay: 0s; }
+    .b2 { animation-delay: 1s; }
+    .b3 { animation-delay: 2s; }
+    .b4 { animation-delay: 0.5s; }
+    @keyframes rise {
+      0% { transform: translateY(0) scale(0.8); opacity: 0.9; }
+      100% { transform: translateY(-95px) scale(1.3); opacity: 0; }
+    }
+    .orbit-spin {
+      transform-origin: 200px 190px;
+      animation: spinSlow 16s linear infinite;
+    }
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
     }
 
     /* სექციები */
     section {
-      padding: 60px 8%;
+      padding: 75px 0;
+      border-top: 1px solid rgba(0, 245, 212, 0.1);
     }
-    .section-title {
-      font-family: 'Plus Jakarta Sans', 'Noto Sans Georgian', sans-serif;
+    .sec-head {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+    .sec-code {
+      font-family: 'JetBrains Mono', monospace;
+      color: #00f5d4;
+      font-size: 14px;
+      letter-spacing: 2px;
+      margin-bottom: 8px;
+    }
+    .sec-title {
+      font-size: 36px;
       font-weight: 700;
-      font-size: 30px;
-      letter-spacing: -0.3px;
-      margin-bottom: 40px;
       color: #ffffff;
     }
 
-    /* 3D მინის ბარათები */
-    .cards {
+    /* ინტერაქციული სინთეზის ლაბორატორია (Action Reactor) */
+    .reactor-box {
+      background: rgba(13, 19, 36, 0.85);
+      border: 1px solid rgba(0, 245, 212, 0.25);
+      border-radius: 16px;
+      padding: 40px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 36px;
+      align-items: center;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    }
+    .reagents-list {
       display: flex;
-      gap: 28px;
-      flex-wrap: wrap;
+      flex-direction: column;
+      gap: 14px;
+      margin: 22px 0;
     }
-    .glass-card {
-      background: linear-gradient(145deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.02));
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      border-top: 1px solid rgba(255, 255, 255, 0.3);
-      border-radius: 20px;
-      padding: 34px 28px;
-      width: 300px;
-      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
-      transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+    .reagent-btn {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(0, 245, 212, 0.3);
+      color: #e2e8f0;
+      padding: 14px 18px;
+      border-radius: 10px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 14px;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: all 0.3s ease;
     }
-    .glass-card:hover {
-      transform: perspective(800px) rotateX(4deg) rotateY(-4deg) translateY(-10px);
-      border-color: rgba(147, 197, 253, 0.5);
-      box-shadow: 0 30px 60px rgba(59, 130, 246, 0.25);
+    .reagent-btn:hover {
+      border-color: #00f5d4;
+      background: rgba(0, 245, 212, 0.08);
     }
-    .card-icon {
-      width: 48px;
-      height: 48px;
+    .reagent-btn.added {
+      background: rgba(0, 255, 135, 0.14);
+      border-color: #00ff87;
+      color: #00ff87;
+    }
+    .reaction-monitor {
+      background: #050811;
+      border: 1px solid rgba(139, 92, 246, 0.35);
       border-radius: 12px;
-      background: linear-gradient(135deg, rgba(56, 189, 248, 0.25), rgba(168, 85, 247, 0.25));
-      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 28px;
+      text-align: center;
+      min-height: 270px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .liquid-glow {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(0,245,212,0.3) 0%, transparent 70%);
+      margin-bottom: 16px;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 22px;
-      margin-bottom: 18px;
-      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+      font-size: 42px;
+      transition: all 0.5s ease;
     }
-    .glass-card h3 {
-      font-family: 'Plus Jakarta Sans', 'Noto Sans Georgian', sans-serif;
-      font-weight: 700;
-      font-size: 20px;
-      margin-bottom: 12px;
-      color: #ffffff;
-    }
-    .glass-card p {
-      font-size: 14.5px;
-      color: rgba(255, 255, 255, 0.75);
+    .formula-log {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13px;
+      color: #00f5d4;
+      margin-top: 10px;
     }
 
-    /* ნამუშევრების 3D ბარათი */
-    .project-card {
-      background: linear-gradient(145deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.03));
-      backdrop-filter: blur(20px);
-      border: 1px solid rgba(255, 255, 255, 0.18);
-      border-top: 1px solid rgba(255, 255, 255, 0.35);
-      border-radius: 22px;
-      padding: 36px;
-      max-width: 460px;
-      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.45);
-      transition: transform 0.35s ease;
+    /* პროექტების პერიოდული სისტემა */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 28px;
     }
-    .project-card:hover {
-      transform: perspective(900px) rotateY(4deg) translateY(-8px);
+    .element-card {
+      background: rgba(13, 19, 36, 0.85);
+      border: 1px solid rgba(0, 245, 212, 0.22);
+      border-radius: 14px;
+      padding: 30px;
+      position: relative;
+      transition: all 0.35s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
     }
-    .project-tag {
-      display: inline-block;
-      background: rgba(232, 121, 249, 0.18);
-      border: 1px solid rgba(232, 121, 249, 0.4);
-      color: #f0abfc;
-      padding: 4px 14px;
-      border-radius: 50px;
-      font-size: 12px;
-      font-weight: 700;
-      margin-bottom: 14px;
+    .element-card:hover {
+      transform: translateY(-6px);
+      border-color: #00f5d4;
+      box-shadow: 0 15px 40px rgba(0, 245, 212, 0.15);
     }
-    .project-card h3 {
-      font-family: 'Plus Jakarta Sans', 'Noto Sans Georgian', sans-serif;
-      font-weight: 700;
+    .element-badge {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 64px;
+      height: 64px;
+      border: 1.5px solid #00f5d4;
+      border-radius: 8px;
+      background: rgba(0, 245, 212, 0.08);
+      margin-bottom: 18px;
+      font-family: 'Space Grotesk', sans-serif;
+    }
+    .element-badge small {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      color: #00ff87;
+    }
+    .element-badge strong {
+      font-size: 24px;
+      color: #ffffff;
+      line-height: 1.1;
+    }
+    .element-card h3 {
       font-size: 22px;
+      color: #ffffff;
       margin-bottom: 10px;
     }
-    .project-card p {
-      font-size: 14.5px;
-      color: rgba(255, 255, 255, 0.75);
-      margin-bottom: 24px;
+    .element-card p {
+      font-size: 14px;
+      color: #94a3b8;
+      margin-bottom: 20px;
     }
-    .project-link {
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+    .tags span {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      background: rgba(139, 92, 246, 0.14);
+      color: #c4b5fd;
+      padding: 4px 10px;
+      border-radius: 4px;
+    }
+    .card-link {
       display: inline-block;
-      background: rgba(255, 255, 255, 0.1);
-      border: 1px solid rgba(255, 255, 255, 0.25);
-      color: #ffffff;
-      padding: 10px 24px;
-      border-radius: 12px;
+      text-align: center;
+      background: rgba(0, 245, 212, 0.1);
+      border: 1px solid #00f5d4;
+      color: #00f5d4;
+      padding: 10px 18px;
+      border-radius: 6px;
       text-decoration: none;
       font-weight: 600;
-      transition: all 0.3s ease;
+      font-size: 14px;
+      transition: all 0.25s ease;
     }
-    .project-link:hover {
-      background: rgba(255, 255, 255, 0.22);
-      transform: translateX(4px);
-    }
-
-    /* 3D ფასის კალკულატორი */
-    .calc-box {
-      background: linear-gradient(145deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.02));
-      backdrop-filter: blur(20px);
-      border: 1px solid rgba(255, 255, 255, 0.18);
-      border-top: 1px solid rgba(255, 255, 255, 0.35);
-      border-radius: 22px;
-      padding: 38px;
-      max-width: 480px;
-      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.45);
-    }
-    .calc-box p {
-      font-size: 15px;
-      color: rgba(255, 255, 255, 0.82);
-      margin-bottom: 20px;
-    }
-    .calc-box input {
-      width: 100%;
-      padding: 15px 18px;
-      margin-bottom: 20px;
-      background: rgba(0, 0, 0, 0.35);
-      border: 1px solid rgba(255, 255, 255, 0.2);
-      border-radius: 12px;
-      color: #ffffff;
-      font-size: 16px;
-      font-family: inherit;
-      outline: none;
-      transition: border-color 0.3s ease, box-shadow 0.3s ease;
-    }
-    .calc-box input:focus {
-      border-color: #60a5fa;
-      box-shadow: 0 0 15px rgba(96, 165, 250, 0.3);
-    }
-    .calc-box button {
-      width: 100%;
-      background: linear-gradient(135deg, #06b6d4, #3b82f6);
-      color: #ffffff;
-      border: none;
-      border-top: 1px solid rgba(255, 255, 255, 0.45);
-      border-radius: 12px;
-      padding: 15px;
-      font-size: 16px;
-      font-weight: 700;
-      font-family: inherit;
-      cursor: pointer;
-      box-shadow: 0 8px 20px rgba(6, 182, 212, 0.35),
-                  0 4px 0px #1d4ed8;
-      transition: all 0.2s ease;
-    }
-    .calc-box button:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 12px 28px rgba(6, 182, 212, 0.5),
-                  0 5px 0px #1d4ed8;
-    }
-    #pasuxi {
-      margin-top: 20px;
-      font-weight: 600;
-      font-size: 16px;
-      padding: 12px 16px;
-      border-radius: 12px;
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.15);
-      display: none;
+    .card-link:hover {
+      background: #00f5d4;
+      color: #060913;
     }
 
-    /* ქვედა პანელი */
+    /* კონტაქტი */
+    .contact-card {
+      background: linear-gradient(135deg, rgba(13, 19, 36, 0.9), rgba(24, 16, 48, 0.9));
+      border: 1px solid rgba(139, 92, 246, 0.35);
+      border-radius: 16px;
+      padding: 46px 32px;
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
     footer {
       text-align: center;
-      padding: 35px 20px;
-      background: rgba(255, 255, 255, 0.03);
-      backdrop-filter: blur(15px);
-      border-top: 1px solid rgba(255, 255, 255, 0.1);
-      color: rgba(255, 255, 255, 0.65);
+      padding: 36px 0;
+      border-top: 1px solid rgba(0, 245, 212, 0.12);
+      color: #64748b;
       font-size: 14px;
-      margin-top: 50px;
     }
 
-    @media (max-width: 768px) {
-      header { flex-direction: column; gap: 14px; }
-      nav a { margin: 0 10px; font-size: 14px; }
-      .hero h1 { font-size: 32px; }
+    @media (max-width: 900px) {
+      .hero { flex-direction: column; text-align: center; }
+      .hero-btns { justify-content: center; }
+      .lab-visual { width: 320px; }
+      .reactor-box { grid-template-columns: 1fr; }
     }
   </style>
 </head>
 <body>
 
-  <div class="orb orb-1"></div>
-  <div class="orb orb-2"></div>
-  <div class="orb orb-3"></div>
-
   <header>
-    <div class="logo">DEVPORTFOLIO</div>
-    <div class="nav-group">
+    <div class="lab-logo">⚗️ WEB LAB <span>v2.6</span></div>
+    <div class="nav-right">
       <nav>
-        <a href="#services" id="nav-services">სერვისები</a>
-        <a href="#projects" id="nav-projects">ნამუშევრები</a>
-        <a href="#calculator" id="nav-calc">ფასის დათვლა</a>
-        <a href="#contact" id="nav-contact">კონტაქტი</a>
+        <a href="#reactor" id="nav-lab">ლაბორატორია</a>
+        <a href="#projects" id="nav-proj">ფორმულები</a>
+        <a href="#contact" id="nav-cont">კონტაქტი</a>
       </nav>
       <div class="lang-switch">
-        <button class="lang-btn active" id="btn-ka" onclick="setLanguage('ka')">KA</button>
-        <button class="lang-btn" id="btn-en" onclick="setLanguage('en')">EN</button>
+        <button class="lang-btn active" id="btn-ka" onclick="setLabLang('ka')">KA</button>
+        <button class="lang-btn" id="btn-en" onclick="setLabLang('en')">EN</button>
       </div>
     </div>
   </header>
 
-  <div class="hero">
-    <div class="glass-hero">
-      <div class="pill-badge">✦ 3D GLASS &amp; WEB ARCHITECTURE</div>
-      <h1 id="hero-title">ვქმნი თანამედროვე <span class="gradient-text">ვებსაიტებს</span> თქვენი ბიზნესისთვის</h1>
-      <p id="hero-desc">გამჭვირვალე, სიღრმისეული 3D ვიზუალისა და სწრაფი ფუნქციონალის მქონე ვებგვერდები, რომლებიც თქვენს ბრენდს გამორჩეულს ხდის.</p>
-      <a href="#calculator" class="btn-3d" id="hero-btn">გამოთვალე საიტის ფასი →</a>
-    </div>
+  <div class="container">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text">
+        <div class="status-pill">
+          <span class="pulse-dot"></span>
+          <span id="hero-badge">რეაქცია აქტიურია • DIGITAL ALCHEMY</span>
+        </div>
+        <h1 id="hero-title">აქ მზადდება საიტები</h1>
+        <p id="hero-desc">ჩვენ ვაერთიანებთ სუფთა კოდს, დახვეწილ დიზაინსა და ინტერაქციულ ანიმაციებს — ვქმნით ცოცხალ ციფრულ პროდუქტებს, რომლებიც მომხმარებელს პირველივე წამიდან იზიდავს.</p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn-neon" id="btn-see-proj">ნამუშევრების ნახვა</a>
+          <a href="#reactor" class="btn-ghost" id="btn-try-lab">რეაქციის გაშვება ⚗️</a>
+        </div>
+      </div>
+
+      <!-- ცოცხალი ქიმიური კოლბა -->
+      <div class="lab-visual">
+        <svg viewBox="0 0 400 380" width="100%" fill="none">
+          <defs>
+            <linearGradient id="flaskLiquid" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#00f5d4" stop-opacity="0.85"/>
+              <stop offset="50%" stop-color="#00ff87" stop-opacity="0.75"/>
+              <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.9"/>
+            </linearGradient>
+          </defs>
+
+          <!-- მბრუნავი ატომური ორბიტები -->
+          <g class="orbit-spin">
+            <ellipse cx="200" cy="190" rx="165" ry="55" stroke="rgba(0, 245, 212, 0.25)" stroke-width="1.5" transform="rotate(-25 200 190)"/>
+            <ellipse cx="200" cy="190" rx="165" ry="55" stroke="rgba(139, 92, 246, 0.3)" stroke-width="1.5" transform="rotate(35 200 190)"/>
+            <circle cx="52" cy="130" r="5" fill="#00f5d4"/>
+            <circle cx="345" cy="255" r="6" fill="#8b5cf6"/>
+          </g>
+
+          <!-- ერლენმეიერის კოლბა -->
+          <path d="M170 55 H230 M180 55 V125 L105 295 C98 312, 110 330, 128 330 H272 C290 330, 302 312, 295 295 L220 125 V55" 
+                stroke="#00f5d4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          
+          <!-- მანათობელი სითხე კოლბაში -->
+          <path d="M142 225 Q200 212, 258 225 L290 295 C295 308, 286 322, 272 322 H128 C114 322, 105 308, 110 295 Z" 
+                fill="url(#flaskLiquid)"/>
+
+          <!-- ამომავალი ბუშტუკები -->
+          <circle class="bubble b1" cx="175" cy="280" r="6" fill="#ffffff" fill-opacity="0.8"/>
+          <circle class="bubble b2" cx="215" cy="295" r="8" fill="#00f5d4" fill-opacity="0.9"/>
+          <circle class="bubble b3" cx="195" cy="260" r="5" fill="#00ff87" fill-opacity="0.9"/>
+          <circle class="bubble b4" cx="230" cy="270" r="4" fill="#ffffff" fill-opacity="0.7"/>
+
+          <!-- საზომი დანაყოფები კოლბაზე -->
+          <line x1="185" y1="165" x2="202" y2="165" stroke="#ffffff" stroke-opacity="0.5" stroke-width="2"/>
+          <line x1="175" y1="195" x2="198" y2="195" stroke="#ffffff" stroke-opacity="0.5" stroke-width="2"/>
+          <line x1="165" y1="255" x2="195" y2="255" stroke="#ffffff" stroke-opacity="0.6" stroke-width="2"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ინტერაქციული სინთეზის რეაქტორი -->
+    <section id="reactor">
+      <div class="sec-head">
+        <div class="sec-code" id="lab-code">// INTERACTIVE SYNTHESIS LAB</div>
+        <h2 class="sec-title" id="lab-title">ჩვენ ვქმნით საიტებს — სცადე რეაქცია</h2>
+      </div>
+
+      <div class="reactor-box">
+        <div>
+          <p id="lab-inst" style="color:#cbd5e1; font-size:16px;">დაამატე სამივე კომპონენტი რეაქტორში და ნახე, როგორ იბადება თანამედროვე ვებ-გვერდი:</p>
+          <div class="reagents-list">
+            <button class="reagent-btn" id="r-html" onclick="toggleReagent('html')">
+              <span>[01] HTML5 + არქიტექტურა</span>
+              <span id="st-html">+ დამატება</span>
+            </button>
+            <button class="reagent-btn" id="r-css" onclick="toggleReagent('css')">
+              <span>[02] CSS3 + ვიზუალური ალქიმია</span>
+              <span id="st-css">+ დამატება</span>
+            </button>
+            <button class="reagent-btn" id="r-js" onclick="toggleReagent('js')">
+              <span>[03] JavaScript + ცოცხალი ექშენი</span>
+              <span id="st-js">+ დამატება</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="reaction-monitor" id="monitorBox">
+          <div class="liquid-glow" id="reactorOrb">🧪</div>
+          <h3 id="reactorStatusTitle" style="color:#ffffff; font-size:20px;">რეაქტორი მოლოდინის რეჟიმშია</h3>
+          <p id="reactorStatusDesc" style="color:#94a3b8; font-size:14px; margin-top:6px;">აირჩიე ელემენტები მარცხნივ სინთეზის დასაწყებად.</p>
+          <div class="formula-log" id="formulaLog">H₂O + 0% CODE</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- პროექტები (ფორმულები) -->
+    <section id="projects">
+      <div class="sec-head">
+        <div class="sec-code" id="proj-code">// COMPLETED FORMULAS</div>
+        <h2 class="sec-title" id="proj-title">შექმნილი პროექტები</h2>
+      </div>
+
+      <div class="projects-grid">
+        <!-- პროექტი 1: Aroma Reserve -->
+        <div class="element-card">
+          <div>
+            <div class="element-badge">
+              <small>01 • CAFE</small>
+              <strong>Ar</strong>
+            </div>
+            <h3 id="p1-title">Aroma Reserve — Specialty Coffee</h3>
+            <p id="p1-desc">Quiet Luxury სტილის ინტერაქციული ყავის სახლი: ბარისტას გემოს გიდი, ფილტრირებადი კოლექცია, წინასწარი შეკვეთის კალათა, მაგიდის რეზერვაცია, KA/EN რეჟიმი და კაფეს ხმოვანი სცენარი.</p>
+            <div class="tags">
+              <span>HTML5</span>
+              <span>CSS3 / SVG</span>
+              <span>JavaScript</span>
+              <span>Audio FX</span>
+            </div>
+          </div>
+          <!-- აქ ჩასვი შენი ზუსტი GitHub Pages ლინკი -->
+          <a href="https://tamuna-dev.github.io/cafe/" target="_blank" class="card-link" id="p1-btn">პროექტის გახსნა ↗</a>
+        </div>
+
+        <!-- პროექტი 2: Flora Boutique -->
+        <div class="element-card">
+          <div>
+            <div class="element-badge" style="border-color:#00ff87; background:rgba(0,255,135,0.08);">
+              <small>02 • SHOP</small>
+              <strong>Fl</strong>
+            </div>
+            <h3 id="p2-title">Flora Boutique — ყვავილების სალონი</h3>
+            <p id="p2-desc">ბოტანიკური ესთეტიკის ონლაინ ყვავილების მაღაზია ფანქრით შესრულებული ვინტაჟური ფასადის ილუსტრაციით, სეზონური თაიგულების კატალოგითა და სწრაფი შეკვეთის ფორმით.</p>
+            <div class="tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>Botanical Art</span>
+              <span>Responsive</span>
+            </div>
+          </div>
+          <a href="https://tamuna-dev.github.io/flowers/" target="_blank" class="card-link" id="p2-btn">პროექტის გახსნა ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- კონტაქტი -->
+    <section id="contact">
+      <div class="contact-card">
+        <div class="sec-code" style="margin-bottom:10px;">// INITIATE COLLABORATION</div>
+        <h2 id="cont-title" style="font-size:32px; color:#fff; margin-bottom:14px;">გაქვს იდეა? ვაქციოთ რეალურ საიტად</h2>
+        <p id="cont-desc" style="color:#94a3b8; margin-bottom:26px;">მოგვწერე შენი ბიზნესის ან პროექტის შესახებ და ერთად შევქმნათ გამორჩეული ვებ-გვერდი.</p>
+        <a href="mailto:hello@weblab.ge" class="btn-neon" id="cont-btn">დაკავშირება ✉️</a>
+      </div>
+    </section>
   </div>
 
-  <section id="services">
-    <h2 class="section-title" id="services-title">რას გთავაზობთ</h2>
-    <div class="cards">
-      <div class="glass-card">
-        <div class="card-icon">💎</div>
-        <h3 id="srv1-title">სავიზიტო საიტი</h3>
-        <p id="srv1-desc">ერთგვერდიანი ეფექტური საიტი (Landing Page) თქვენი სერვისის ან პროდუქტის სწრაფად გასაყიდად.</p>
-      </div>
-      <div class="glass-card">
-        <div class="card-icon">🚀</div>
-        <h3 id="srv2-title">ბიზნეს ვებსაიტი</h3>
-        <p id="srv2-desc">მრავალგვერდიანი საიტი კომპანიებისთვის — სერვისების აღწერით, მენიუთი და ჯავშნის სისტემით.</p>
-      </div>
-      <div class="glass-card">
-        <div class="card-icon">📱</div>
-        <h3 id="srv3-title">მობილური ადაპტაცია</h3>
-        <p id="srv3-desc">ყველა საიტი იდეალურად ერგება როგორც კომპიუტერის ეკრანს, ისე სმარტფონსა და პლანშეტს.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="projects">
-    <h2 class="section-title" id="projects-title">ჩემი ნამუშევრები</h2>
-    <div class="project-card">
-      <span class="project-tag" id="proj-tag">LUXURY დიზაინი</span>
-      <h3 id="proj-title">Aroma Reserve — ყავის სახლი</h3>
-      <p id="proj-desc">პრემიუმ დიზაინის ვებსაიტი მენიუს კოლექციითა და მაგიდის ონლაინ დაჯავშნის ფუნქციონალით.</p>
-      <a href="https://ttmikhanashvili-ship-it.github.io/cafe/" target="_blank" class="project-link" id="proj-link">საიტის ნახვა ↗</a>
-    </div>
-  </section>
-
-  <section id="calculator">
-    <h2 class="section-title" id="calc-title">გამოთვალეთ საიტის ღირებულება</h2>
-    <div class="calc-box">
-      <p id="calc-info">1 გვერდის ფასი: <strong>100₾</strong> (5-ზე მეტ გვერდზე მოქმედებს <strong>20% ფასდაკლება</strong>)</p>
-      <input type="number" id="gverdebisRaodenoba" placeholder="შეიყვანეთ გვერდების რაოდენობა...">
-      <button onclick="gamotvale()" id="calc-btn">ფასის დათვლა</button>
-      <div id="pasuxi"></div>
-    </div>
-  </section>
-
-  <footer id="contact">
-    <p>📞 +995 555 00 00 00 &nbsp;|&nbsp; ✉ info@devportfolio.ge &nbsp;|&nbsp; 2026</p>
+  <footer>
+    <p>© 2026 WEB LAB — <span id="foot-txt">აქ მზადდება თანამედროვე საიტები</span></p>
   </footer>
 
   <script>
-    let currentLang = 'ka';
+    let labLang = 'ka';
+    const reagents = { html: false, css: false, js: false };
 
-    function setLanguage(lang) {
-      currentLang = lang;
-      document.getElementById('btn-ka').classList.toggle('active', lang === 'ka');
-      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
-      document.getElementById('pasuxi').style.display = 'none';
+    function toggleReagent(key) {
+      reagents[key] = !reagents[key];
+      const btn = document.getElementById('r-' + key);
+      const st = document.getElementById('st-' + key);
+      btn.classList.toggle('added', reagents[key]);
 
-      if (lang === 'en') {
-        document.getElementById('nav-services').innerText = 'Services';
-        document.getElementById('nav-projects').innerText = 'Projects';
-        document.getElementById('nav-calc').innerText = 'Pricing';
-        document.getElementById('nav-contact').innerText = 'Contact';
-
-        document.getElementById('hero-title').innerHTML = 'Building Modern <span class="gradient-text">Websites</span> for Your Business';
-        document.getElementById('hero-desc').innerText = 'Translucent 3D aesthetics and high-speed functionality crafted to make your brand stand out online.';
-        document.getElementById('hero-btn').innerText = 'Calculate Website Price →';
-
-        document.getElementById('services-title').innerText = 'What I Offer';
-        document.getElementById('srv1-title').innerText = 'Landing Page';
-        document.getElementById('srv1-desc').innerText = 'High-converting single-page website designed to showcase and sell your product or service fast.';
-        document.getElementById('srv2-title').innerText = 'Business Website';
-        document.getElementById('srv2-desc').innerText = 'Multi-page corporate website complete with service catalogs, interactive menus, and booking forms.';
-        document.getElementById('srv3-title').innerText = 'Mobile Responsive';
-        document.getElementById('srv3-desc').innerText = 'Every website adapts seamlessly across desktop monitors, smartphones, and tablets.';
-
-        document.getElementById('projects-title').innerText = 'Featured Projects';
-        document.getElementById('proj-tag').innerText = 'LUXURY DESIGN';
-        document.getElementById('proj-title').innerText = 'Aroma Reserve — Coffee Lounge';
-        document.getElementById('proj-desc').innerText = 'Premium boutique coffee house website featuring a curated menu and online table reservation system.';
-        document.getElementById('proj-link').innerText = 'View Live Site ↗';
-
-        document.getElementById('calc-title').innerText = 'Estimate Website Cost';
-        document.getElementById('calc-info').innerHTML = 'Price per page: <strong>$40</strong> (Get <strong>20% OFF</strong> for more than 5 pages)';
-        document.getElementById('gverdebisRaodenoba').placeholder = 'Enter number of pages...';
-        document.getElementById('calc-btn').innerText = 'Calculate Price';
+      if (labLang === 'en') {
+        st.innerText = reagents[key] ? '✔ Added' : '+ Add';
       } else {
-        document.getElementById('nav-services').innerText = 'სერვისები';
-        document.getElementById('nav-projects').innerText = 'ნამუშევრები';
-        document.getElementById('nav-calc').innerText = 'ფასის დათვლა';
-        document.getElementById('nav-contact').innerText = 'კონტაქტი';
+        st.innerText = reagents[key] ? '✔ დამატებულია' : '+ დამატება';
+      }
+      updateReactor();
+    }
 
-        document.getElementById('hero-title').innerHTML = 'ვქმნი თანამედროვე <span class="gradient-text">ვებსაიტებს</span> თქვენი ბიზნესისთვის';
-        document.getElementById('hero-desc').innerText = 'გამჭვირვალე, სიღრმისეული 3D ვიზუალისა და სწრაფი ფუნქციონალის მქონე ვებგვერდები, რომლებიც თქვენს ბრენდს გამორჩეულს ხდის.';
-        document.getElementById('hero-btn').innerText = 'გამოთვალე საიტის ფასი →';
+    function updateReactor() {
+      const count = Object.values(reagents).filter(Boolean).length;
+      const orb = document.getElementById('reactorOrb');
+      const title = document.getElementById('reactorStatusTitle');
+      const desc = document.getElementById('reactorStatusDesc');
+      const log = document.getElementById('formulaLog');
+      const monitor = document.getElementById('monitorBox');
 
-        document.getElementById('services-title').innerText = 'რას გთავაზობთ';
-        document.getElementById('srv1-title').innerText = 'სავიზიტო საიტი';
-        document.getElementById('srv1-desc').innerText = 'ერთგვერდიანი ეფექტური საიტი (Landing Page) თქვენი სერვისის ან პროდუქტის სწრაფად გასაყიდად.';
-        document.getElementById('srv2-title').innerText = 'ბიზნეს ვებსაიტი';
-        document.getElementById('srv2-desc').innerText = 'მრავალგვერდიანი საიტი კომპანიებისთვის — სერვისების აღწერით, მენიუთი და ჯავშნის სისტემით.';
-        document.getElementById('srv3-title').innerText = 'მობილური ადაპტაცია';
-        document.getElementById('srv3-desc').innerText = 'ყველა საიტი იდეალურად ერგება როგორც კომპიუტერის ეკრანს, ისე სმარტფონსა და პლანშეტს.';
-
-        document.getElementById('projects-title').innerText = 'ჩემი ნამუშევრები';
-        document.getElementById('proj-tag').innerText = 'LUXURY დიზაინი';
-        document.getElementById('proj-title').innerText = 'Aroma Reserve — ყავის სახლი';
-        document.getElementById('proj-desc').innerText = 'პრემიუმ დიზაინის ვებსაიტი მენიუს კოლექციითა და მაგიდის ონლაინ დაჯავშნის ფუნქციონალით.';
-        document.getElementById('proj-link').innerText = 'საიტის ნახვა ↗';
-
-        document.getElementById('calc-title').innerText = 'გამოთვალეთ საიტის ღირებულება';
-        document.getElementById('calc-info').innerHTML = '1 გვერდის ფასი: <strong>100₾</strong> (5-ზე მეტ გვერდზე მოქმედებს <strong>20% ფასდაკლება</strong>)';
-        document.getElementById('gverdebisRaodenoba').placeholder = 'შეიყვანეთ გვერდების რაოდენობა...';
-        document.getElementById('calc-btn').innerText = 'ფასის დათვლა';
+      if (count === 0) {
+        orb.innerText = '🧪';
+        orb.style.background = 'radial-gradient(circle, rgba(0,245,212,0.25) 0%, transparent 70%)';
+        monitor.style.borderColor = 'rgba(139, 92, 246, 0.35)';
+        title.innerText = labLang === 'en' ? 'Reactor on Standby' : 'რეაქტორი მოლოდინის რეჟიმშია';
+        desc.innerText = labLang === 'en' ? 'Select elements on the left to start synthesis.' : 'აირჩიე ელემენტები მარცხნივ სინთეზის დასაწყებად.';
+        log.innerText = 'H₂O + 0% CODE';
+      } else if (count === 1) {
+        orb.innerText = '⚗️';
+        orb.style.background = 'radial-gradient(circle, rgba(0,245,212,0.5) 0%, transparent 70%)';
+        title.innerText = labLang === 'en' ? 'Reaction Started (33%)' : 'რეაქცია დაიწყო (33%)';
+        desc.innerText = labLang === 'en' ? 'Base molecular structure is forming. Add more reagents!' : 'საბაზისო სტრუქტურა ყალიბდება. დაამატე შემდეგი კომპონენტი!';
+        log.innerText = 'SYNTHESIS: 33% • BUBBLING...';
+      } else if (count === 2) {
+        orb.innerText = '⚡';
+        orb.style.background = 'radial-gradient(circle, rgba(139,92,246,0.65) 0%, transparent 70%)';
+        title.innerText = labLang === 'en' ? 'High Energy Synthesis (66%)' : 'აქტიური სინთეზი (66%)';
+        desc.innerText = labLang === 'en' ? 'Almost there! One final element needed for full launch.' : 'თითქმის მზადაა! დარჩა ბოლო ელემენტი სრული რეაქციისთვის.';
+        log.innerText = 'ENERGY LEVEL: 66% • CHARGING...';
+      } else {
+        orb.innerText = '🚀';
+        orb.style.background = 'radial-gradient(circle, rgba(0,255,135,0.75) 0%, transparent 70%)';
+        monitor.style.borderColor = '#00ff87';
+        title.innerText = labLang === 'en' ? 'Success! Website Synthesized (100%)' : 'სინთეზი დასრულდა! საიტი მზადაა (100%)';
+        desc.innerText = labLang === 'en' ? 'Fast, responsive, and interactive web experience created!' : 'შეიქმნა სწრაფი, დახვეწილი და ინტერაქციული ვებ-პროდუქტი!';
+        log.innerText = 'FORMULA COMPLETE: [HTML + CSS + JS] = 100% LIVE';
       }
     }
 
-    function gamotvale() {
-      let raodenoba = document.getElementById("gverdebisRaodenoba").value;
-      let pasuxisAdgili = document.getElementById("pasuxi");
-      pasuxisAdgili.style.display = "block";
+    function setLabLang(lang) {
+      labLang = lang;
+      document.getElementById('btn-ka').classList.toggle('active', lang === 'ka');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
 
-      if (currentLang === 'en') {
-        if (raodenoba <= 0) {
-          pasuxisAdgili.innerText = "✖ Please enter at least 1 page!";
-          pasuxisAdgili.style.color = "#fca5a5";
-        } else if (raodenoba > 5) {
-          let jami = (raodenoba * 40) * 0.8;
-          pasuxisAdgili.innerText = "✔ With 20% discount: $" + jami;
-          pasuxisAdgili.style.color = "#6ee7b7";
-        } else {
-          let jami = raodenoba * 40;
-          pasuxisAdgili.innerText = "✔ Estimated price: $" + jami;
-          pasuxisAdgili.style.color = "#93c5fd";
-        }
+      if (lang === 'en') {
+        document.getElementById('nav-lab').innerText = 'Laboratory';
+        document.getElementById('nav-proj').innerText = 'Formulas';
+        document.getElementById('nav-cont').innerText = 'Contact';
+        document.getElementById('hero-badge').innerText = 'REACTION ACTIVE • DIGITAL ALCHEMY';
+        document.getElementById('hero-title').innerText = 'Websites Crafted Here';
+        document.getElementById('hero-desc').innerText = 'We fuse clean code, refined aesthetics, and interactive motion — engineering living digital experiences that captivate from the first second.';
+        document.getElementById('btn-see-proj').innerText = 'Explore Projects';
+        document.getElementById('btn-try-lab').innerText = 'Run Reaction ⚗️';
+        document.getElementById('lab-title').innerText = 'We Build Websites — Test the Reaction';
+        document.getElementById('lab-inst').innerText = 'Combine all three elements in the reactor to synthesize a modern web experience:';
+        document.getElementById('proj-title').innerText = 'Synthesized Projects';
+        document.getElementById('p1-desc').innerText = 'Quiet Luxury interactive coffee house: personal taste sommelier, filterable menu, pre-order cart, table booking, KA/EN mode, and cafe soundscape.';
+        document.getElementById('p1-btn').innerText = 'Launch Project ↗';
+        document.getElementById('p2-desc').innerText = 'Botanical online flower boutique featuring a custom hand-drawn pencil facade illustration, seasonal bouquets, and instant ordering.';
+        document.getElementById('p2-btn').innerText = 'Launch Project ↗';
+        document.getElementById('cont-title').innerText = 'Have an Idea? Let’s Synthesize It';
+        document.getElementById('cont-desc').innerText = 'Tell us about your project and let’s craft a standout website together.';
+        document.getElementById('cont-btn').innerText = 'Get in Touch ✉️';
+        document.getElementById('foot-txt').innerText = 'Modern Websites Crafted Here';
       } else {
-        if (raodenoba <= 0) {
-          pasuxisAdgili.innerText = "✖ გთხოვთ, შეიყვანოთ მინიმუმ 1 გვერდი!";
-          pasuxisAdgili.style.color = "#fca5a5";
-        } else if (raodenoba > 5) {
-          let jami = (raodenoba * 100) * 0.8;
-          pasuxisAdgili.innerText = "✔ ფასდაკლებით (20%): " + jami + " ლარი!";
-          pasuxisAdgili.style.color = "#6ee7b7";
-        } else {
-          let jami = raodenoba * 100;
-          pasuxisAdgili.innerText = "✔ სავარაუდო ფასი: " + jami + " ლარი";
-          pasuxisAdgili.style.color = "#93c5fd";
-        }
+        document.getElementById('nav-lab').innerText = 'ლაბორატორია';
+        document.getElementById('nav-proj').innerText = 'ფორმულები';
+        document.getElementById('nav-cont').innerText = 'კონტაქტი';
+        document.getElementById('hero-badge').innerText = 'რეაქცია აქტიურია • DIGITAL ALCHEMY';
+        document.getElementById('hero-title').innerText = 'აქ მზადდება საიტები';
+        document.getElementById('hero-desc').innerText = 'ჩვენ ვაერთიანებთ სუფთა კოდს, დახვეწილ დიზაინსა და ინტერაქციულ ანიმაციებს — ვქმნით ცოცხალ ციფრულ პროდუქტებს, რომლებიც მომხმარებელს პირველივე წამიდან იზიდავს.';
+        document.getElementById('btn-see-proj').innerText = 'ნამუშევრების ნახვა';
+        document.getElementById('btn-try-lab').innerText = 'რეაქციის გაშვება ⚗️';
+        document.getElementById('lab-title').innerText = 'ჩვენ ვქმნით საიტებს — სცადე რეაქცია';
+        document.getElementById('lab-inst').innerText = 'დაამატე სამივე კომპონენტი რეაქტორში და ნახე, როგორ იბადება თანამედროვე ვებ-გვერდი:';
+        document.getElementById('proj-title').innerText = 'შექმნილი პროექტები';
+        document.getElementById('p1-desc').innerText = 'Quiet Luxury სტილის ინტერაქციული ყავის სახლი: ბარისტას გემოს გიდი, ფილტრირებადი კოლექცია, წინასწარი შეკვეთის კალათა, მაგიდის რეზერვაცია, KA/EN რეჟიმი და კაფეს ხმოვანი სცენარი.';
+        document.getElementById('p1-btn').innerText = 'პროექტის გახსნა ↗';
+        document.getElementById('p2-desc').innerText = 'ბოტანიკური ესთეტიკის ონლაინ ყვავილების მაღაზია ფანქრით შესრულებული ვინტაჟური ფასადის ილუსტრაციით, სეზონური თაიგულების კატალოგითა და სწრაფი შეკვეთის ფორმით.';
+        document.getElementById('p2-btn').innerText = 'პროექტის გახსნა ↗';
+        document.getElementById('cont-title').innerText = 'გაქვს იდეა? ვაქციოთ რეალურ საიტად';
+        document.getElementById('cont-desc').innerText = 'მოგვწერე შენი ბიზნესის ან პროექტის შესახებ და ერთად შევქმნათ გამორჩეული ვებ-გვერდი.';
+        document.getElementById('cont-btn').innerText = 'დაკავშირება ✉️';
+        document.getElementById('foot-txt').innerText = 'აქ მზადდება თანამედროვე საიტები';
       }
+
+      ['html', 'css', 'js'].forEach(k => {
+        const st = document.getElementById('st-' + k);
+        if (lang === 'en') st.innerText = reagents[k] ? '✔ Added' : '+ Add';
+        else st.innerText = reagents[k] ? '✔ დამატებულია' : '+ დამატება';
+      });
+      updateReactor();
     }
   </script>
 
