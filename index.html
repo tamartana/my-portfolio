@@ -3,9 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>WEB LAB | Bespoke Web Design &amp; Digital Alchemy • London</title>
-  <link rel="stylesheet" href="https://cdn.web-fonts.ge/fonts/bpg-nino-elite-cond/css/bpg-nino-elite-cond.min.css">
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=JetBrains+Mono:wght@400;600&family=Noto+Sans+Georgian:wght@400;600;700&display=swap" rel="stylesheet">
+  <title>TAMARTANA | Bespoke Web Architecture &amp; Digital Luxury • London</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&family=Noto+Sans+Georgian:wght@300;400;500;600&display=swap" rel="stylesheet">
   <style>
     * {
       margin: 0;
@@ -16,853 +15,882 @@
       scroll-behavior: smooth;
     }
     body {
-      background-color: #060913;
-      background-image: 
-        radial-gradient(circle at 20% 20%, rgba(0, 245, 212, 0.08) 0%, transparent 45%),
-        radial-gradient(circle at 80% 70%, rgba(139, 92, 246, 0.1) 0%, transparent 50%),
-        linear-gradient(rgba(0, 245, 212, 0.03) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(0, 245, 212, 0.03) 1px, transparent 1px);
-      background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
-      color: #e2e8f0;
-      font-family: 'Space Grotesk', 'Noto Sans Georgian', sans-serif;
-      line-height: 1.7;
+      background-color: #f8f6f2;
+      color: #161616;
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Georgian', sans-serif;
+      font-weight: 300;
+      line-height: 1.75;
       overflow-x: hidden;
     }
 
+    /* ნავიგაცია */
     header {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 18px 7%;
-      background: rgba(6, 9, 19, 0.88);
-      backdrop-filter: blur(14px);
-      border-bottom: 1px solid rgba(0, 245, 212, 0.2);
+      padding: 24px 7%;
+      background: rgba(248, 246, 242, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid #e4dfd6;
       position: sticky;
       top: 0;
       z-index: 100;
       flex-wrap: wrap;
-      gap: 12px;
+      gap: 16px;
     }
-    .lab-logo {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 24px;
-      font-weight: 700;
-      letter-spacing: 1.5px;
-      color: #00f5d4;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      text-shadow: 0 0 15px rgba(0, 245, 212, 0.4);
+    .studio-brand {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 23px;
+      font-weight: 600;
+      letter-spacing: 4px;
+      color: #161616;
+      text-transform: uppercase;
+      text-decoration: none;
     }
-    .lab-logo span {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 12px;
-      background: rgba(0, 245, 212, 0.12);
-      border: 1px solid rgba(0, 245, 212, 0.4);
-      padding: 2px 8px;
-      border-radius: 4px;
-      color: #00ff87;
+    .studio-brand span {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 11px;
+      font-weight: 400;
+      letter-spacing: 2px;
+      color: #7a746b;
+      margin-left: 10px;
     }
     .nav-right {
       display: flex;
       align-items: center;
-      gap: 24px;
+      gap: 28px;
       flex-wrap: wrap;
     }
     nav a {
-      color: #cbd5e1;
+      color: #161616;
       text-decoration: none;
-      margin-left: 22px;
-      font-size: 15px;
-      font-weight: 600;
-      transition: all 0.3s ease;
+      margin-left: 24px;
+      font-size: 12px;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      font-weight: 400;
+      transition: opacity 0.25s ease;
     }
     nav a:hover {
-      color: #00f5d4;
-      text-shadow: 0 0 10px rgba(0, 245, 212, 0.5);
+      opacity: 0.5;
     }
     .lang-switch {
       display: flex;
-      border: 1px solid rgba(0, 245, 212, 0.35);
-      border-radius: 20px;
-      overflow: hidden;
+      border: 1px solid #ccc6bc;
     }
     .lang-btn {
       background: transparent;
       border: none;
-      color: #94a3b8;
-      padding: 5px 12px;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 13px;
-      font-weight: 600;
+      color: #7a746b;
+      padding: 5px 11px;
+      font-size: 11px;
+      letter-spacing: 1px;
+      font-weight: 500;
       cursor: pointer;
-      transition: all 0.25s ease;
+      transition: all 0.2s ease;
     }
     .lang-btn.active {
-      background: #00f5d4;
-      color: #060913;
+      background: #161616;
+      color: #f8f6f2;
     }
 
     .container {
-      max-width: 1200px;
+      max-width: 1220px;
       margin: 0 auto;
       padding: 0 7%;
     }
 
+    /* მთავარი სექცია */
     .hero {
-      padding: 85px 0 70px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 40px;
+      padding: 105px 0 95px;
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 60px;
+      align-items: end;
     }
-    .hero-text {
-      max-width: 600px;
-    }
-    .status-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 13px;
-      color: #00ff87;
-      background: rgba(0, 255, 135, 0.08);
-      border: 1px solid rgba(0, 255, 135, 0.35);
-      padding: 6px 14px;
-      border-radius: 30px;
+    .eyebrow {
+      font-size: 11px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #7a746b;
       margin-bottom: 20px;
-    }
-    .pulse-dot {
-      width: 8px;
-      height: 8px;
-      background: #00ff87;
-      border-radius: 50%;
-      box-shadow: 0 0 10px #00ff87;
-      animation: pulse 1.5s infinite;
-    }
-    @keyframes pulse {
-      0%, 100% { transform: scale(1); opacity: 1; }
-      50% { transform: scale(1.4); opacity: 0.5; }
+      font-weight: 500;
     }
     .hero h1 {
-      font-size: 52px;
-      line-height: 1.15;
-      font-weight: 700;
-      margin-bottom: 20px;
-      background: linear-gradient(135deg, #ffffff 30%, #00f5d4 70%, #8b5cf6 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 62px;
+      line-height: 1.08;
+      font-weight: 400;
+      color: #161616;
+      margin-bottom: 26px;
     }
-    .hero p {
+    .hero h1 em {
+      font-style: italic;
+      color: #5e584f;
+    }
+    .hero-lead {
       font-size: 17px;
-      color: #94a3b8;
-      margin-bottom: 34px;
+      color: #4f4b44;
+      max-width: 540px;
+      margin-bottom: 40px;
     }
-    .hero-btns {
+    .hero-cta {
       display: flex;
-      gap: 16px;
+      gap: 18px;
       flex-wrap: wrap;
     }
-    .btn-neon {
-      background: linear-gradient(90deg, #00f5d4, #00ff87);
-      color: #060913;
-      padding: 13px 30px;
-      border-radius: 6px;
-      font-weight: 700;
-      font-size: 16px;
+    .btn-dark {
+      background: #161616;
+      color: #f8f6f2;
+      border: 1px solid #161616;
+      padding: 15px 34px;
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
       text-decoration: none;
-      border: none;
       cursor: pointer;
-      box-shadow: 0 0 25px rgba(0, 245, 212, 0.35);
-      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      transition: all 0.3s ease;
     }
-    .btn-neon:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 0 35px rgba(0, 245, 212, 0.6);
+    .btn-dark:hover {
+      background: transparent;
+      color: #161616;
     }
-    .btn-ghost {
-      background: rgba(139, 92, 246, 0.1);
-      color: #c4b5fd;
-      border: 1px solid rgba(139, 92, 246, 0.45);
-      padding: 13px 28px;
-      border-radius: 6px;
-      font-weight: 600;
-      font-size: 16px;
+    .btn-light {
+      background: transparent;
+      color: #161616;
+      border: 1px solid #bdb7ac;
+      padding: 15px 30px;
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
       text-decoration: none;
-      transition: all 0.25s ease;
+      cursor: pointer;
+      transition: all 0.3s ease;
     }
-    .btn-ghost:hover {
-      background: rgba(139, 92, 246, 0.22);
-      border-color: #a78bfa;
+    .btn-light:hover {
+      border-color: #161616;
     }
 
-    .lab-visual {
-      width: 420px;
-      position: relative;
+    /* მარჯვენა მინიმალისტური სტუდიის სპეციფიკაცია */
+    .hero-aside {
+      border-left: 1px solid #ded8ce;
+      padding-left: 34px;
       display: flex;
-      justify-content: center;
-      align-items: center;
+      flex-direction: column;
+      gap: 22px;
     }
-    .bubble {
-      animation: rise 3s infinite ease-in;
+    .aside-stat strong {
+      display: block;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 32px;
+      font-weight: 400;
+      line-height: 1.1;
+      color: #161616;
     }
-    .b1 { animation-delay: 0s; }
-    .b2 { animation-delay: 1s; }
-    .b3 { animation-delay: 2s; }
-    .b4 { animation-delay: 0.5s; }
-    @keyframes rise {
-      0% { transform: translateY(0) scale(0.8); opacity: 0.9; }
-      100% { transform: translateY(-95px) scale(1.3); opacity: 0; }
-    }
-    .orbit-spin {
-      transform-origin: 200px 190px;
-      animation: spinSlow 16s linear infinite;
-    }
-    @keyframes spinSlow {
-      from { transform: rotate(0deg); }
-      to { transform: rotate(360deg); }
+    .aside-stat span {
+      font-size: 12px;
+      letter-spacing: 1px;
+      color: #7a746b;
     }
 
     section {
-      padding: 75px 0;
-      border-top: 1px solid rgba(0, 245, 212, 0.1);
+      padding: 95px 0;
+      border-top: 1px solid #e4dfd6;
     }
     .sec-head {
-      text-align: center;
-      margin-bottom: 48px;
-    }
-    .sec-code {
-      font-family: 'JetBrains Mono', monospace;
-      color: #00f5d4;
-      font-size: 14px;
-      letter-spacing: 2px;
-      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 56px;
+      flex-wrap: wrap;
+      gap: 20px;
     }
     .sec-title {
-      font-size: 36px;
-      font-weight: 700;
-      color: #ffffff;
-    }
-
-    .reactor-box {
-      background: rgba(13, 19, 36, 0.85);
-      border: 1px solid rgba(0, 245, 212, 0.25);
-      border-radius: 16px;
-      padding: 40px;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 36px;
-      align-items: center;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
-    }
-    .reagents-list {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-      margin: 22px 0;
-    }
-    .reagent-btn {
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid rgba(0, 245, 212, 0.3);
-      color: #e2e8f0;
-      padding: 14px 18px;
-      border-radius: 10px;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 14px;
-      cursor: pointer;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      transition: all 0.3s ease;
-    }
-    .reagent-btn:hover {
-      border-color: #00f5d4;
-      background: rgba(0, 245, 212, 0.08);
-    }
-    .reagent-btn.added {
-      background: rgba(0, 255, 135, 0.14);
-      border-color: #00ff87;
-      color: #00ff87;
-    }
-    .reaction-monitor {
-      background: #050811;
-      border: 1px solid rgba(139, 92, 246, 0.35);
-      border-radius: 12px;
-      padding: 28px;
-      text-align: center;
-      min-height: 270px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      position: relative;
-      overflow: hidden;
-    }
-    .liquid-glow {
-      width: 110px;
-      height: 110px;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(0,245,212,0.3) 0%, transparent 70%);
-      margin-bottom: 16px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      font-family: 'Cormorant Garamond', serif;
       font-size: 42px;
-      transition: all 0.5s ease;
-    }
-    .formula-log {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 13px;
-      color: #00f5d4;
-      margin-top: 10px;
+      font-weight: 400;
+      line-height: 1.15;
     }
 
-    .projects-grid {
+    /* შერჩეული ნამუშევრები (4 პროექტი) */
+    .portfolio-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
-      gap: 28px;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 42px;
     }
-    .element-card {
-      background: rgba(13, 19, 36, 0.85);
-      border: 1px solid rgba(0, 245, 212, 0.22);
-      border-radius: 14px;
-      padding: 30px;
-      position: relative;
-      transition: all 0.35s ease;
+    .project-item {
+      background: #fcfbf9;
+      border: 1px solid #e4dfd6;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+      transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
     }
-    .element-card:hover {
-      transform: translateY(-6px);
-      border-color: #00f5d4;
-      box-shadow: 0 15px 40px rgba(0, 245, 212, 0.15);
+    .project-item:hover {
+      transform: translateY(-5px);
+      border-color: #b8b0a4;
+      box-shadow: 0 22px 45px rgba(22, 22, 22, 0.05);
     }
-    .element-badge {
-      display: inline-flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      width: 68px;
-      height: 68px;
-      border: 1.5px solid #00f5d4;
-      border-radius: 8px;
-      background: rgba(0, 245, 212, 0.08);
-      margin-bottom: 18px;
-      font-family: 'Space Grotesk', sans-serif;
-    }
-    .element-badge small {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 10px;
-      color: #00ff87;
-    }
-    .element-badge strong {
-      font-size: 24px;
-      color: #ffffff;
-      line-height: 1.1;
-    }
-    .element-card h3 {
-      font-size: 22px;
-      color: #ffffff;
-      margin-bottom: 10px;
-    }
-    .element-card p {
-      font-size: 15px;
-      color: #94a3b8;
-      margin-bottom: 20px;
-    }
-    .tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 22px;
-    }
-    .tags span {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 12px;
-      background: rgba(139, 92, 246, 0.14);
-      color: #c4b5fd;
-      padding: 4px 10px;
-      border-radius: 4px;
-    }
-    .card-link {
-      display: inline-block;
-      text-align: center;
-      background: rgba(0, 245, 212, 0.1);
-      border: 1px solid #00f5d4;
-      color: #00f5d4;
-      padding: 10px 18px;
-      border-radius: 6px;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 14px;
-      transition: all 0.25s ease;
-    }
-    .card-link:hover {
-      background: #00f5d4;
-      color: #060913;
-    }
-
-    /* კონტაქტის რეაქტორი */
-    .contact-grid {
-      background: linear-gradient(135deg, rgba(13, 19, 36, 0.92), rgba(24, 16, 48, 0.92));
-      border: 1px solid rgba(139, 92, 246, 0.35);
-      border-radius: 16px;
-      padding: 42px;
-      display: grid;
-      grid-template-columns: 1fr 1.1fr;
-      gap: 36px;
-      align-items: center;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
-    }
-    .social-pills {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      margin-top: 24px;
-    }
-    .social-pill {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 12px 18px;
-      border-radius: 8px;
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(0, 245, 212, 0.25);
-      color: #e2e8f0;
-      text-decoration: none;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 14px;
-      transition: all 0.25s ease;
-    }
-    .social-pill:hover {
-      border-color: #00ff87;
-      background: rgba(0, 255, 135, 0.1);
-      transform: translateX(4px);
-    }
-    .lab-form {
-      background: #050811;
-      border: 1px solid rgba(0, 245, 212, 0.25);
-      border-radius: 12px;
+    .project-preview {
+      height: 220px;
       padding: 28px;
       display: flex;
-      flex-direction: column;
-      gap: 14px;
+      align-items: center;
+      justify-content: center;
+      border-bottom: 1px solid #e4dfd6;
+      position: relative;
     }
-    .lab-form input, .lab-form select, .lab-form textarea {
+    .prev-arch { background: #efece4; }
+    .prev-perfume { background: #141210; }
+    .prev-flora { background: #f2ede2; }
+    .prev-cafe { background: #261e18; }
+
+    .project-num {
+      position: absolute;
+      top: 18px;
+      left: 22px;
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+    .project-content {
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1;
+    }
+    .project-sector {
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #7a746b;
+      margin-bottom: 8px;
+    }
+    .project-content h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 28px;
+      font-weight: 500;
+      margin-bottom: 12px;
+    }
+    .project-content p {
+      font-size: 14px;
+      color: #57524a;
+      margin-bottom: 24px;
+    }
+    .project-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1px solid #eeeae2;
+      padding-top: 18px;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .tech-list {
+      font-size: 11px;
+      letter-spacing: 1px;
+      color: #7a746b;
+    }
+    .visit-link {
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #161616;
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1px solid #161616;
+      padding-bottom: 3px;
+      transition: opacity 0.25s ease;
+    }
+    .visit-link:hover {
+      opacity: 0.55;
+    }
+
+    /* მომსახურება და გამჭვირვალე ფასების კალკულატორი */
+    .estimator-panel {
+      background: #f0ece3;
+      border: 1px solid #dfd9ce;
+      padding: 50px;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 50px;
+      align-items: start;
+    }
+    .step-label {
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #5e584f;
+      font-weight: 500;
+      margin-bottom: 12px;
+      display: block;
+    }
+    .pkg-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+    .pkg-btn {
+      background: #f8f6f2;
+      border: 1px solid #cfc9be;
+      padding: 16px 12px;
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+    .pkg-btn strong {
+      display: block;
+      font-size: 13px;
+      font-weight: 500;
+      color: #161616;
+      margin-bottom: 4px;
+    }
+    .pkg-btn span {
+      font-size: 12px;
+      color: #7a746b;
+    }
+    .pkg-btn.active {
+      background: #161616;
+      border-color: #161616;
+    }
+    .pkg-btn.active strong {
+      color: #f8f6f2;
+    }
+    .pkg-btn.active span {
+      color: #b8b2a8;
+    }
+
+    .addons-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .addon-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #f8f6f2;
+      border: 1px solid #d8d2c7;
+      padding: 13px 16px;
+      font-size: 13px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .addon-item.selected {
+      border-color: #161616;
+      background: #ebe6dc;
+      font-weight: 500;
+    }
+
+    .quote-card {
+      background: #fcfbf9;
+      border: 1px solid #dfd9ce;
+      padding: 38px;
+    }
+    .quote-price {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 52px;
+      font-weight: 400;
+      line-height: 1.05;
+      margin: 12px 0 20px;
+      color: #161616;
+    }
+    .quote-meta {
+      border-top: 1px solid #ebe6dc;
+      padding: 11px 0;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      color: #57524a;
+    }
+
+    /* კონტაქტი */
+    .contact-layout {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 56px;
+      align-items: start;
+    }
+    .direct-links {
+      margin-top: 26px;
+      border-top: 1px solid #e4dfd6;
+    }
+    .direct-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 0;
+      border-bottom: 1px solid #e4dfd6;
+      text-decoration: none;
+      color: #161616;
+      font-size: 14px;
+      transition: opacity 0.25s ease;
+    }
+    .direct-row:hover {
+      opacity: 0.6;
+    }
+    .direct-row span:first-child {
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #7a746b;
+    }
+
+    .inquiry-form {
+      background: #fcfbf9;
+      border: 1px solid #e4dfd6;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .inquiry-form input, .inquiry-form select, .inquiry-form textarea {
       width: 100%;
-      padding: 12px 14px;
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(0, 245, 212, 0.3);
-      border-radius: 6px;
-      color: #ffffff;
-      font-family: 'Space Grotesk', 'Noto Sans Georgian', sans-serif;
+      padding: 14px 16px;
+      background: #f8f6f2;
+      border: 1px solid #d5cfc4;
+      color: #161616;
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Georgian', sans-serif;
       font-size: 14px;
       outline: none;
     }
-    .lab-form select option {
-      background: #0d1324;
-      color: #ffffff;
+    .inquiry-form input:focus, .inquiry-form select:focus, .inquiry-form textarea:focus {
+      border-color: #161616;
     }
-    .lab-form input:focus, .lab-form select:focus, .lab-form textarea:focus {
-      border-color: #00ff87;
-    }
-    .signal-status {
-      font-family: 'JetBrains Mono', monospace;
+    .form-msg {
       font-size: 13px;
-      color: #00ff87;
+      color: #161616;
       min-height: 20px;
-      text-align: center;
     }
 
     footer {
-      text-align: center;
-      padding: 36px 0;
-      border-top: 1px solid rgba(0, 245, 212, 0.12);
-      color: #64748b;
-      font-size: 14px;
+      padding: 44px 7%;
+      border-top: 1px solid #e4dfd6;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 12px;
+      letter-spacing: 1.5px;
+      color: #7a746b;
     }
 
-    @media (max-width: 900px) {
-      .hero { flex-direction: column; text-align: center; }
-      .hero-btns { justify-content: center; }
-      .lab-visual { width: 320px; }
-      .reactor-box, .contact-grid { grid-template-columns: 1fr; }
+    @media (max-width: 940px) {
+      .hero, .portfolio-grid, .estimator-panel, .contact-layout {
+        grid-template-columns: 1fr;
+      }
+      .hero h1 { font-size: 44px; }
+      .hero-aside { border-left: none; border-top: 1px solid #ded8ce; padding-left: 0; padding-top: 24px; flex-direction: row; flex-wrap: wrap; gap: 32px; }
+      .pkg-grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
 <body>
 
   <header>
-    <div class="lab-logo">⚗️ WEB LAB <span>LONDON • v3.0</span></div>
+    <a href="#" class="studio-brand">TAMARTANA <span>LONDON, UK</span></a>
     <div class="nav-right">
       <nav>
-        <a href="#reactor" id="nav-lab">Laboratory</a>
-        <a href="#projects" id="nav-proj">Formulas</a>
-        <a href="#contact" id="nav-cont">Contact</a>
+        <a href="#works" id="nav-works">Selected Works</a>
+        <a href="#estimator" id="nav-est">Investment</a>
+        <a href="#contact" id="nav-con">Inquire</a>
       </nav>
       <div class="lang-switch">
-        <button class="lang-btn active" id="btn-en" onclick="setLabLang('en')">EN</button>
-        <button class="lang-btn" id="btn-ka" onclick="setLabLang('ka')">KA</button>
+        <button class="lang-btn active" id="btn-en" onclick="setStudioLang('en')">EN</button>
+        <button class="lang-btn" id="btn-ka" onclick="setStudioLang('ka')">KA</button>
       </div>
     </div>
   </header>
 
   <div class="container">
-    <section class="hero">
-      <div class="hero-text">
-        <div class="status-pill">
-          <span class="pulse-dot"></span>
-          <span id="hero-badge">BASED IN LONDON, UK • DIGITAL ALCHEMY</span>
-        </div>
-        <h1 id="hero-title">Websites Crafted Here</h1>
-        <p id="hero-desc">We fuse clean code, bespoke luxury aesthetics, and interactive motion — engineering living digital experiences in London for brands that want to stand out from the first second.</p>
-        <div class="hero-btns">
-          <a href="#projects" class="btn-neon" id="btn-see-proj">Explore Formulas</a>
-          <a href="#reactor" class="btn-ghost" id="btn-try-lab">Run Reaction ⚗️</a>
+    <!-- HERO -->
+    <section class="hero" style="border-top:none;">
+      <div>
+        <div class="eyebrow" id="hero-eye">Digital Design &amp; Front-End Studio • London</div>
+        <h1 id="hero-title">Quiet Luxury <em>Digital Flagships</em></h1>
+        <p class="hero-lead" id="hero-desc">We design and engineer serene, functional websites for architecture studios, independent boutiques, perfumers, and hospitality brands in London and beyond.</p>
+        <div class="hero-cta">
+          <a href="#works" class="btn-dark" id="hero-btn1">Explore Portfolio</a>
+          <a href="#estimator" class="btn-light" id="hero-btn2">Estimate Project</a>
         </div>
       </div>
 
-      <div class="lab-visual">
-        <svg viewBox="0 0 400 380" width="100%" fill="none">
-          <defs>
-            <linearGradient id="flaskLiquid" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stop-color="#00f5d4" stop-opacity="0.85"/>
-              <stop offset="50%" stop-color="#00ff87" stop-opacity="0.75"/>
-              <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.9"/>
-            </linearGradient>
-          </defs>
-          <g class="orbit-spin">
-            <ellipse cx="200" cy="190" rx="165" ry="55" stroke="rgba(0, 245, 212, 0.25)" stroke-width="1.5" transform="rotate(-25 200 190)"/>
-            <ellipse cx="200" cy="190" rx="165" ry="55" stroke="rgba(139, 92, 246, 0.3)" stroke-width="1.5" transform="rotate(35 200 190)"/>
-            <circle cx="52" cy="130" r="5" fill="#00f5d4"/>
-            <circle cx="345" cy="255" r="6" fill="#8b5cf6"/>
-          </g>
-          <path d="M170 55 H230 M180 55 V125 L105 295 C98 312, 110 330, 128 330 H272 C290 330, 302 312, 295 295 L220 125 V55" 
-                stroke="#00f5d4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M142 225 Q200 212, 258 225 L290 295 C295 308, 286 322, 272 322 H128 C114 322, 105 308, 110 295 Z" 
-                fill="url(#flaskLiquid)"/>
-          <circle class="bubble b1" cx="175" cy="280" r="6" fill="#ffffff" fill-opacity="0.8"/>
-          <circle class="bubble b2" cx="215" cy="295" r="8" fill="#00f5d4" fill-opacity="0.9"/>
-          <circle class="bubble b3" cx="195" cy="260" r="5" fill="#00ff87" fill-opacity="0.9"/>
-          <circle class="bubble b4" cx="230" cy="270" r="4" fill="#ffffff" fill-opacity="0.7"/>
-          <line x1="185" y1="165" x2="202" y2="165" stroke="#ffffff" stroke-opacity="0.5" stroke-width="2"/>
-          <line x1="175" y1="195" x2="198" y2="195" stroke="#ffffff" stroke-opacity="0.5" stroke-width="2"/>
-          <line x1="165" y1="255" x2="195" y2="255" stroke="#ffffff" stroke-opacity="0.6" stroke-width="2"/>
-        </svg>
+      <div class="hero-aside">
+        <div class="aside-stat">
+          <strong>04</strong>
+          <span id="stat1">Bespoke Live Concepts</span>
+        </div>
+        <div class="aside-stat">
+          <strong>100%</strong>
+          <span id="stat2">Hand-Crafted Clean Code</span>
+        </div>
+        <div class="aside-stat">
+          <strong>UK / EN</strong>
+          <span id="stat3">London-Based Studio</span>
+        </div>
       </div>
     </section>
 
-    <section id="reactor">
+    <!-- შერჩეული ნამუშევრები (4 პროექტი) -->
+    <section id="works">
       <div class="sec-head">
-        <div class="sec-code" id="lab-code">// INTERACTIVE SYNTHESIS LAB</div>
-        <h2 class="sec-title" id="lab-title">We Build Websites — Test the Reaction</h2>
-      </div>
-
-      <div class="reactor-box">
         <div>
-          <p id="lab-inst" style="color:#cbd5e1; font-size:16px;">Combine all three core elements in the reactor to synthesize a modern, high-converting web experience:</p>
-          <div class="reagents-list">
-            <button class="reagent-btn" id="r-html" onclick="toggleReagent('html')">
-              <span id="lbl-r-html">[01] HTML5 + Semantic Architecture</span>
-              <span id="st-html">+ Add</span>
-            </button>
-            <button class="reagent-btn" id="r-css" onclick="toggleReagent('css')">
-              <span id="lbl-r-css">[02] CSS3 + Visual Alchemy &amp; Motion</span>
-              <span id="st-css">+ Add</span>
-            </button>
-            <button class="reagent-btn" id="r-js" onclick="toggleReagent('js')">
-              <span id="lbl-r-js">[03] JavaScript + Interactive Logic</span>
-              <span id="st-js">+ Add</span>
-            </button>
+          <div class="eyebrow" id="works-eye">Curated Showcase</div>
+          <h2 class="sec-title" id="works-title">Selected Digital Flagships</h2>
+        </div>
+      </div>
+
+      <div class="portfolio-grid">
+        <!-- 01: Atelier Vane -->
+        <div class="project-item">
+          <div class="project-preview prev-arch">
+            <span class="project-num" style="color:#78736a;">01 / ARCHITECTURE</span>
+            <svg viewBox="0 0 220 120" width="180" fill="none">
+              <rect x="30" y="15" width="160" height="90" stroke="#181818" stroke-width="1.2"/>
+              <line x1="30" y1="60" x2="190" y2="60" stroke="#181818" stroke-width="0.9"/>
+              <rect x="65" y="28" width="32" height="22" stroke="#181818" stroke-width="0.9"/>
+              <rect x="123" y="28" width="32" height="22" stroke="#181818" stroke-width="0.9"/>
+              <path d="M96 105 V76 A14 14 0 0 1 124 76 V105" stroke="#181818" stroke-width="1"/>
+            </svg>
+          </div>
+          <div class="project-content">
+            <div>
+              <div class="project-sector">Chelsea, London • Architecture &amp; Interiors</div>
+              <h3>Atelier Vane</h3>
+              <p id="p1-desc">Editorial architectural monograph featuring an interactive floor-area &amp; RIBA service fee estimator, filterable residential commissions, and private consultation booking.</p>
+            </div>
+            <div class="project-footer">
+              <span class="tech-list">Interactive Estimator • EN / KA</span>
+              <a href="https://tamartana.github.io/architecture/" target="_blank" class="visit-link" id="p1-link">Visit Live Site ↗</a>
+            </div>
           </div>
         </div>
 
-        <div class="reaction-monitor" id="monitorBox">
-          <div class="liquid-glow" id="reactorOrb">🧪</div>
-          <h3 id="reactorStatusTitle" style="color:#ffffff; font-size:20px;">Reactor on Standby</h3>
-          <p id="reactorStatusDesc" style="color:#94a3b8; font-size:14px; margin-top:6px;">Select elements on the left to start synthesis.</p>
-          <div class="formula-log" id="formulaLog">H₂O + 0% CODE</div>
+        <!-- 02: L'Essence Mayfair -->
+        <div class="project-item">
+          <div class="project-preview prev-perfume">
+            <span class="project-num" style="color:#d4af37;">02 / HAUTE PARFUMERIE</span>
+            <svg viewBox="0 0 200 130" width="150" fill="none">
+              <rect x="82" y="16" width="36" height="20" rx="2" stroke="#d4af37" stroke-width="1.4"/>
+              <rect x="58" y="36" width="84" height="80" rx="6" stroke="#d4af37" stroke-width="1.5"/>
+              <rect x="72" y="54" width="56" height="44" stroke="#d4af37" stroke-width="0.9"/>
+              <text x="100" y="79" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="11" fill="#d4af37" letter-spacing="2">L'ESSENCE</text>
+            </svg>
+          </div>
+          <div class="project-content">
+            <div>
+              <div class="project-sector">Mayfair, London • Niche Perfumery</div>
+              <h3>L'Essence Mayfair</h3>
+              <p id="p2-desc">Bespoke fragrance house with Scent Alchemist consultation, live bottle monogram engraving, handwritten calligraphy gift cards, persistent bag, and French chanson waltz.</p>
+            </div>
+            <div class="project-footer">
+              <span class="tech-list">Live Engraving • Web Audio • Cart</span>
+              <a href="https://tamartana.github.io/perfume/" target="_blank" class="visit-link" id="p2-link">Visit Live Site ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 03: Flora Boutique -->
+        <div class="project-item">
+          <div class="project-preview prev-flora">
+            <span class="project-num" style="color:#6d7b5e;">03 / BOTANICAL ATELIER</span>
+            <svg viewBox="0 0 200 130" width="160" fill="none">
+              <path d="M55 110 V52 A45 45 0 0 1 145 52 V110 Z" stroke="#6d7b5e" stroke-width="1.4"/>
+              <circle cx="100" cy="54" r="14" stroke="#8a7a5c" stroke-width="1.1"/>
+              <line x1="100" y1="68" x2="100" y2="100" stroke="#6d7b5e" stroke-width="1.2"/>
+            </svg>
+          </div>
+          <div class="project-content">
+            <div>
+              <div class="project-sector">Floral Design &amp; Gifting</div>
+              <h3>Flora Boutique</h3>
+              <p id="p3-desc">Architectural facade engraving with botanical garlands, interactive occasion mood matcher, custom bouquet stem builder, and persistent localStorage shopping basket.</p>
+            </div>
+            <div class="project-footer">
+              <span class="tech-list">SVG Facade • Bouquet Builder</span>
+              <a href="https://tamartana.github.io/flowers/" target="_blank" class="visit-link" id="p3-link">Visit Live Site ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 04: Aroma Reserve -->
+        <div class="project-item">
+          <div class="project-preview prev-cafe">
+            <span class="project-num" style="color:#c8a97e;">04 / HOSPITALITY</span>
+            <svg viewBox="0 0 200 130" width="160" fill="none">
+              <path d="M62 46 H138 V76 C138 96, 122 108, 100 108 C78 108, 62 96, 62 76 Z" stroke="#c8a97e" stroke-width="1.4"/>
+              <path d="M138 56 H152 C158 56, 162 62, 162 68 C162 75, 158 80, 152 80 H138" stroke="#c8a97e" stroke-width="1.4"/>
+              <line x1="52" y1="114" x2="148" y2="114" stroke="#c8a97e" stroke-width="1.2"/>
+            </svg>
+          </div>
+          <div class="project-content">
+            <div>
+              <div class="project-sector">Specialty Coffee &amp; Roastery</div>
+              <h3>Aroma Reserve</h3>
+              <p id="p4-desc">Warm Quiet Luxury coffee house featuring a personal barista sommelier, filterable menu, pre-order basket, table reservation system, and ambient cafe soundscape.</p>
+            </div>
+            <div class="project-footer">
+              <span class="tech-list">Table Booking • Ambient Audio</span>
+              <a href="https://tamartana.github.io/Cafe/" target="_blank" class="visit-link" id="p4-link">Visit Live Site ↗</a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="projects">
+    <!-- პროექტის ინვესტიციის კალკულატორი -->
+    <section id="estimator">
       <div class="sec-head">
-        <div class="sec-code" id="proj-code">// PERIODIC TABLE OF COMPLETED FORMULAS</div>
-        <h2 class="sec-title" id="proj-title">Synthesized Projects</h2>
+        <div>
+          <div class="eyebrow" id="est-eye">Transparent UK Studio Rates</div>
+          <h2 class="sec-title" id="est-title">Project Investment Estimator</h2>
+        </div>
       </div>
 
-      <div class="projects-grid">
-        <!-- ელემენტი 01: Aroma Reserve -->
-        <div class="element-card">
-          <div>
-            <div class="element-badge">
-              <small>01 • CAFE</small>
-              <strong>Ar</strong>
+      <div class="estimator-panel">
+        <div>
+          <span class="step-label" id="step1-lbl">01. Select Website Format</span>
+          <div class="pkg-grid">
+            <button class="pkg-btn" onclick="setPkg(650, 'Editorial Landing Page', 'სავიზიტო / ლენდინგ გვერდი', '5 – 7 Days', this)" id="pkg1">
+              <strong>Editorial Page</strong>
+              <span>From £650</span>
+            </button>
+            <button class="pkg-btn active" onclick="setPkg(1250, 'Boutique Business Site', 'ბიზნეს საიტი ჯავშნით', '10 – 14 Days', this)" id="pkg2">
+              <strong>Boutique Site</strong>
+              <span>From £1,250</span>
+            </button>
+            <button class="pkg-btn" onclick="setPkg(1950, 'Custom Store & Configurator', 'ონლაინ ბუტიკი და კალათა', '2 – 3 Weeks', this)" id="pkg3">
+              <strong>Bespoke Store</strong>
+              <span>From £1,950</span>
+            </button>
+          </div>
+
+          <span class="step-label" id="step2-lbl">02. Optional Functional Enhancements</span>
+          <div class="addons-list">
+            <div class="addon-item" onclick="toggleAddon(150, this)">
+              <span id="ad1-name">Bilingual Architecture (e.g. EN / KA or EN / FR)</span>
+              <span>+ £150</span>
             </div>
-            <h3 id="p1-title">Aroma Reserve — Specialty Coffee</h3>
-            <p id="p1-desc">Quiet Luxury interactive coffee house: personal taste sommelier, filterable menu, pre-order basket, table booking, bilingual EN/KA mode, and ambient cafe soundscape.</p>
-            <div class="tags">
-              <span>HTML5</span>
-              <span>CSS3 / SVG</span>
-              <span>JavaScript</span>
-              <span>Web Audio FX</span>
+            <div class="addon-item" onclick="toggleAddon(220, this)">
+              <span id="ad2-name">Interactive Price Calculator or Product Customiser</span>
+              <span>+ £220</span>
+            </div>
+            <div class="addon-item" onclick="toggleAddon(120, this)">
+              <span id="ad3-name">Bespoke SVG Architectural Illustrations &amp; Motion</span>
+              <span>+ £120</span>
             </div>
           </div>
-          <a href="https://tamartana.github.io/Cafe/" target="_blank" class="card-link" id="p1-btn">Launch Project ↗</a>
         </div>
 
-        <!-- ელემენტი 02: Flora Boutique -->
-        <div class="element-card">
-          <div>
-            <div class="element-badge" style="border-color:#00ff87; background:rgba(0,255,135,0.08);">
-              <small>02 • SHOP</small>
-              <strong>Fl</strong>
-            </div>
-            <h3 id="p2-title">Flora Boutique — Botanical Atelier</h3>
-            <p id="p2-desc">Full-screen vintage botanical facade engraving with chamomile garlands, florist mood matcher, bespoke bouquet builder, persistent localStorage basket, and EN/KA switch.</p>
-            <div class="tags">
-              <span>HTML5</span>
-              <span>SVG Engraving</span>
-              <span>Bouquet Builder</span>
-              <span>localStorage</span>
-            </div>
+        <div class="quote-card">
+          <div class="eyebrow" style="margin-bottom:4px;" id="q-eye">Estimated Studio Investment</div>
+          <div class="quote-price" id="quoteTotal">£1,250</div>
+          <div class="quote-meta">
+            <span id="q-fmt-lbl">Selected Format:</span>
+            <strong id="q-fmt-val" style="font-weight:500;">Boutique Business Site</strong>
           </div>
-          <a href="https://tamartana.github.io/flowers/" target="_blank" class="card-link" id="p2-btn">Launch Project ↗</a>
-        </div>
-
-        <!-- ელემენტი 03: L'Essence Mayfair -->
-        <div class="element-card">
-          <div>
-            <div class="element-badge" style="border-color:#a78bfa; background:rgba(139,92,246,0.12);">
-              <small>03 • LUXURY</small>
-              <strong>Es</strong>
-            </div>
-            <h3 id="p3-title">L'Essence Mayfair — London Perfumery</h3>
-            <p id="p3-desc">London haute parfumerie experience featuring shimmering gold dust particles, Scent Alchemist consultation, live bottle monogram engraving, handwritten gift cards, and French chanson waltz.</p>
-            <div class="tags">
-              <span>London UK</span>
-              <span>Live Engraving</span>
-              <span>Chanson Audio</span>
-              <span>localStorage</span>
-            </div>
+          <div class="quote-meta">
+            <span id="q-time-lbl">Estimated Delivery:</span>
+            <strong id="q-time-val" style="font-weight:500;">10 – 14 Days</strong>
           </div>
-          <a href="https://tamartana.github.io/perfume/" target="_blank" class="card-link" id="p3-btn">Launch Project ↗</a>
+          <div class="quote-meta" style="margin-bottom:24px;">
+            <span id="q-inc-lbl">Included Standard:</span>
+            <strong style="font-weight:500;">Mobile Responsive + SEO</strong>
+          </div>
+          <button class="btn-dark" style="width:100%;" onclick="sendEstimateToWhatsApp()" id="q-cta">Discuss This Estimate ↗</button>
         </div>
       </div>
     </section>
 
-    <!-- კომუნიკაციის რეაქტორი -->
+    <!-- კონტაქტი -->
     <section id="contact">
       <div class="sec-head">
-        <div class="sec-code">// INITIATE COLLABORATION • LONDON, UK</div>
-        <h2 class="sec-title" id="cont-title">Have an Idea? Let’s Synthesize It</h2>
+        <div>
+          <div class="eyebrow" id="con-eye">New Commissions • London, UK</div>
+          <h2 class="sec-title" id="con-title">Begin a Project</h2>
+        </div>
       </div>
 
-      <div class="contact-grid">
+      <div class="contact-layout">
         <div>
-          <p id="cont-desc" style="color:#cbd5e1; font-size:16px;">Choose your preferred channel or send a direct project brief — our London studio is ready to engineer a bespoke website for your brand.</p>
-          <div class="social-pills">
-            <a href="https://wa.me/447474611593" target="_blank" class="social-pill">
-              <span>💬 WhatsApp UK Direct</span>
-              <span style="color:#00ff87;">ONLINE ↗</span>
+          <p id="con-desc" style="font-size:15px; color:#4f4b44;">Whether launching a new London venture or refining an established brand’s digital presence, reach out directly via WhatsApp or submit a brief.</p>
+          <div class="direct-links">
+            <a href="https://wa.me/447474611593" target="_blank" class="direct-row">
+              <span>WhatsApp Direct</span>
+              <strong>+44 7474 611593 ↗</strong>
             </a>
-            <a href="https://instagram.com" target="_blank" class="social-pill">
-              <span>📸 Instagram Studio</span>
-              <span style="color:#00f5d4;">@weblab.london ↗</span>
+            <a href="https://instagram.com" target="_blank" class="direct-row">
+              <span>Instagram</span>
+              <strong>@tamartana.studio ↗</strong>
             </a>
-            <a href="https://github.com/tamartana" target="_blank" class="social-pill">
-              <span>💻 GitHub Repositories</span>
-              <span style="color:#c4b5fd;">SOURCE ↗</span>
+            <a href="https://github.com/tamartana" target="_blank" class="direct-row">
+              <span>GitHub Archive</span>
+              <strong>github.com/tamartana ↗</strong>
             </a>
           </div>
         </div>
 
-        <div class="lab-form">
-          <input type="text" id="leadName" placeholder="Your Name / Brand...">
-          <select id="leadType">
-            <option value="landing">Landing Page / Personal Brand</option>
-            <option value="shop">E-Commerce / Boutique Store</option>
-            <option value="cafe">Cafe / Restaurant / Hospitality</option>
-            <option value="custom">Custom Interactive Web App</option>
+        <div class="inquiry-form">
+          <input type="text" id="inqName" placeholder="Your Name or Brand...">
+          <input type="text" id="inqContact" placeholder="Phone (+44...) or Email...">
+          <select id="inqScope">
+            <option value="Editorial Landing Page">Editorial Landing Page (£650+)</option>
+            <option value="Boutique Business Website">Boutique Business Website (£1,250+)</option>
+            <option value="Bespoke E-Commerce / Booking">Bespoke E-Commerce / Booking (£1,950+)</option>
           </select>
-          <input type="text" id="leadContact" placeholder="Phone (+44...) or Email...">
-          <textarea id="leadNote" rows="2" placeholder="Briefly describe your vision..."></textarea>
-          <button class="btn-neon" onclick="sendLabSignal()" id="sendSignalBtn">Transmit Signal ⚡</button>
-          <div class="signal-status" id="signalStatus"></div>
+          <textarea id="inqNote" rows="3" placeholder="Briefly share your timeline and aesthetic vision..."></textarea>
+          <button class="btn-dark" onclick="submitInquiry()" id="inqBtn">Send Direct Inquiry</button>
+          <div class="form-msg" id="inqMsg"></div>
         </div>
       </div>
     </section>
   </div>
 
   <footer>
-    <p>© 2026 WEB LAB LONDON — <span id="foot-txt">Bespoke Websites Crafted Here • United Kingdom</span></p>
+    <span>© 2026 TAMARTANA STUDIO • LONDON, UNITED KINGDOM</span>
+    <span id="foot-right">QUIET LUXURY WEB DESIGN &amp; DEVELOPMENT</span>
   </footer>
 
   <script>
-    let labLang = 'en';
-    const reagents = { html: false, css: false, js: false };
+    let lang = 'en';
+    let basePrice = 1250;
+    let addonSum = 0;
+    let pkgEn = 'Boutique Business Site';
+    let pkgKa = 'ბიზნეს საიტი ჯავშნით';
+    let deliveryStr = '10 – 14 Days';
 
-    function toggleReagent(key) {
-      reagents[key] = !reagents[key];
-      const btn = document.getElementById('r-' + key);
-      const st = document.getElementById('st-' + key);
-      btn.classList.toggle('added', reagents[key]);
-
-      if (labLang === 'en') {
-        st.innerText = reagents[key] ? '✔ Added' : '+ Add';
-      } else {
-        st.innerText = reagents[key] ? '✔ დამატებულია' : '+ დამატება';
-      }
-      updateReactor();
+    function setPkg(price, enName, kaName, timeStr, btn) {
+      basePrice = price;
+      pkgEn = enName;
+      pkgKa = kaName;
+      deliveryStr = timeStr;
+      document.querySelectorAll('.pkg-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      updateQuoteUI();
     }
 
-    function updateReactor() {
-      const count = Object.values(reagents).filter(Boolean).length;
-      const orb = document.getElementById('reactorOrb');
-      const title = document.getElementById('reactorStatusTitle');
-      const desc = document.getElementById('reactorStatusDesc');
-      const log = document.getElementById('formulaLog');
-      const monitor = document.getElementById('monitorBox');
-
-      if (count === 0) {
-        orb.innerText = '🧪';
-        orb.style.background = 'radial-gradient(circle, rgba(0,245,212,0.25) 0%, transparent 70%)';
-        monitor.style.borderColor = 'rgba(139, 92, 246, 0.35)';
-        title.innerText = labLang === 'en' ? 'Reactor on Standby' : 'რეაქტორი მოლოდინის რეჟიმშია';
-        desc.innerText = labLang === 'en' ? 'Select elements on the left to start synthesis.' : 'აირჩიე ელემენტები მარცხნივ სინთეზის დასაწყებად.';
-        log.innerText = 'H₂O + 0% CODE';
-      } else if (count === 1) {
-        orb.innerText = '⚗️';
-        orb.style.background = 'radial-gradient(circle, rgba(0,245,212,0.5) 0%, transparent 70%)';
-        title.innerText = labLang === 'en' ? 'Reaction Started (33%)' : 'რეაქცია დაიწყო (33%)';
-        desc.innerText = labLang === 'en' ? 'Base molecular structure is forming. Add more reagents!' : 'საბაზისო სტრუქტურა ყალიბდება. დაამატე შემდეგი კომპონენტი!';
-        log.innerText = 'SYNTHESIS: 33% • BUBBLING...';
-      } else if (count === 2) {
-        orb.innerText = '⚡';
-        orb.style.background = 'radial-gradient(circle, rgba(139,92,246,0.65) 0%, transparent 70%)';
-        title.innerText = labLang === 'en' ? 'High Energy Synthesis (66%)' : 'აქტიური სინთეზი (66%)';
-        desc.innerText = labLang === 'en' ? 'Almost there! One final element needed for full launch.' : 'თითქმის მზადაა! დარჩა ბოლო ელემენტი სრული რეაქციისთვის.';
-        log.innerText = 'ENERGY LEVEL: 66% • CHARGING...';
-      } else {
-        orb.innerText = '🚀';
-        orb.style.background = 'radial-gradient(circle, rgba(0,255,135,0.75) 0%, transparent 70%)';
-        monitor.style.borderColor = '#00ff87';
-        title.innerText = labLang === 'en' ? 'Success! Website Synthesized (100%)' : 'სინთეზი დასრულდა! საიტი მზადაა (100%)';
-        desc.innerText = labLang === 'en' ? 'Fast, responsive, and interactive web experience created!' : 'შეიქმნა სწრაფი, დახვეწილი და ინტერაქციული ვებ-პროდუქტი!';
-        log.innerText = 'FORMULA COMPLETE: [HTML + CSS + JS] = 100% LIVE';
-      }
+    function toggleAddon(cost, el) {
+      el.classList.toggle('selected');
+      if (el.classList.contains('selected')) addonSum += cost;
+      else addonSum -= cost;
+      updateQuoteUI();
     }
 
-    function sendLabSignal() {
-      const name = document.getElementById('leadName').value.trim();
-      const typeEl = document.getElementById('leadType');
-      const projectType = typeEl.options[typeEl.selectedIndex].text;
-      const contact = document.getElementById('leadContact').value.trim();
-      const note = document.getElementById('leadNote').value.trim();
-      const status = document.getElementById('signalStatus');
+    function updateQuoteUI() {
+      const total = basePrice + addonSum;
+      document.getElementById('quoteTotal').innerText = `£${total.toLocaleString()}`;
+      document.getElementById('q-fmt-val').innerText = lang === 'en' ? pkgEn : pkgKa;
+      document.getElementById('q-time-val').innerText = deliveryStr;
+    }
+
+    function sendEstimateToWhatsApp() {
+      const total = basePrice + addonSum;
+      const msg = `Hello Tamartana Studio! I used your website estimator:%0A• Format: ${pkgEn}%0A• Estimated Budget: £${total.toLocaleString()}%0A• Timeline: ${deliveryStr}`;
+      window.open(`https://wa.me/447474611593?text=${msg}`, '_blank');
+    }
+
+    function submitInquiry() {
+      const name = document.getElementById('inqName').value.trim();
+      const contact = document.getElementById('inqContact').value.trim();
+      const scope = document.getElementById('inqScope').value;
+      const note = document.getElementById('inqNote').value.trim();
+      const status = document.getElementById('inqMsg');
 
       if (!name || !contact) {
-        status.style.color = '#f87171';
-        status.innerText = labLang === 'en'
-          ? '✖ Please enter your name and contact details.'
-          : '✖ მიუთითეთ სახელი და საკონტაქტო ინფორმაცია.';
+        status.innerText = lang === 'en'
+          ? 'Please enter your name and contact details.'
+          : 'გთხოვთ მიუთითოთ სახელი და საკონტაქტო ინფორმაცია.';
         return;
       }
 
-      const text = `Hello WEB LAB! I would like to discuss a website project:%0A• Name: ${name}%0A• Type: ${projectType}%0A• Contact: ${contact}%0A• Idea: ${note}`;
+      const text = `Hello Tamartana Studio! New project inquiry:%0A• Name: ${name}%0A• Contact: ${contact}%0A• Scope: ${scope}%0A• Details: ${note}`;
       window.open(`https://wa.me/447474611593?text=${text}`, '_blank');
 
-      status.style.color = '#00ff87';
-      status.innerText = labLang === 'en'
-        ? `✔ Signal transmitted, ${name}! Opening WhatsApp...`
-        : `✔ სიგნალი გაიგზავნა, ${name}! იხსნება WhatsApp...`;
+      status.innerText = lang === 'en'
+        ? `Thank you, ${name}. Opening WhatsApp to connect directly...`
+        : `გმადლობთ, ${name}. იხსნება WhatsApp პირდაპირი კავშირისთვის...`;
     }
 
-    function setLabLang(lang) {
-      labLang = lang;
-      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
-      document.getElementById('btn-ka').classList.toggle('active', lang === 'ka');
-      document.getElementById('signalStatus').innerText = '';
+    function setStudioLang(l) {
+      lang = l;
+      document.getElementById('btn-en').classList.toggle('active', l === 'en');
+      document.getElementById('btn-ka').classList.toggle('active', l === 'ka');
+      document.getElementById('inqMsg').innerText = '';
 
-      const typeSel = document.getElementById('leadType');
-      if (lang === 'en') {
-        document.getElementById('nav-lab').innerText = 'Laboratory';
-        document.getElementById('nav-proj').innerText = 'Formulas';
-        document.getElementById('nav-cont').innerText = 'Contact';
-        document.getElementById('hero-badge').innerText = 'BASED IN LONDON, UK • DIGITAL ALCHEMY';
-        document.getElementById('hero-title').innerText = 'Websites Crafted Here';
-        document.getElementById('hero-desc').innerText = 'We fuse clean code, bespoke luxury aesthetics, and interactive motion — engineering living digital experiences in London for brands that want to stand out from the first second.';
-        document.getElementById('btn-see-proj').innerText = 'Explore Formulas';
-        document.getElementById('btn-try-lab').innerText = 'Run Reaction ⚗️';
-        document.getElementById('lab-title').innerText = 'We Build Websites — Test the Reaction';
-        document.getElementById('lab-inst').innerText = 'Combine all three core elements in the reactor to synthesize a modern, high-converting web experience:';
-        document.getElementById('lbl-r-html').innerText = '[01] HTML5 + Semantic Architecture';
-        document.getElementById('lbl-r-css').innerText = '[02] CSS3 + Visual Alchemy & Motion';
-        document.getElementById('lbl-r-js').innerText = '[03] JavaScript + Interactive Logic';
-        document.getElementById('proj-title').innerText = 'Synthesized Projects';
-        document.getElementById('p1-desc').innerText = 'Quiet Luxury interactive coffee house: personal taste sommelier, filterable menu, pre-order basket, table booking, bilingual EN/KA mode, and ambient cafe soundscape.';
-        document.getElementById('p1-btn').innerText = 'Launch Project ↗';
-        document.getElementById('p2-title').innerText = 'Flora Boutique — Botanical Atelier';
-        document.getElementById('p2-desc').innerText = 'Full-screen vintage botanical facade engraving with chamomile garlands, florist mood matcher, bespoke bouquet builder, persistent localStorage basket, and EN/KA switch.';
-        document.getElementById('p2-btn').innerText = 'Launch Project ↗';
-        document.getElementById('p3-title').innerText = "L'Essence Mayfair — London Perfumery";
-        document.getElementById('p3-desc').innerText = 'London haute parfumerie experience featuring shimmering gold dust particles, Scent Alchemist consultation, live bottle monogram engraving, handwritten gift cards, and French chanson waltz.';
-        document.getElementById('p3-btn').innerText = 'Launch Project ↗';
-        document.getElementById('cont-title').innerText = 'Have an Idea? Let’s Synthesize It';
-        document.getElementById('cont-desc').innerText = 'Choose your preferred channel or send a direct project brief — our London studio is ready to engineer a bespoke website for your brand.';
-        document.getElementById('leadName').placeholder = 'Your Name / Brand...';
-        document.getElementById('leadContact').placeholder = 'Phone (+44...) or Email...';
-        document.getElementById('leadNote').placeholder = 'Briefly describe your vision...';
-        document.getElementById('sendSignalBtn').innerText = 'Transmit Signal ⚡';
-        document.getElementById('foot-txt').innerText = 'Bespoke Websites Crafted Here • United Kingdom';
-        typeSel.options[0].text = 'Landing Page / Personal Brand';
-        typeSel.options[1].text = 'E-Commerce / Boutique Store';
-        typeSel.options[2].text = 'Cafe / Restaurant / Hospitality';
-        typeSel.options[3].text = 'Custom Interactive Web App';
+      if (l === 'en') {
+        document.getElementById('nav-works').innerText = 'Selected Works';
+        document.getElementById('nav-est').innerText = 'Investment';
+        document.getElementById('nav-con').innerText = 'Inquire';
+        document.getElementById('hero-title').innerHTML = 'Quiet Luxury <em>Digital Flagships</em>';
+        document.getElementById('hero-desc').innerText = 'We design and engineer serene, functional websites for architecture studios, independent boutiques, perfumers, and hospitality brands in London and beyond.';
+        document.getElementById('hero-btn1').innerText = 'Explore Portfolio';
+        document.getElementById('hero-btn2').innerText = 'Estimate Project';
+        document.getElementById('stat1').innerText = 'Bespoke Live Concepts';
+        document.getElementById('stat2').innerText = 'Hand-Crafted Clean Code';
+        document.getElementById('stat3').innerText = 'London-Based Studio';
+        document.getElementById('works-title').innerText = 'Selected Digital Flagships';
+        document.getElementById('p1-desc').innerText = 'Editorial architectural monograph featuring an interactive floor-area & RIBA service fee estimator, filterable residential commissions, and private consultation booking.';
+        document.getElementById('p2-desc').innerText = 'Bespoke fragrance house with Scent Alchemist consultation, live bottle monogram engraving, handwritten calligraphy gift cards, persistent bag, and French chanson waltz.';
+        document.getElementById('p3-desc').innerText = 'Architectural facade engraving with botanical garlands, interactive occasion mood matcher, custom bouquet stem builder, and persistent localStorage shopping basket.';
+        document.getElementById('p4-desc').innerText = 'Warm Quiet Luxury coffee house featuring a personal barista sommelier, filterable menu, pre-order basket, table reservation system, and ambient cafe soundscape.';
+        ['p1-link', 'p2-link', 'p3-link', 'p4-link'].forEach(id => document.getElementById(id).innerText = 'Visit Live Site ↗');
+        document.getElementById('est-title').innerText = 'Project Investment Estimator';
+        document.getElementById('step1-lbl').innerText = '01. Select Website Format';
+        document.getElementById('step2-lbl').innerText = '02. Optional Functional Enhancements';
+        document.getElementById('ad1-name').innerText = 'Bilingual Architecture (e.g. EN / KA or EN / FR)';
+        document.getElementById('ad2-name').innerText = 'Interactive Price Calculator or Product Customiser';
+        document.getElementById('ad3-name').innerText = 'Bespoke SVG Architectural Illustrations & Motion';
+        document.getElementById('q-eye').innerText = 'Estimated Studio Investment';
+        document.getElementById('q-fmt-lbl').innerText = 'Selected Format:';
+        document.getElementById('q-time-lbl').innerText = 'Estimated Delivery:';
+        document.getElementById('q-inc-lbl').innerText = 'Included Standard:';
+        document.getElementById('q-cta').innerText = 'Discuss This Estimate ↗';
+        document.getElementById('con-title').innerText = 'Begin a Project';
+        document.getElementById('con-desc').innerText = 'Whether launching a new London venture or refining an established brand’s digital presence, reach out directly via WhatsApp or submit a brief.';
+        document.getElementById('inqName').placeholder = 'Your Name or Brand...';
+        document.getElementById('inqContact').placeholder = 'Phone (+44...) or Email...';
+        document.getElementById('inqNote').placeholder = 'Briefly share your timeline and aesthetic vision...';
+        document.getElementById('inqBtn').innerText = 'Send Direct Inquiry';
       } else {
-        document.getElementById('nav-lab').innerText = 'ლაბორატორია';
-        document.getElementById('nav-proj').innerText = 'ფორმულები';
-        document.getElementById('nav-cont').innerText = 'კონტაქტი';
-        document.getElementById('hero-badge').innerText = 'LONDON, UK • DIGITAL ALCHEMY';
-        document.getElementById('hero-title').innerText = 'აქ მზადდება საიტები';
-        document.getElementById('hero-desc').innerText = 'ჩვენ ვაერთიანებთ სუფთა კოდს, დახვეწილ დიზაინსა და ინტერაქციულ ანიმაციებს — ვქმნით ცოცხალ ციფრულ პროდუქტებს ლონდონში ბრენდებისთვის, რომლებსაც გამორჩეულობა სურთ.';
-        document.getElementById('btn-see-proj').innerText = 'ფორმულების ნახვა';
-        document.getElementById('btn-try-lab').innerText = 'რეაქციის გაშვება ⚗️';
-        document.getElementById('lab-title').innerText = 'ჩვენ ვქმნით საიტებს — სცადე რეაქცია';
-        document.getElementById('lab-inst').innerText = 'დაამატე სამივე კომპონენტი რეაქტორში და ნახე, როგორ იბადება თანამედროვე ვებ-გვერდი:';
-        document.getElementById('lbl-r-html').innerText = '[01] HTML5 + არქიტექტურა';
-        document.getElementById('lbl-r-css').innerText = '[02] CSS3 + ვიზუალური ალქიმია';
-        document.getElementById('lbl-r-js').innerText = '[03] JavaScript + ცოცხალი ექშენი';
-        document.getElementById('proj-title').innerText = 'შექმნილი პროექტები';
-        document.getElementById('p1-desc').innerText = 'Quiet Luxury სტილის ინტერაქციული ყავის სახლი: ბარისტას გემოს გიდი, ფილტრირებადი კოლექცია, კალათა, მაგიდის რეზერვაცია, EN/KA რეჟიმი და კაფეს ხმოვანი სცენარი.';
-        document.getElementById('p1-btn').innerText = 'პროექტის გახსნა ↗';
-        document.getElementById('p2-title').innerText = 'Flora Boutique — ყვავილების ატელიე';
-        document.getElementById('p2-desc').innerText = 'სრულეკრანიანი ბოტანიკური ფასადის გრავიურით, გვირილების გირლანდებით, ფლორისტის გიდით, თაიგულის კონსტრუქტორითა და მუდმივი კალათით.';
-        document.getElementById('p2-btn').innerText = 'პროექტის გახსნა ↗';
-        document.getElementById('p3-title').innerText = "L'Essence Mayfair — ლონდონის პარფიუმერია";
-        document.getElementById('p3-desc').innerText = 'ნიშური პარფიუმერიის ბუტიკი ოქროსფერი მტვრის ნაწილაკებით, სურნელის ალქიმიკოსით, ფლაკონზე გრავირებით, ხელნაწერი სასაჩუქრე ბარათითა და ფრანგული ვალსით.';
-        document.getElementById('p3-btn').innerText = 'პროექტის გახსნა ↗';
-        document.getElementById('cont-title').innerText = 'გაქვს იდეა? ვაქციოთ რეალურ საიტად';
-        document.getElementById('cont-desc').innerText = 'აირჩიე სასურველი საკომუნიკაციო არხი ან შეავსე განაცხადი მარჯვნივ — ჩვენი ლაბორატორია მზადაა ახალი ციფრული რეაქციისთვის.';
-        document.getElementById('leadName').placeholder = 'თქვენი სახელი / ბრენდი...';
-        document.getElementById('leadContact').placeholder = 'ტელეფონი (+44...) ან ელფოსტა...';
-        document.getElementById('leadNote').placeholder = 'მოკლედ აღწერეთ თქვენი იდეა...';
-        document.getElementById('sendSignalBtn').innerText = 'სიგნალის გაგზავნა ⚡';
-        document.getElementById('foot-txt').innerText = 'აქ მზადდება თანამედროვე საიტები • ლონდონი, დიდი ბრიტანეთი';
-        typeSel.options[0].text = 'სავიზიტო / ლენდინგ გვერდი';
-        typeSel.options[1].text = 'ონლაინ მაღაზია / ბუტიკი';
-        typeSel.options[2].text = 'კაფე / რესტორანი';
-        typeSel.options[3].text = 'ინდივიდუალური ვებ-პროექტი';
+        document.getElementById('nav-works').innerText = 'პროექტები';
+        document.getElementById('nav-est').innerText = 'ფასები';
+        document.getElementById('nav-con').innerText = 'კონტაქტი';
+        document.getElementById('hero-title').innerHTML = 'სადა, ლაქშერი <em>ციფრული სივრცეები</em>';
+        document.getElementById('hero-desc').innerText = 'ვქმნით დახვეწილ, სადა და ფუნქციურ ვებ-გვერდებს არქიტექტურული სტუდიებისთვის, ბუტიკებისთვის, პარფიუმერიისა და სტუმართმოყვარეობის ბრენდებისთვის ლონდონში.';
+        document.getElementById('hero-btn1').innerText = 'ნამუშევრების ნახვა';
+        document.getElementById('hero-btn2').innerText = 'ბიუჯეტის გამოთვლა';
+        document.getElementById('stat1').innerText = 'ცოცხალი საავტორო პროექტი';
+        document.getElementById('stat2').innerText = 'ხელნაკეთი სუფთა კოდი';
+        document.getElementById('stat3').innerText = 'ლონდონში დაფუძნებული სტუდია';
+        document.getElementById('works-title').innerText = 'შერჩეული ნამუშევრები';
+        document.getElementById('p1-desc').innerText = 'არქიტექტურული სტუდიის მინიმალისტური პორტფოლიო ფართობისა და ბიუჯეტის კალკულატორით, პროექტების ფილტრითა და კონსულტაციის ჯავშნით.';
+        document.getElementById('p2-desc').innerText = 'ნიშური პარფიუმერიის ბუტიკი სურნელის ალქიმიკოსით, ფლაკონზე გრავირებით, ხელნაწერი სასაჩუქრე ბარათით, კალათითა და ფრანგული ვალსით.';
+        document.getElementById('p3-desc').innerText = 'ბოტანიკური ატელიე ფასადის გრავიურით, ფლორისტის გიდით, თაიგულის კონსტრუქტორითა და მუდმივი კალათით.';
+        document.getElementById('p4-desc').innerText = 'Quiet Luxury სტილის ყავის სახლი ბარისტას გიდით, ფილტრირებადი მენიუთი, კალათით, მაგიდის ჯავშნითა და კაფეს ხმოვანი სცენარით.';
+        ['p1-link', 'p2-link', 'p3-link', 'p4-link'].forEach(id => document.getElementById(id).innerText = 'საიტის გახსნა ↗');
+        document.getElementById('est-title').innerText = 'პროექტის ღირებულების კალკულატორი';
+        document.getElementById('step1-lbl').innerText = '01. აირჩიეთ საიტის ფორმატი';
+        document.getElementById('step2-lbl').innerText = '02. დამატებითი ფუნქციონალი';
+        document.getElementById('ad1-name').innerText = 'ორენოვანი არქიტექტურა (მაგ. EN / KA ან EN / FR)';
+        document.getElementById('ad2-name').innerText = 'ინტერაქციული კალკულატორი ან პროდუქტის კონსტრუქტორი';
+        document.getElementById('ad3-name').innerText = 'ინდივიდუალური SVG ილუსტრაციები და ანიმაცია';
+        document.getElementById('q-eye').innerText = 'სავარაუდო საპროექტო ბიუჯეტი';
+        document.getElementById('q-fmt-lbl').innerText = 'არჩეული ფორმატი:';
+        document.getElementById('q-time-lbl').innerText = 'შესრულების ვადა:';
+        document.getElementById('q-inc-lbl').innerText = 'სტანდარტულად შედის:';
+        document.getElementById('q-cta').innerText = 'ბიუჯეტის განხილვა WhatsApp-ზე ↗';
+        document.getElementById('con-title').innerText = 'დავიწყოთ პროექტი';
+        document.getElementById('con-desc').innerText = 'მოგვწერეთ პირდაპირ WhatsApp-ზე ან შეავსეთ განაცხადი თქვენი ბრენდის ახალი ციფრული სივრცის შესაქმნელად.';
+        document.getElementById('inqName').placeholder = 'თქვენი სახელი ან ბრენდი...';
+        document.getElementById('inqContact').placeholder = 'ტელეფონი (+44...) ან ელფოსტა...';
+        document.getElementById('inqNote').placeholder = 'მოკლედ აღწერეთ თქვენი გეგმები და ვადები...';
+        document.getElementById('inqBtn').innerText = 'განაცხადის გაგზავნა';
       }
 
-      ['html', 'css', 'js'].forEach(k => {
-        const st = document.getElementById('st-' + k);
-        if (lang === 'en') st.innerText = reagents[k] ? '✔ Added' : '+ Add';
-        else st.innerText = reagents[k] ? '✔ დამატებულია' : '+ დამატება';
-      });
-      updateReactor();
+      updateQuoteUI();
     }
   </script>
 
