@@ -400,14 +400,76 @@
       color: #060913;
     }
 
-    .contact-card {
-      background: linear-gradient(135deg, rgba(13, 19, 36, 0.9), rgba(24, 16, 48, 0.9));
+    /* კონტაქტის რეაქტორი */
+    .contact-grid {
+      background: linear-gradient(135deg, rgba(13, 19, 36, 0.92), rgba(24, 16, 48, 0.92));
       border: 1px solid rgba(139, 92, 246, 0.35);
       border-radius: 16px;
-      padding: 46px 32px;
+      padding: 42px;
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 36px;
+      align-items: center;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+    .social-pills {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 24px;
+    }
+    .social-pill {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 18px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(0, 245, 212, 0.25);
+      color: #e2e8f0;
+      text-decoration: none;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 14px;
+      transition: all 0.25s ease;
+    }
+    .social-pill:hover {
+      border-color: #00ff87;
+      background: rgba(0, 255, 135, 0.1);
+      transform: translateX(4px);
+    }
+    .lab-form {
+      background: #050811;
+      border: 1px solid rgba(0, 245, 212, 0.25);
+      border-radius: 12px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .lab-form input, .lab-form select, .lab-form textarea {
+      width: 100%;
+      padding: 12px 14px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(0, 245, 212, 0.3);
+      border-radius: 6px;
+      color: #ffffff;
+      font-family: 'Noto Sans Georgian', sans-serif;
+      font-size: 14px;
+      outline: none;
+    }
+    .lab-form select option {
+      background: #0d1324;
+      color: #ffffff;
+    }
+    .lab-form input:focus, .lab-form select:focus, .lab-form textarea:focus {
+      border-color: #00ff87;
+    }
+    .signal-status {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13px;
+      color: #00ff87;
+      min-height: 20px;
       text-align: center;
-      max-width: 720px;
-      margin: 0 auto;
     }
 
     footer {
@@ -422,7 +484,7 @@
       .hero { flex-direction: column; text-align: center; }
       .hero-btns { justify-content: center; }
       .lab-visual { width: 320px; }
-      .reactor-box { grid-template-columns: 1fr; }
+      .reactor-box, .contact-grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
@@ -555,13 +617,13 @@
               <small>02 • SHOP</small>
               <strong>Fl</strong>
             </div>
-            <h3 id="p2-title">Flora Boutique — ყვავილების სალონი</h3>
-            <p id="p2-desc">ბოტანიკური ესთეტიკის ონლაინ ყვავილების მაღაზია ფანქრით შესრულებული ვინტაჟური ფასადის ილუსტრაციით, სეზონური თაიგულების კატალოგითა და სწრაფი შეკვეთის ფორმით.</p>
+            <h3 id="p2-title">Flora Boutique — ყვავილების ატელიე</h3>
+            <p id="p2-desc">სრულეკრანიანი ბოტანიკური ფასადის გრავიურით, ოქროსფერი გვირილების გირლანდებით, ფლორისტის გიდით, ინდივიდუალური თაიგულის კონსტრუქტორითა და მცურავი კალათით.</p>
             <div class="tags">
               <span>HTML5</span>
-              <span>CSS3</span>
-              <span>Botanical Art</span>
-              <span>Responsive</span>
+              <span>CSS3 / SVG Art</span>
+              <span>Interactive Builder</span>
+              <span>KA / EN</span>
             </div>
           </div>
           <a href="https://ttmikhanashvili-ship-it.github.io/flowers/" target="_blank" class="card-link" id="p2-btn">პროექტის გახსნა ↗</a>
@@ -569,12 +631,45 @@
       </div>
     </section>
 
+    <!-- კომუნიკაციის რეაქტორი -->
     <section id="contact">
-      <div class="contact-card">
-        <div class="sec-code" style="margin-bottom:10px;">// INITIATE COLLABORATION</div>
-        <h2 id="cont-title" style="font-size:32px; color:#fff; margin-bottom:14px;">გაქვს იდეა? ვაქციოთ რეალურ საიტად</h2>
-        <p id="cont-desc" style="color:#94a3b8; margin-bottom:26px;">მოგვწერე შენი ბიზნესის ან პროექტის შესახებ და ერთად შევქმნათ გამორჩეული ვებ-გვერდი.</p>
-        <a href="mailto:hello@weblab.ge" class="btn-neon" id="cont-btn">დაკავშირება ✉️</a>
+      <div class="sec-head">
+        <div class="sec-code">// INITIATE COLLABORATION</div>
+        <h2 class="sec-title" id="cont-title">გაქვს იდეა? ვაქციოთ რეალურ საიტად</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div>
+          <p id="cont-desc" style="color:#cbd5e1; font-size:16px;">აირჩიე სასურველი საკომუნიკაციო არხი ან შეავსე განაცხადი მარჯვნივ — ჩვენი ლაბორატორია მზადაა ახალი ციფრული რეაქციისთვის.</p>
+          <div class="social-pills">
+            <a href="https://wa.me/995555000000" target="_blank" class="social-pill">
+              <span>💬 WhatsApp Direct</span>
+              <span style="color:#00ff87;">ONLINE ↗</span>
+            </a>
+            <a href="https://instagram.com" target="_blank" class="social-pill">
+              <span>📸 Instagram Studio</span>
+              <span style="color:#00f5d4;">@weblab ↗</span>
+            </a>
+            <a href="https://github.com/ttmikhanashvili-ship-it" target="_blank" class="social-pill">
+              <span>💻 GitHub Repositories</span>
+              <span style="color:#c4b5fd;">CODE ↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lab-form">
+          <input type="text" id="leadName" placeholder="თქვენი სახელი / კომპანია...">
+          <select id="leadType">
+            <option value="landing">სავიზიტო / ლენდინგ გვერდი</option>
+            <option value="shop">ონლაინ მაღაზია / კატალოგი</option>
+            <option value="cafe">კაფე / რესტორანი / ბუტიკი</option>
+            <option value="custom">ინდივიდუალური ვებ-პროექტი</option>
+          </select>
+          <input type="text" id="leadContact" placeholder="ტელეფონი ან ელფოსტა...">
+          <textarea id="leadNote" rows="2" placeholder="მოკლედ აღწერეთ თქვენი იდეა..."></textarea>
+          <button class="btn-neon" onclick="sendLabSignal()" id="sendSignalBtn">სიგნალის გაგზავნა ⚡</button>
+          <div class="signal-status" id="signalStatus"></div>
+        </div>
       </div>
     </section>
   </div>
@@ -638,11 +733,35 @@
       }
     }
 
+    function sendLabSignal() {
+      const name = document.getElementById('leadName').value.trim();
+      const contact = document.getElementById('leadContact').value.trim();
+      const status = document.getElementById('signalStatus');
+
+      if (!name || !contact) {
+        status.style.color = '#f87171';
+        status.innerText = labLang === 'en'
+          ? '✖ Please enter your name and contact details.'
+          : '✖ მიუთითეთ სახელი და საკონტაქტო ინფორმაცია.';
+        return;
+      }
+
+      status.style.color = '#00ff87';
+      status.innerText = labLang === 'en'
+        ? `✔ Signal received, ${name}! We will contact you shortly.`
+        : `✔ სიგნალი მიღებულია, ${name}! მალე დაგიკავშირდებით.`;
+      document.getElementById('leadName').value = '';
+      document.getElementById('leadContact').value = '';
+      document.getElementById('leadNote').value = '';
+    }
+
     function setLabLang(lang) {
       labLang = lang;
       document.getElementById('btn-ka').classList.toggle('active', lang === 'ka');
       document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('signalStatus').innerText = '';
 
+      const typeSel = document.getElementById('leadType');
       if (lang === 'en') {
         document.getElementById('nav-lab').innerText = 'Laboratory';
         document.getElementById('nav-proj').innerText = 'Formulas';
@@ -657,12 +776,20 @@
         document.getElementById('proj-title').innerText = 'Synthesized Projects';
         document.getElementById('p1-desc').innerText = 'Quiet Luxury interactive coffee house: personal taste sommelier, filterable menu, pre-order cart, table booking, KA/EN mode, and cafe soundscape.';
         document.getElementById('p1-btn').innerText = 'Launch Project ↗';
-        document.getElementById('p2-desc').innerText = 'Botanical online flower boutique featuring a custom hand-drawn pencil facade illustration, seasonal bouquets, and instant ordering.';
+        document.getElementById('p2-title').innerText = 'Flora Boutique — Botanical Atelier';
+        document.getElementById('p2-desc').innerText = 'Full-screen vintage botanical facade engraving with chamomile garlands, florist mood guide, custom bouquet builder, and sliding basket.';
         document.getElementById('p2-btn').innerText = 'Launch Project ↗';
         document.getElementById('cont-title').innerText = 'Have an Idea? Let’s Synthesize It';
-        document.getElementById('cont-desc').innerText = 'Tell us about your project and let’s craft a standout website together.';
-        document.getElementById('cont-btn').innerText = 'Get in Touch ✉️';
+        document.getElementById('cont-desc').innerText = 'Choose your preferred channel or send a direct brief — our lab is ready for a new digital reaction.';
+        document.getElementById('leadName').placeholder = 'Your name / brand...';
+        document.getElementById('leadContact').placeholder = 'Phone or email...';
+        document.getElementById('leadNote').placeholder = 'Briefly describe your project...';
+        document.getElementById('sendSignalBtn').innerText = 'Transmit Signal ⚡';
         document.getElementById('foot-txt').innerText = 'Modern Websites Crafted Here';
+        typeSel.options[0].text = 'Landing Page / Portfolio';
+        typeSel.options[1].text = 'Online Store / Catalog';
+        typeSel.options[2].text = 'Cafe / Restaurant / Boutique';
+        typeSel.options[3].text = 'Custom Web Application';
       } else {
         document.getElementById('nav-lab').innerText = 'ლაბორატორია';
         document.getElementById('nav-proj').innerText = 'ფორმულები';
@@ -677,12 +804,20 @@
         document.getElementById('proj-title').innerText = 'შექმნილი პროექტები';
         document.getElementById('p1-desc').innerText = 'Quiet Luxury სტილის ინტერაქციული ყავის სახლი: ბარისტას გემოს გიდი, ფილტრირებადი კოლექცია, წინასწარი შეკვეთის კალათა, მაგიდის რეზერვაცია, KA/EN რეჟიმი და კაფეს ხმოვანი სცენარი.';
         document.getElementById('p1-btn').innerText = 'პროექტის გახსნა ↗';
-        document.getElementById('p2-desc').innerText = 'ბოტანიკური ესთეტიკის ონლაინ ყვავილების მაღაზია ფანქრით შესრულებული ვინტაჟური ფასადის ილუსტრაციით, სეზონური თაიგულების კატალოგითა და სწრაფი შეკვეთის ფორმით.';
+        document.getElementById('p2-title').innerText = 'Flora Boutique — ყვავილების ატელიე';
+        document.getElementById('p2-desc').innerText = 'სრულეკრანიანი ბოტანიკური ფასადის გრავიურით, ოქროსფერი გვირილების გირლანდებით, ფლორისტის გიდით, ინდივიდუალური თაიგულის კონსტრუქტორითა და მცურავი კალათით.';
         document.getElementById('p2-btn').innerText = 'პროექტის გახსნა ↗';
         document.getElementById('cont-title').innerText = 'გაქვს იდეა? ვაქციოთ რეალურ საიტად';
-        document.getElementById('cont-desc').innerText = 'მოგვწერე შენი ბიზნესის ან პროექტის შესახებ და ერთად შევქმნათ გამორჩეული ვებ-გვერდი.';
-        document.getElementById('cont-btn').innerText = 'დაკავშირება ✉️';
+        document.getElementById('cont-desc').innerText = 'აირჩიე სასურველი საკომუნიკაციო არხი ან შეავსე განაცხადი მარჯვნივ — ჩვენი ლაბორატორია მზადაა ახალი ციფრული რეაქციისთვის.';
+        document.getElementById('leadName').placeholder = 'თქვენი სახელი / კომპანია...';
+        document.getElementById('leadContact').placeholder = 'ტელეფონი ან ელფოსტა...';
+        document.getElementById('leadNote').placeholder = 'მოკლედ აღწერეთ თქვენი იდეა...';
+        document.getElementById('sendSignalBtn').innerText = 'სიგნალის გაგზავნა ⚡';
         document.getElementById('foot-txt').innerText = 'აქ მზადდება თანამედროვე საიტები';
+        typeSel.options[0].text = 'სავიზიტო / ლენდინგ გვერდი';
+        typeSel.options[1].text = 'ონლაინ მაღაზია / კატალოგი';
+        typeSel.options[2].text = 'კაფე / რესტორანი / ბუტიკი';
+        typeSel.options[3].text = 'ინდივიდუალური ვებ-პროექტი';
       }
 
       ['html', 'css', 'js'].forEach(k => {
