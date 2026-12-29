@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TAMARTANA | Bespoke Web Architecture &amp; Digital Luxury • London</title>
-  <meta name="description" content="London-based Quiet Luxury web design and front-end studio crafting serene, functional digital flagships for architecture, hospitality, aesthetics, perfumery, and boutique brands.">
-  <meta property="og:title" content="TAMARTANA STUDIO | Quiet Luxury Digital Flagships • London">
-  <meta property="og:description" content="Bespoke web architecture, interactive estimators, and refined digital experiences crafted in London, UK.">
+  <title>TAMARTANA | Bespoke Web Architecture &amp; Digital Engineering • London</title>
+  <meta name="description" content="London-based web design and front-end engineering studio crafting serene Quiet Luxury digital flagships and modular interactive web applications.">
+  <meta property="og:title" content="TAMARTANA STUDIO | Digital Flagships &amp; Front-End Engineering • London">
+  <meta property="og:description" content="Seven live bespoke concepts spanning architecture, hospitality, aesthetics, perfumery, and PropTech API systems.">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23161616'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia, serif' font-size='34' fill='%23f8f6f2'%3ET%3C/text%3E%3C/svg%3E">
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&family=Noto+Sans+Georgian:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Georgian:wght@300;400;500;600&display=swap" rel="stylesheet">
   <style>
     * {
       margin: 0;
@@ -28,7 +28,6 @@
       overflow-x: hidden;
     }
 
-    /* რბილი სქროლ-ანიმაცია */
     .reveal {
       opacity: 0;
       transform: translateY(24px);
@@ -68,7 +67,7 @@
       font-size: 11px;
       font-weight: 400;
       letter-spacing: 2px;
-      color: #7a746b;
+      color: #6b655d;
       margin-left: 10px;
     }
     .nav-right {
@@ -88,7 +87,7 @@
       transition: opacity 0.25s ease;
     }
     nav a:hover {
-      opacity: 0.5;
+      opacity: 0.55;
     }
     .lang-switch {
       display: flex;
@@ -97,7 +96,7 @@
     .lang-btn {
       background: transparent;
       border: none;
-      color: #7a746b;
+      color: #6b655d;
       padding: 5px 11px;
       font-size: 11px;
       letter-spacing: 1px;
@@ -128,7 +127,7 @@
       font-size: 11px;
       letter-spacing: 3px;
       text-transform: uppercase;
-      color: #7a746b;
+      color: #6b655d;
       margin-bottom: 20px;
       font-weight: 500;
     }
@@ -146,7 +145,7 @@
     }
     .hero-lead {
       font-size: 17px;
-      color: #4f4b44;
+      color: #45413b;
       max-width: 540px;
       margin-bottom: 40px;
     }
@@ -205,7 +204,7 @@
     .aside-stat span {
       font-size: 12px;
       letter-spacing: 1px;
-      color: #7a746b;
+      color: #6b655d;
     }
 
     section {
@@ -228,11 +227,11 @@
     }
     .sec-sub {
       font-size: 13px;
-      color: #7a746b;
+      color: #6b655d;
       max-width: 440px;
     }
 
-    /* შერჩეული ნამუშევრები (6 პროექტი — სიმეტრიული 2x3 ბადე) */
+    /* შერჩეული ნამუშევრები (6 სიმეტრიული ბარათი + 1 ფართო Tech Flagship) */
     .portfolio-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
@@ -267,6 +266,48 @@
     .prev-flora { background: #f2ede2; }
     .prev-cafe { background: #261e18; }
 
+    /* მეშვიდე გამორჩეული Tech ბარათი მთელ სიგანეზე */
+    .featured-tech {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      background: #0d0f17;
+      color: #f1f5f9;
+      border-color: #1e2538;
+    }
+    .featured-tech:hover {
+      border-color: #38bdf8;
+    }
+    .featured-tech .project-preview {
+      height: 100%;
+      min-height: 260px;
+      background: radial-gradient(circle at center, #131b2e 0%, #090a0f 100%);
+      border-bottom: none;
+      border-right: 1px solid #1e2538;
+    }
+    .featured-tech .project-sector {
+      color: #38bdf8;
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .featured-tech h3 {
+      color: #f8fafc;
+      font-size: 32px;
+    }
+    .featured-tech p {
+      color: #94a3b8;
+    }
+    .featured-tech .project-footer {
+      border-top-color: #1e2538;
+    }
+    .featured-tech .tech-list {
+      color: #64748b;
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .featured-tech .visit-link {
+      color: #38bdf8;
+      border-bottom-color: #38bdf8;
+    }
+
     .project-num {
       position: absolute;
       top: 18px;
@@ -286,7 +327,7 @@
       font-size: 11px;
       letter-spacing: 2px;
       text-transform: uppercase;
-      color: #7a746b;
+      color: #6b655d;
       margin-bottom: 8px;
     }
     .project-content h3 {
@@ -297,7 +338,7 @@
     }
     .project-content p {
       font-size: 14px;
-      color: #57524a;
+      color: #4f4a43;
       margin-bottom: 24px;
     }
     .project-footer {
@@ -312,7 +353,7 @@
     .tech-list {
       font-size: 11px;
       letter-spacing: 1px;
-      color: #7a746b;
+      color: #6b655d;
     }
     .visit-link {
       font-size: 11px;
@@ -343,7 +384,7 @@
       font-size: 11px;
       letter-spacing: 2px;
       text-transform: uppercase;
-      color: #5e584f;
+      color: #4f4a43;
       font-weight: 500;
       margin-bottom: 12px;
       display: block;
@@ -371,7 +412,7 @@
     }
     .pkg-btn span {
       font-size: 12px;
-      color: #7a746b;
+      color: #6b655d;
     }
     .pkg-btn.active {
       background: #161616;
@@ -425,7 +466,7 @@
       display: flex;
       justify-content: space-between;
       font-size: 13px;
-      color: #57524a;
+      color: #4f4a43;
     }
 
     /* კონტაქტი */
@@ -457,7 +498,7 @@
       font-size: 11px;
       letter-spacing: 2px;
       text-transform: uppercase;
-      color: #7a746b;
+      color: #6b655d;
     }
 
     .inquiry-form {
@@ -497,12 +538,16 @@
       gap: 16px;
       font-size: 12px;
       letter-spacing: 1.5px;
-      color: #7a746b;
+      color: #6b655d;
     }
 
     @media (max-width: 940px) {
-      .hero, .portfolio-grid, .estimator-panel, .contact-layout {
+      .hero, .portfolio-grid, .estimator-panel, .contact-layout, .featured-tech {
         grid-template-columns: 1fr;
+      }
+      .featured-tech .project-preview {
+        border-right: none;
+        border-bottom: 1px solid #1e2538;
       }
       .hero h1 { font-size: 44px; }
       .hero-aside { border-left: none; border-top: 1px solid #ded8ce; padding-left: 0; padding-top: 24px; flex-direction: row; flex-wrap: wrap; gap: 32px; }
@@ -515,39 +560,39 @@
   <header>
     <a href="#" class="studio-brand">TAMARTANA <span>LONDON, UK</span></a>
     <div class="nav-right">
-      <nav>
+      <nav aria-label="Primary Navigation">
         <a href="#works" id="nav-works">Selected Works</a>
         <a href="#estimator" id="nav-est">Investment</a>
         <a href="#contact" id="nav-con">Inquire</a>
       </nav>
-      <div class="lang-switch">
+      <div class="lang-switch" role="group" aria-label="Language Switch">
         <button class="lang-btn active" id="btn-en" onclick="setStudioLang('en')">EN</button>
         <button class="lang-btn" id="btn-ka" onclick="setStudioLang('ka')">KA</button>
       </div>
     </div>
   </header>
 
-  <div class="container">
+  <main class="container">
     <!-- HERO -->
     <section class="hero reveal" style="border-top:none;">
       <div>
-        <div class="eyebrow" id="hero-eye">Digital Design &amp; Front-End Studio • London</div>
-        <h1 id="hero-title">Quiet Luxury <em>Digital Flagships</em></h1>
-        <p class="hero-lead" id="hero-desc">We design and engineer serene, functional websites for architecture studios, boutique hotels, medical aesthetics clinics, and independent luxury brands in London.</p>
+        <div class="eyebrow" id="hero-eye">Digital Design &amp; Front-End Engineering • London</div>
+        <h1 id="hero-title">Quiet Luxury <em>&amp; Bespoke Code</em></h1>
+        <p class="hero-lead" id="hero-desc">We design and engineer serene, functional websites and interactive web applications for architecture studios, boutique hotels, medical aesthetics clinics, and modern tech ventures in London.</p>
         <div class="hero-cta">
-          <a href="#works" class="btn-dark" id="hero-btn1">Explore Portfolio</a>
+          <a href="#works" class="btn-dark" id="hero-btn1">Explore 07 Flagships</a>
           <a href="#estimator" class="btn-light" id="hero-btn2">Estimate Project</a>
         </div>
       </div>
 
       <div class="hero-aside">
         <div class="aside-stat">
-          <strong>06</strong>
+          <strong>07</strong>
           <span id="stat1">Bespoke Live Concepts</span>
         </div>
         <div class="aside-stat">
           <strong>100%</strong>
-          <span id="stat2">Hand-Crafted Clean Code</span>
+          <span id="stat2">Hand-Crafted Modular Code</span>
         </div>
         <div class="aside-stat">
           <strong>UK / EN</strong>
@@ -556,22 +601,22 @@
       </div>
     </section>
 
-    <!-- შერჩეული ნამუშევრები (6 პროექტი) -->
+    <!-- შერჩეული ნამუშევრები (7 პროექტი) -->
     <section id="works">
       <div class="sec-head reveal">
         <div>
           <div class="eyebrow" id="works-eye">Curated Concept Showcase</div>
           <h2 class="sec-title" id="works-title">Selected Digital Flagships</h2>
         </div>
-        <p class="sec-sub" id="works-note">Original demonstration flagships engineered by Tamartana Studio to showcase custom booking engines, calculators, and bespoke brand aesthetics.</p>
+        <p class="sec-sub" id="works-note">Original demonstration flagships engineered by Tamartana Studio to showcase custom booking engines, live REST APIs, calculators, and bespoke brand aesthetics.</p>
       </div>
 
       <div class="portfolio-grid">
         <!-- 01: Atelier Vane -->
-        <div class="project-item reveal">
+        <article class="project-item reveal">
           <div class="project-preview prev-arch">
-            <span class="project-num" style="color:#78736a;">01 / ARCHITECTURE</span>
-            <svg viewBox="0 0 220 120" width="180" fill="none">
+            <span class="project-num" style="color:#6b655d;">01 / ARCHITECTURE</span>
+            <svg viewBox="0 0 220 120" width="180" fill="none" aria-hidden="true">
               <rect x="30" y="15" width="160" height="90" stroke="#181818" stroke-width="1.2"/>
               <line x1="30" y1="60" x2="190" y2="60" stroke="#181818" stroke-width="0.9"/>
               <rect x="65" y="28" width="32" height="22" stroke="#181818" stroke-width="0.9"/>
@@ -590,13 +635,13 @@
               <a href="https://tamartana.github.io/architecture/" target="_blank" class="visit-link" id="p1-link">Visit Live Site ↗</a>
             </div>
           </div>
-        </div>
+        </article>
 
         <!-- 02: The Pembroke -->
-        <div class="project-item reveal">
+        <article class="project-item reveal">
           <div class="project-preview prev-hotel">
             <span class="project-num" style="color:#d8c39e;">02 / BOUTIQUE HOTEL</span>
-            <svg viewBox="0 0 220 120" width="170" fill="none">
+            <svg viewBox="0 0 220 120" width="170" fill="none" aria-hidden="true">
               <rect x="35" y="12" width="150" height="96" stroke="#d8c39e" stroke-width="1"/>
               <path d="M72 108 V56 A38 38 0 0 1 148 56 V108" stroke="#d8c39e" stroke-width="1.2"/>
               <circle cx="110" cy="52" r="16" stroke="#d8c39e" stroke-width="1"/>
@@ -614,13 +659,13 @@
               <a href="https://tamartana.github.io/hotel/" target="_blank" class="visit-link" id="p6-link">Visit Live Site ↗</a>
             </div>
           </div>
-        </div>
+        </article>
 
         <!-- 03: Aurelia Mayfair -->
-        <div class="project-item reveal">
+        <article class="project-item reveal">
           <div class="project-preview prev-clinic">
-            <span class="project-num" style="color:#827b70;">03 / MEDICAL AESTHETICS</span>
-            <svg viewBox="0 0 200 120" width="160" fill="none">
+            <span class="project-num" style="color:#6b655d;">03 / MEDICAL AESTHETICS</span>
+            <svg viewBox="0 0 200 120" width="160" fill="none" aria-hidden="true">
               <circle cx="100" cy="60" r="44" stroke="#1b1a18" stroke-width="1.1"/>
               <ellipse cx="100" cy="60" rx="20" ry="32" stroke="#1b1a18" stroke-width="1"/>
               <line x1="42" y1="60" x2="158" y2="60" stroke="#cdc7bc" stroke-width="0.8"/>
@@ -638,13 +683,13 @@
               <a href="https://tamartana.github.io/clinic/" target="_blank" class="visit-link" id="p5-link">Visit Live Site ↗</a>
             </div>
           </div>
-        </div>
+        </article>
 
         <!-- 04: L'Essence Mayfair -->
-        <div class="project-item reveal">
+        <article class="project-item reveal">
           <div class="project-preview prev-perfume">
             <span class="project-num" style="color:#d4af37;">04 / HAUTE PARFUMERIE</span>
-            <svg viewBox="0 0 200 130" width="150" fill="none">
+            <svg viewBox="0 0 200 130" width="150" fill="none" aria-hidden="true">
               <rect x="82" y="16" width="36" height="20" rx="2" stroke="#d4af37" stroke-width="1.4"/>
               <rect x="58" y="36" width="84" height="80" rx="6" stroke="#d4af37" stroke-width="1.5"/>
               <rect x="72" y="54" width="56" height="44" stroke="#d4af37" stroke-width="0.9"/>
@@ -662,13 +707,13 @@
               <a href="https://tamartana.github.io/parfume/" target="_blank" class="visit-link" id="p2-link">Visit Live Site ↗</a>
             </div>
           </div>
-        </div>
+        </article>
 
         <!-- 05: Flora Boutique -->
-        <div class="project-item reveal">
+        <article class="project-item reveal">
           <div class="project-preview prev-flora">
-            <span class="project-num" style="color:#6d7b5e;">05 / BOTANICAL ATELIER</span>
-            <svg viewBox="0 0 200 130" width="160" fill="none">
+            <span class="project-num" style="color:#58664a;">05 / BOTANICAL ATELIER</span>
+            <svg viewBox="0 0 200 130" width="160" fill="none" aria-hidden="true">
               <path d="M55 110 V52 A45 45 0 0 1 145 52 V110 Z" stroke="#6d7b5e" stroke-width="1.4"/>
               <circle cx="100" cy="54" r="14" stroke="#8a7a5c" stroke-width="1.1"/>
               <line x1="100" y1="68" x2="100" y2="100" stroke="#6d7b5e" stroke-width="1.2"/>
@@ -685,13 +730,13 @@
               <a href="https://tamartana.github.io/flowers/" target="_blank" class="visit-link" id="p3-link">Visit Live Site ↗</a>
             </div>
           </div>
-        </div>
+        </article>
 
         <!-- 06: Aroma Reserve -->
-        <div class="project-item reveal">
+        <article class="project-item reveal">
           <div class="project-preview prev-cafe">
             <span class="project-num" style="color:#c8a97e;">06 / HOSPITALITY</span>
-            <svg viewBox="0 0 200 130" width="160" fill="none">
+            <svg viewBox="0 0 200 130" width="160" fill="none" aria-hidden="true">
               <path d="M62 46 H138 V76 C138 96, 122 108, 100 108 C78 108, 62 96, 62 76 Z" stroke="#c8a97e" stroke-width="1.4"/>
               <path d="M138 56 H152 C158 56, 162 62, 162 68 C162 75, 158 80, 152 80 H138" stroke="#c8a97e" stroke-width="1.4"/>
               <line x1="52" y1="114" x2="148" y2="114" stroke="#c8a97e" stroke-width="1.2"/>
@@ -708,7 +753,32 @@
               <a href="https://tamartana.github.io/Cafe/" target="_blank" class="visit-link" id="p4-link">Visit Live Site ↗</a>
             </div>
           </div>
-        </div>
+        </article>
+
+        <!-- 07: Aetheria OS (Featured Engineering & Live REST API Showcase) -->
+        <article class="project-item featured-tech reveal">
+          <div class="project-preview">
+            <span class="project-num" style="color:#38bdf8; font-family:'JetBrains Mono', monospace;">07 / FEATURED ENGINEERING • REST API</span>
+            <svg viewBox="0 0 220 140" width="180" fill="none" aria-hidden="true">
+              <circle cx="110" cy="70" r="46" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6 4"/>
+              <circle cx="110" cy="70" r="24" stroke="#818cf8" stroke-width="2"/>
+              <circle cx="110" cy="70" r="6" fill="#38bdf8"/>
+              <line x1="30" y1="70" x2="64" y2="70" stroke="#334155" stroke-width="1"/>
+              <line x1="156" y1="70" x2="190" y2="70" stroke="#334155" stroke-width="1"/>
+            </svg>
+          </div>
+          <div class="project-content">
+            <div>
+              <div class="project-sector">LONDON PROPTECH • DARK MODE BENTO &amp; ASYNC API</div>
+              <h3>Aetheria OS v4.2</h3>
+              <p id="p7-desc">Modular front-end web application built with separated HTML5, CSS3 Bento Grid, and async JavaScript. Integrates live Open-Meteo REST API telemetry for London alongside an interactive Kelvin &amp; climate spatial controller.</p>
+            </div>
+            <div class="project-footer">
+              <span class="tech-list">Modular JS • Live London API • Bento UI</span>
+              <a href="https://tamartana.github.io/smart-home/" target="_blank" class="visit-link" id="p7-link">Launch Live App ↗</a>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -787,7 +857,7 @@
 
       <div class="contact-layout">
         <div>
-          <p id="con-desc" style="font-size:15px; color:#4f4b44;">Whether launching a new London venture or refining an established brand’s digital presence, reach out directly via WhatsApp or submit a brief.</p>
+          <p id="con-desc" style="font-size:15px; color:#45413b;">Whether launching a new London venture or refining an established brand’s digital presence, reach out directly via WhatsApp or submit a brief.</p>
           <div class="direct-links">
             <a href="https://wa.me/447474611593" target="_blank" class="direct-row">
               <span>WhatsApp Direct</span>
@@ -805,20 +875,20 @@
         </div>
 
         <div class="inquiry-form">
-          <input type="text" id="inqName" placeholder="Your Name or Brand...">
-          <input type="text" id="inqContact" placeholder="Phone (+44...) or Email...">
-          <select id="inqScope">
+          <input type="text" id="inqName" aria-label="Your Name or Brand" placeholder="Your Name or Brand...">
+          <input type="text" id="inqContact" aria-label="Phone or Email" placeholder="Phone (+44...) or Email...">
+          <select id="inqScope" aria-label="Project Scope">
             <option value="Editorial Landing Page">Editorial Landing Page (£650+)</option>
             <option value="Boutique Business Website">Boutique Business Website (£1,250+)</option>
             <option value="Bespoke E-Commerce / Booking">Bespoke E-Commerce / Booking (£1,950+)</option>
           </select>
-          <textarea id="inqNote" rows="3" placeholder="Briefly share your timeline and aesthetic vision..."></textarea>
+          <textarea id="inqNote" rows="3" aria-label="Project Details" placeholder="Briefly share your timeline and aesthetic vision..."></textarea>
           <button class="btn-dark" onclick="submitInquiry()" id="inqBtn">Send Direct Inquiry</button>
-          <div class="form-msg" id="inqMsg"></div>
+          <div class="form-msg" id="inqMsg" role="status"></div>
         </div>
       </div>
     </section>
-  </div>
+  </main>
 
   <footer>
     <span>© 2026 TAMARTANA STUDIO • LONDON, UNITED KINGDOM</span>
@@ -905,22 +975,24 @@
         document.getElementById('nav-works').innerText = 'Selected Works';
         document.getElementById('nav-est').innerText = 'Investment';
         document.getElementById('nav-con').innerText = 'Inquire';
-        document.getElementById('hero-title').innerHTML = 'Quiet Luxury <em>Digital Flagships</em>';
-        document.getElementById('hero-desc').innerText = 'We design and engineer serene, functional websites for architecture studios, boutique hotels, medical aesthetics clinics, and independent luxury brands in London.';
-        document.getElementById('hero-btn1').innerText = 'Explore Portfolio';
+        document.getElementById('hero-title').innerHTML = 'Quiet Luxury <em>&amp; Bespoke Code</em>';
+        document.getElementById('hero-desc').innerText = 'We design and engineer serene, functional websites and interactive web applications for architecture studios, boutique hotels, medical aesthetics clinics, and modern tech ventures in London.';
+        document.getElementById('hero-btn1').innerText = 'Explore 07 Flagships';
         document.getElementById('hero-btn2').innerText = 'Estimate Project';
         document.getElementById('stat1').innerText = 'Bespoke Live Concepts';
-        document.getElementById('stat2').innerText = 'Hand-Crafted Clean Code';
+        document.getElementById('stat2').innerText = 'Hand-Crafted Modular Code';
         document.getElementById('stat3').innerText = 'London-Based Studio';
         document.getElementById('works-title').innerText = 'Selected Digital Flagships';
-        document.getElementById('works-note').innerText = 'Original demonstration flagships engineered by Tamartana Studio to showcase custom booking engines, calculators, and bespoke brand aesthetics.';
+        document.getElementById('works-note').innerText = 'Original demonstration flagships engineered by Tamartana Studio to showcase custom booking engines, live REST APIs, calculators, and bespoke brand aesthetics.';
         document.getElementById('p1-desc').innerText = 'Editorial architectural monograph featuring an interactive floor-area & RIBA service fee estimator, filterable residential commissions, and private consultation booking.';
         document.getElementById('p6-desc').innerText = 'British heritage townhouse hotel with a live stay & suite folio calculator, dynamic check-in/out night counter, chauffeur add-ons, and house concierge directory.';
         document.getElementById('p5-desc').innerText = 'Private regenerative aesthetic clinic with bespoke skin diagnostic matching, signature protocol menu, and date & time-slot appointment scheduling.';
         document.getElementById('p2-desc').innerText = 'Bespoke fragrance house with Scent Alchemist consultation, live bottle monogram engraving, handwritten calligraphy gift cards, persistent bag, and French chanson audio.';
         document.getElementById('p3-desc').innerText = 'Architectural facade engraving with botanical garlands, interactive occasion mood matcher, custom bouquet stem builder, and persistent localStorage shopping basket.';
         document.getElementById('p4-desc').innerText = 'Warm Quiet Luxury coffee house featuring a personal barista sommelier, filterable menu, pre-order basket, table reservation system, and ambient cafe soundscape.';
+        document.getElementById('p7-desc').innerText = 'Modular front-end web application built with separated HTML5, CSS3 Bento Grid, and async JavaScript. Integrates live Open-Meteo REST API telemetry for London alongside an interactive Kelvin & climate spatial controller.';
         ['p1-link', 'p2-link', 'p3-link', 'p4-link', 'p5-link', 'p6-link'].forEach(id => document.getElementById(id).innerText = 'Visit Live Site ↗');
+        document.getElementById('p7-link').innerText = 'Launch Live App ↗';
         document.getElementById('est-title').innerText = 'Project Investment Estimator';
         document.getElementById('step1-lbl').innerText = '01. Select Website Format';
         document.getElementById('step2-lbl').innerText = '02. Optional Functional Enhancements';
@@ -942,22 +1014,24 @@
         document.getElementById('nav-works').innerText = 'პროექტები';
         document.getElementById('nav-est').innerText = 'ფასები';
         document.getElementById('nav-con').innerText = 'კონტაქტი';
-        document.getElementById('hero-title').innerHTML = 'სადა, ლაქშერი <em>ციფრული სივრცეები</em>';
-        document.getElementById('hero-desc').innerText = 'ვქმნით დახვეწილ, სადა და ფუნქციურ ვებ-გვერდებს არქიტექტურული სტუდიებისთვის, ბუტიკ-სასტუმროებისთვის, ესთეტიკური კლინიკებისა და ბრენდებისთვის ლონდონში.';
-        document.getElementById('hero-btn1').innerText = 'ნამუშევრების ნახვა';
+        document.getElementById('hero-title').innerHTML = 'სადა, ლაქშერი <em>და სუფთა კოდი</em>';
+        document.getElementById('hero-desc').innerText = 'ვქმნით დახვეწილ ვებ-გვერდებსა და ინტერაქციულ ვებ-აპლიკაციებს არქიტექტურული სტუდიებისთვის, ბუტიკ-სასტუმროებისთვის, კლინიკებისა და ტექნოლოგიური ბრენდებისთვის ლონდონში.';
+        document.getElementById('hero-btn1').innerText = '07 პროექტის ნახვა';
         document.getElementById('hero-btn2').innerText = 'ბიუჯეტის გამოთვლა';
         document.getElementById('stat1').innerText = 'ცოცხალი საავტორო პროექტი';
-        document.getElementById('stat2').innerText = 'ხელნაკეთი სუფთა კოდი';
+        document.getElementById('stat2').innerText = 'ხელნაკეთი მოდულური კოდი';
         document.getElementById('stat3').innerText = 'ლონდონში დაფუძნებული სტუდია';
         document.getElementById('works-title').innerText = 'შერჩეული ნამუშევრები';
-        document.getElementById('works-note').innerText = 'Tamartana Studio-ს მიერ შექმნილი სადემონსტრაციო საავტორო კონცეპტები ჯავშნის სისტემებით, კალკულატორებითა და ინდივიდუალური დიზაინით.';
+        document.getElementById('works-note').innerText = 'Tamartana Studio-ს მიერ შექმნილი სადემონსტრაციო საავტორო კონცეპტები ჯავშნის სისტემებით, ცოცხალი REST API-ებითა და კალკულატორებით.';
         document.getElementById('p1-desc').innerText = 'არქიტექტურული სტუდიის მინიმალისტური პორტფოლიო ფართობისა და ბიუჯეტის კალკულატორით, პროექტების ფილტრითა და კონსულტაციის ჯავშნით.';
         document.getElementById('p6-desc').innerText = 'ბრიტანული ბუტიკ-სასტუმროს საიტი ღამეებისა და სუიტების ავტომატური კალკულატორით, შოფერის სერვისითა და კონსიერჟის გიდით.';
         document.getElementById('p5-desc').innerText = 'ლონდონის ესთეტიკური კლინიკის საიტი კანის დიაგნოსტიკის ქვიზით, პროცედურების მენიუთი და კონკრეტული დღისა და საათის ონლაინ ჯავშნით.';
         document.getElementById('p2-desc').innerText = 'ნიშური პარფიუმერიის ბუტიკი სურნელის ალქიმიკოსით, ფლაკონზე გრავირებით, ხელნაწერი სასაჩუქრე ბარათით, კალათითა და ფრანგული შანსონით.';
         document.getElementById('p3-desc').innerText = 'ბოტანიკური ატელიე ფასადის გრავიურით, ფლორისტის გიდით, თაიგულის კონსტრუქტორითა და მუდმივი კალათით.';
         document.getElementById('p4-desc').innerText = 'Quiet Luxury სტილის ყავის სახლი ბარისტას გიდით, ფილტრირებადი მენიუთი, კალათით, მაგიდის ჯავშნითა და კაფეს ხმოვანი სცენარით.';
+        document.getElementById('p7-desc').innerText = 'მოდულური Front-End აპლიკაცია (HTML5, CSS3 Bento Grid, Async JS). იყენებს ლონდონის რეალურ მეტეოროლოგიურ REST API-ს და ინტერაქციულ განათებისა და კლიმატის პულტს.';
         ['p1-link', 'p2-link', 'p3-link', 'p4-link', 'p5-link', 'p6-link'].forEach(id => document.getElementById(id).innerText = 'საიტის გახსნა ↗');
+        document.getElementById('p7-link').innerText = 'აპლიკაციის გახსნა ↗';
         document.getElementById('est-title').innerText = 'პროექტის ღირებულების კალკულატორი';
         document.getElementById('step1-lbl').innerText = '01. აირჩიეთ საიტის ფორმატი';
         document.getElementById('step2-lbl').innerText = '02. დამატებითი ფუნქციონალი';
