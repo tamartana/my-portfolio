@@ -29,7 +29,6 @@
       overflow-x: hidden;
     }
 
-    /* ლაბორატორიული ნავიგაცია */
     header {
       display: flex;
       justify-content: space-between;
@@ -107,7 +106,6 @@
       padding: 0 7%;
     }
 
-    /* HERO სექცია */
     .hero {
       padding: 85px 0 70px;
       display: flex;
@@ -195,7 +193,6 @@
       border-color: #a78bfa;
     }
 
-    /* ანიმაციური ქიმიური კოლბა და ატომური ორბიტები */
     .lab-visual {
       width: 420px;
       position: relative;
@@ -223,7 +220,6 @@
       to { transform: rotate(360deg); }
     }
 
-    /* სექციები */
     section {
       padding: 75px 0;
       border-top: 1px solid rgba(0, 245, 212, 0.1);
@@ -245,7 +241,6 @@
       color: #ffffff;
     }
 
-    /* ინტერაქციული სინთეზის ლაბორატორია (Action Reactor) */
     .reactor-box {
       background: rgba(13, 19, 36, 0.85);
       border: 1px solid rgba(0, 245, 212, 0.25);
@@ -319,7 +314,6 @@
       margin-top: 10px;
     }
 
-    /* პროექტების პერიოდული სისტემა */
     .projects-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
@@ -406,7 +400,6 @@
       color: #060913;
     }
 
-    /* კონტაქტი */
     .contact-card {
       background: linear-gradient(135deg, rgba(13, 19, 36, 0.9), rgba(24, 16, 48, 0.9));
       border: 1px solid rgba(139, 92, 246, 0.35);
@@ -451,7 +444,6 @@
   </header>
 
   <div class="container">
-    <!-- HERO -->
     <section class="hero">
       <div class="hero-text">
         <div class="status-pill">
@@ -466,7 +458,6 @@
         </div>
       </div>
 
-      <!-- ცოცხალი ქიმიური კოლბა -->
       <div class="lab-visual">
         <svg viewBox="0 0 400 380" width="100%" fill="none">
           <defs>
@@ -476,30 +467,20 @@
               <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.9"/>
             </linearGradient>
           </defs>
-
-          <!-- მბრუნავი ატომური ორბიტები -->
           <g class="orbit-spin">
             <ellipse cx="200" cy="190" rx="165" ry="55" stroke="rgba(0, 245, 212, 0.25)" stroke-width="1.5" transform="rotate(-25 200 190)"/>
             <ellipse cx="200" cy="190" rx="165" ry="55" stroke="rgba(139, 92, 246, 0.3)" stroke-width="1.5" transform="rotate(35 200 190)"/>
             <circle cx="52" cy="130" r="5" fill="#00f5d4"/>
             <circle cx="345" cy="255" r="6" fill="#8b5cf6"/>
           </g>
-
-          <!-- ერლენმეიერის კოლბა -->
           <path d="M170 55 H230 M180 55 V125 L105 295 C98 312, 110 330, 128 330 H272 C290 330, 302 312, 295 295 L220 125 V55" 
                 stroke="#00f5d4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-          
-          <!-- მანათობელი სითხე კოლბაში -->
           <path d="M142 225 Q200 212, 258 225 L290 295 C295 308, 286 322, 272 322 H128 C114 322, 105 308, 110 295 Z" 
                 fill="url(#flaskLiquid)"/>
-
-          <!-- ამომავალი ბუშტუკები -->
           <circle class="bubble b1" cx="175" cy="280" r="6" fill="#ffffff" fill-opacity="0.8"/>
           <circle class="bubble b2" cx="215" cy="295" r="8" fill="#00f5d4" fill-opacity="0.9"/>
           <circle class="bubble b3" cx="195" cy="260" r="5" fill="#00ff87" fill-opacity="0.9"/>
           <circle class="bubble b4" cx="230" cy="270" r="4" fill="#ffffff" fill-opacity="0.7"/>
-
-          <!-- საზომი დანაყოფები კოლბაზე -->
           <line x1="185" y1="165" x2="202" y2="165" stroke="#ffffff" stroke-opacity="0.5" stroke-width="2"/>
           <line x1="175" y1="195" x2="198" y2="195" stroke="#ffffff" stroke-opacity="0.5" stroke-width="2"/>
           <line x1="165" y1="255" x2="195" y2="255" stroke="#ffffff" stroke-opacity="0.6" stroke-width="2"/>
@@ -507,7 +488,6 @@
       </div>
     </section>
 
-    <!-- ინტერაქციული სინთეზის რეაქტორი -->
     <section id="reactor">
       <div class="sec-head">
         <div class="sec-code" id="lab-code">// INTERACTIVE SYNTHESIS LAB</div>
@@ -542,7 +522,6 @@
       </div>
     </section>
 
-    <!-- პროექტები (ფორმულები) -->
     <section id="projects">
       <div class="sec-head">
         <div class="sec-code" id="proj-code">// COMPLETED FORMULAS</div>
@@ -550,7 +529,7 @@
       </div>
 
       <div class="projects-grid">
-       <a href="https://ttmikhanashvili-ship-it.github.io/Cafe/" target="_blank" class="card-link" id="p1-btn">პროექტის გახსნა ↗</a>
+        <!-- პროექტი 1: Aroma Reserve -->
         <div class="element-card">
           <div>
             <div class="element-badge">
@@ -566,8 +545,7 @@
               <span>Audio FX</span>
             </div>
           </div>
-          <!-- აქ ჩასვი შენი ზუსტი GitHub Pages ლინკი -->
-          <a href="https://tamuna-dev.github.io/cafe/](https://tamuna-dev.github.io/cafe/" target="_blank" class="card-link" id="p1-btn">პროექტის გახსნა ↗</a>
+          <a href="https://ttmikhanashvili-ship-it.github.io/Cafe/" target="_blank" class="card-link" id="p1-btn">პროექტის გახსნა ↗</a>
         </div>
 
         <!-- პროექტი 2: Flora Boutique -->
@@ -586,12 +564,11 @@
               <span>Responsive</span>
             </div>
           </div>
-          <a href="[https://tamuna-dev.github.io/flowers/](https://tamuna-dev.github.io/flowers/)" target="_blank" class="card-link" id="p2-btn">პროექტის გახსნა ↗</a>
+          <a href="https://ttmikhanashvili-ship-it.github.io/flowers/" target="_blank" class="card-link" id="p2-btn">პროექტის გახსნა ↗</a>
         </div>
       </div>
     </section>
 
-    <!-- კონტაქტი -->
     <section id="contact">
       <div class="contact-card">
         <div class="sec-code" style="margin-bottom:10px;">// INITIATE COLLABORATION</div>
