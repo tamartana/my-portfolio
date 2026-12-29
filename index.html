@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>TAMARTANA | Bespoke Web Architecture &amp; Digital Luxury • London</title>
-  <meta name="description" content="London-based Quiet Luxury web design and front-end studio crafting serene, functional digital flagships for architecture, aesthetics, perfumery, and hospitality brands.">
+  <meta name="description" content="London-based Quiet Luxury web design and front-end studio crafting serene, functional digital flagships for architecture, hospitality, aesthetics, perfumery, and boutique brands.">
   <meta property="og:title" content="TAMARTANA STUDIO | Quiet Luxury Digital Flagships • London">
   <meta property="og:description" content="Bespoke web architecture, interactive estimators, and refined digital experiences crafted in London, UK.">
   <meta property="og:type" content="website">
@@ -226,8 +226,13 @@
       font-weight: 400;
       line-height: 1.15;
     }
+    .sec-sub {
+      font-size: 13px;
+      color: #7a746b;
+      max-width: 440px;
+    }
 
-    /* შერჩეული ნამუშევრები (5 პროექტი) */
+    /* შერჩეული ნამუშევრები (6 პროექტი — სიმეტრიული 2x3 ბადე) */
     .portfolio-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
@@ -256,6 +261,7 @@
       position: relative;
     }
     .prev-arch { background: #efece4; }
+    .prev-hotel { background: #18241e; }
     .prev-clinic { background: #f3f1ec; }
     .prev-perfume { background: #141210; }
     .prev-flora { background: #f2ede2; }
@@ -527,7 +533,7 @@
       <div>
         <div class="eyebrow" id="hero-eye">Digital Design &amp; Front-End Studio • London</div>
         <h1 id="hero-title">Quiet Luxury <em>Digital Flagships</em></h1>
-        <p class="hero-lead" id="hero-desc">We design and engineer serene, functional websites for architecture studios, medical aesthetics clinics, independent boutiques, and hospitality brands in London.</p>
+        <p class="hero-lead" id="hero-desc">We design and engineer serene, functional websites for architecture studios, boutique hotels, medical aesthetics clinics, and independent luxury brands in London.</p>
         <div class="hero-cta">
           <a href="#works" class="btn-dark" id="hero-btn1">Explore Portfolio</a>
           <a href="#estimator" class="btn-light" id="hero-btn2">Estimate Project</a>
@@ -536,7 +542,7 @@
 
       <div class="hero-aside">
         <div class="aside-stat">
-          <strong>05</strong>
+          <strong>06</strong>
           <span id="stat1">Bespoke Live Concepts</span>
         </div>
         <div class="aside-stat">
@@ -550,13 +556,14 @@
       </div>
     </section>
 
-    <!-- შერჩეული ნამუშევრები (5 პროექტი) -->
+    <!-- შერჩეული ნამუშევრები (6 პროექტი) -->
     <section id="works">
       <div class="sec-head reveal">
         <div>
-          <div class="eyebrow" id="works-eye">Curated Showcase</div>
+          <div class="eyebrow" id="works-eye">Curated Concept Showcase</div>
           <h2 class="sec-title" id="works-title">Selected Digital Flagships</h2>
         </div>
+        <p class="sec-sub" id="works-note">Original demonstration flagships engineered by Tamartana Studio to showcase custom booking engines, calculators, and bespoke brand aesthetics.</p>
       </div>
 
       <div class="portfolio-grid">
@@ -585,10 +592,34 @@
           </div>
         </div>
 
-        <!-- 02: Aurelia Mayfair -->
+        <!-- 02: The Pembroke -->
+        <div class="project-item reveal">
+          <div class="project-preview prev-hotel">
+            <span class="project-num" style="color:#d8c39e;">02 / BOUTIQUE HOTEL</span>
+            <svg viewBox="0 0 220 120" width="170" fill="none">
+              <rect x="35" y="12" width="150" height="96" stroke="#d8c39e" stroke-width="1"/>
+              <path d="M72 108 V56 A38 38 0 0 1 148 56 V108" stroke="#d8c39e" stroke-width="1.2"/>
+              <circle cx="110" cy="52" r="16" stroke="#d8c39e" stroke-width="1"/>
+              <text x="110" y="57" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="16" fill="#d8c39e">P</text>
+            </svg>
+          </div>
+          <div class="project-content">
+            <div>
+              <div class="project-sector">South Kensington • Townhouse Residence</div>
+              <h3>The Pembroke</h3>
+              <p id="p6-desc">British heritage townhouse hotel with a live stay &amp; suite folio calculator, dynamic check-in/out night counter, chauffeur add-ons, and house concierge directory.</p>
+            </div>
+            <div class="project-footer">
+              <span class="tech-list">Stay Calculator • Suite Booking</span>
+              <a href="https://tamartana.github.io/hotel/" target="_blank" class="visit-link" id="p6-link">Visit Live Site ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 03: Aurelia Mayfair -->
         <div class="project-item reveal">
           <div class="project-preview prev-clinic">
-            <span class="project-num" style="color:#827b70;">02 / MEDICAL AESTHETICS</span>
+            <span class="project-num" style="color:#827b70;">03 / MEDICAL AESTHETICS</span>
             <svg viewBox="0 0 200 120" width="160" fill="none">
               <circle cx="100" cy="60" r="44" stroke="#1b1a18" stroke-width="1.1"/>
               <ellipse cx="100" cy="60" rx="20" ry="32" stroke="#1b1a18" stroke-width="1"/>
@@ -609,10 +640,10 @@
           </div>
         </div>
 
-        <!-- 03: L'Essence Mayfair -->
+        <!-- 04: L'Essence Mayfair -->
         <div class="project-item reveal">
           <div class="project-preview prev-perfume">
-            <span class="project-num" style="color:#d4af37;">03 / HAUTE PARFUMERIE</span>
+            <span class="project-num" style="color:#d4af37;">04 / HAUTE PARFUMERIE</span>
             <svg viewBox="0 0 200 130" width="150" fill="none">
               <rect x="82" y="16" width="36" height="20" rx="2" stroke="#d4af37" stroke-width="1.4"/>
               <rect x="58" y="36" width="84" height="80" rx="6" stroke="#d4af37" stroke-width="1.5"/>
@@ -633,10 +664,10 @@
           </div>
         </div>
 
-        <!-- 04: Flora Boutique -->
+        <!-- 05: Flora Boutique -->
         <div class="project-item reveal">
           <div class="project-preview prev-flora">
-            <span class="project-num" style="color:#6d7b5e;">04 / BOTANICAL ATELIER</span>
+            <span class="project-num" style="color:#6d7b5e;">05 / BOTANICAL ATELIER</span>
             <svg viewBox="0 0 200 130" width="160" fill="none">
               <path d="M55 110 V52 A45 45 0 0 1 145 52 V110 Z" stroke="#6d7b5e" stroke-width="1.4"/>
               <circle cx="100" cy="54" r="14" stroke="#8a7a5c" stroke-width="1.1"/>
@@ -656,10 +687,10 @@
           </div>
         </div>
 
-        <!-- 05: Aroma Reserve -->
+        <!-- 06: Aroma Reserve -->
         <div class="project-item reveal">
           <div class="project-preview prev-cafe">
-            <span class="project-num" style="color:#c8a97e;">05 / HOSPITALITY</span>
+            <span class="project-num" style="color:#c8a97e;">06 / HOSPITALITY</span>
             <svg viewBox="0 0 200 130" width="160" fill="none">
               <path d="M62 46 H138 V76 C138 96, 122 108, 100 108 C78 108, 62 96, 62 76 Z" stroke="#c8a97e" stroke-width="1.4"/>
               <path d="M138 56 H152 C158 56, 162 62, 162 68 C162 75, 158 80, 152 80 H138" stroke="#c8a97e" stroke-width="1.4"/>
@@ -791,7 +822,7 @@
 
   <footer>
     <span>© 2026 TAMARTANA STUDIO • LONDON, UNITED KINGDOM</span>
-    <span id="foot-right">QUIET LUXURY WEB DESIGN &amp; DEVELOPMENT</span>
+    <span id="foot-right">ALL SHOWCASED SITES ARE ORIGINAL STUDIO CONCEPTS</span>
   </footer>
 
   <script>
@@ -802,7 +833,6 @@
     let pkgKa = 'ბიზნეს საიტი ჯავშნით';
     let deliveryStr = '10 – 14 Days';
 
-    // რბილი სქროლ-ანიმაციის ინიციალიზაცია
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
@@ -876,19 +906,21 @@
         document.getElementById('nav-est').innerText = 'Investment';
         document.getElementById('nav-con').innerText = 'Inquire';
         document.getElementById('hero-title').innerHTML = 'Quiet Luxury <em>Digital Flagships</em>';
-        document.getElementById('hero-desc').innerText = 'We design and engineer serene, functional websites for architecture studios, medical aesthetics clinics, independent boutiques, and hospitality brands in London.';
+        document.getElementById('hero-desc').innerText = 'We design and engineer serene, functional websites for architecture studios, boutique hotels, medical aesthetics clinics, and independent luxury brands in London.';
         document.getElementById('hero-btn1').innerText = 'Explore Portfolio';
         document.getElementById('hero-btn2').innerText = 'Estimate Project';
         document.getElementById('stat1').innerText = 'Bespoke Live Concepts';
         document.getElementById('stat2').innerText = 'Hand-Crafted Clean Code';
         document.getElementById('stat3').innerText = 'London-Based Studio';
         document.getElementById('works-title').innerText = 'Selected Digital Flagships';
+        document.getElementById('works-note').innerText = 'Original demonstration flagships engineered by Tamartana Studio to showcase custom booking engines, calculators, and bespoke brand aesthetics.';
         document.getElementById('p1-desc').innerText = 'Editorial architectural monograph featuring an interactive floor-area & RIBA service fee estimator, filterable residential commissions, and private consultation booking.';
+        document.getElementById('p6-desc').innerText = 'British heritage townhouse hotel with a live stay & suite folio calculator, dynamic check-in/out night counter, chauffeur add-ons, and house concierge directory.';
         document.getElementById('p5-desc').innerText = 'Private regenerative aesthetic clinic with bespoke skin diagnostic matching, signature protocol menu, and date & time-slot appointment scheduling.';
         document.getElementById('p2-desc').innerText = 'Bespoke fragrance house with Scent Alchemist consultation, live bottle monogram engraving, handwritten calligraphy gift cards, persistent bag, and French chanson audio.';
         document.getElementById('p3-desc').innerText = 'Architectural facade engraving with botanical garlands, interactive occasion mood matcher, custom bouquet stem builder, and persistent localStorage shopping basket.';
         document.getElementById('p4-desc').innerText = 'Warm Quiet Luxury coffee house featuring a personal barista sommelier, filterable menu, pre-order basket, table reservation system, and ambient cafe soundscape.';
-        ['p1-link', 'p2-link', 'p3-link', 'p4-link', 'p5-link'].forEach(id => document.getElementById(id).innerText = 'Visit Live Site ↗');
+        ['p1-link', 'p2-link', 'p3-link', 'p4-link', 'p5-link', 'p6-link'].forEach(id => document.getElementById(id).innerText = 'Visit Live Site ↗');
         document.getElementById('est-title').innerText = 'Project Investment Estimator';
         document.getElementById('step1-lbl').innerText = '01. Select Website Format';
         document.getElementById('step2-lbl').innerText = '02. Optional Functional Enhancements';
@@ -911,19 +943,21 @@
         document.getElementById('nav-est').innerText = 'ფასები';
         document.getElementById('nav-con').innerText = 'კონტაქტი';
         document.getElementById('hero-title').innerHTML = 'სადა, ლაქშერი <em>ციფრული სივრცეები</em>';
-        document.getElementById('hero-desc').innerText = 'ვქმნით დახვეწილ, სადა და ფუნქციურ ვებ-გვერდებს არქიტექტურული სტუდიებისთვის, ესთეტიკური კლინიკებისთვის, ბუტიკებისა და სტუმართმოყვარეობის ბრენდებისთვის ლონდონში.';
+        document.getElementById('hero-desc').innerText = 'ვქმნით დახვეწილ, სადა და ფუნქციურ ვებ-გვერდებს არქიტექტურული სტუდიებისთვის, ბუტიკ-სასტუმროებისთვის, ესთეტიკური კლინიკებისა და ბრენდებისთვის ლონდონში.';
         document.getElementById('hero-btn1').innerText = 'ნამუშევრების ნახვა';
         document.getElementById('hero-btn2').innerText = 'ბიუჯეტის გამოთვლა';
         document.getElementById('stat1').innerText = 'ცოცხალი საავტორო პროექტი';
         document.getElementById('stat2').innerText = 'ხელნაკეთი სუფთა კოდი';
         document.getElementById('stat3').innerText = 'ლონდონში დაფუძნებული სტუდია';
         document.getElementById('works-title').innerText = 'შერჩეული ნამუშევრები';
+        document.getElementById('works-note').innerText = 'Tamartana Studio-ს მიერ შექმნილი სადემონსტრაციო საავტორო კონცეპტები ჯავშნის სისტემებით, კალკულატორებითა და ინდივიდუალური დიზაინით.';
         document.getElementById('p1-desc').innerText = 'არქიტექტურული სტუდიის მინიმალისტური პორტფოლიო ფართობისა და ბიუჯეტის კალკულატორით, პროექტების ფილტრითა და კონსულტაციის ჯავშნით.';
+        document.getElementById('p6-desc').innerText = 'ბრიტანული ბუტიკ-სასტუმროს საიტი ღამეებისა და სუიტების ავტომატური კალკულატორით, შოფერის სერვისითა და კონსიერჟის გიდით.';
         document.getElementById('p5-desc').innerText = 'ლონდონის ესთეტიკური კლინიკის საიტი კანის დიაგნოსტიკის ქვიზით, პროცედურების მენიუთი და კონკრეტული დღისა და საათის ონლაინ ჯავშნით.';
         document.getElementById('p2-desc').innerText = 'ნიშური პარფიუმერიის ბუტიკი სურნელის ალქიმიკოსით, ფლაკონზე გრავირებით, ხელნაწერი სასაჩუქრე ბარათით, კალათითა და ფრანგული შანსონით.';
         document.getElementById('p3-desc').innerText = 'ბოტანიკური ატელიე ფასადის გრავიურით, ფლორისტის გიდით, თაიგულის კონსტრუქტორითა და მუდმივი კალათით.';
         document.getElementById('p4-desc').innerText = 'Quiet Luxury სტილის ყავის სახლი ბარისტას გიდით, ფილტრირებადი მენიუთი, კალათით, მაგიდის ჯავშნითა და კაფეს ხმოვანი სცენარით.';
-        ['p1-link', 'p2-link', 'p3-link', 'p4-link', 'p5-link'].forEach(id => document.getElementById(id).innerText = 'საიტის გახსნა ↗');
+        ['p1-link', 'p2-link', 'p3-link', 'p4-link', 'p5-link', 'p6-link'].forEach(id => document.getElementById(id).innerText = 'საიტის გახსნა ↗');
         document.getElementById('est-title').innerText = 'პროექტის ღირებულების კალკულატორი';
         document.getElementById('step1-lbl').innerText = '01. აირჩიეთ საიტის ფორმატი';
         document.getElementById('step2-lbl').innerText = '02. დამატებითი ფუნქციონალი';
