@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="ka">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>WEB LAB | აქ მზადდება საიტები</title>
+  <title>WEB LAB | Bespoke Web Design &amp; Digital Alchemy • London</title>
   <link rel="stylesheet" href="https://cdn.web-fonts.ge/fonts/bpg-nino-elite-cond/css/bpg-nino-elite-cond.min.css">
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=JetBrains+Mono:wght@400;600&family=Noto+Sans+Georgian:wght@400;600;700&display=swap" rel="stylesheet">
   <style>
@@ -24,7 +24,7 @@
         linear-gradient(90deg, rgba(0, 245, 212, 0.03) 1px, transparent 1px);
       background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
       color: #e2e8f0;
-      font-family: 'Noto Sans Georgian', sans-serif;
+      font-family: 'Space Grotesk', 'Noto Sans Georgian', sans-serif;
       line-height: 1.7;
       overflow-x: hidden;
     }
@@ -40,6 +40,8 @@
       position: sticky;
       top: 0;
       z-index: 100;
+      flex-wrap: wrap;
+      gap: 12px;
     }
     .lab-logo {
       font-family: 'Space Grotesk', sans-serif;
@@ -65,6 +67,7 @@
       display: flex;
       align-items: center;
       gap: 24px;
+      flex-wrap: wrap;
     }
     nav a {
       color: #cbd5e1;
@@ -340,8 +343,8 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      width: 64px;
-      height: 64px;
+      width: 68px;
+      height: 68px;
       border: 1.5px solid #00f5d4;
       border-radius: 8px;
       background: rgba(0, 245, 212, 0.08);
@@ -364,7 +367,7 @@
       margin-bottom: 10px;
     }
     .element-card p {
-      font-size: 14px;
+      font-size: 15px;
       color: #94a3b8;
       margin-bottom: 20px;
     }
@@ -453,7 +456,7 @@
       border: 1px solid rgba(0, 245, 212, 0.3);
       border-radius: 6px;
       color: #ffffff;
-      font-family: 'Noto Sans Georgian', sans-serif;
+      font-family: 'Space Grotesk', 'Noto Sans Georgian', sans-serif;
       font-size: 14px;
       outline: none;
     }
@@ -491,16 +494,16 @@
 <body>
 
   <header>
-    <div class="lab-logo">⚗️ WEB LAB <span>v2.6</span></div>
+    <div class="lab-logo">⚗️ WEB LAB <span>LONDON • v3.0</span></div>
     <div class="nav-right">
       <nav>
-        <a href="#reactor" id="nav-lab">ლაბორატორია</a>
-        <a href="#projects" id="nav-proj">ფორმულები</a>
-        <a href="#contact" id="nav-cont">კონტაქტი</a>
+        <a href="#reactor" id="nav-lab">Laboratory</a>
+        <a href="#projects" id="nav-proj">Formulas</a>
+        <a href="#contact" id="nav-cont">Contact</a>
       </nav>
       <div class="lang-switch">
-        <button class="lang-btn active" id="btn-ka" onclick="setLabLang('ka')">KA</button>
-        <button class="lang-btn" id="btn-en" onclick="setLabLang('en')">EN</button>
+        <button class="lang-btn active" id="btn-en" onclick="setLabLang('en')">EN</button>
+        <button class="lang-btn" id="btn-ka" onclick="setLabLang('ka')">KA</button>
       </div>
     </div>
   </header>
@@ -510,13 +513,13 @@
       <div class="hero-text">
         <div class="status-pill">
           <span class="pulse-dot"></span>
-          <span id="hero-badge">რეაქცია აქტიურია • DIGITAL ALCHEMY</span>
+          <span id="hero-badge">BASED IN LONDON, UK • DIGITAL ALCHEMY</span>
         </div>
-        <h1 id="hero-title">აქ მზადდება საიტები</h1>
-        <p id="hero-desc">ჩვენ ვაერთიანებთ სუფთა კოდს, დახვეწილ დიზაინსა და ინტერაქციულ ანიმაციებს — ვქმნით ცოცხალ ციფრულ პროდუქტებს, რომლებიც მომხმარებელს პირველივე წამიდან იზიდავს.</p>
+        <h1 id="hero-title">Websites Crafted Here</h1>
+        <p id="hero-desc">We fuse clean code, bespoke luxury aesthetics, and interactive motion — engineering living digital experiences in London for brands that want to stand out from the first second.</p>
         <div class="hero-btns">
-          <a href="#projects" class="btn-neon" id="btn-see-proj">ნამუშევრების ნახვა</a>
-          <a href="#reactor" class="btn-ghost" id="btn-try-lab">რეაქციის გაშვება ⚗️</a>
+          <a href="#projects" class="btn-neon" id="btn-see-proj">Explore Formulas</a>
+          <a href="#reactor" class="btn-ghost" id="btn-try-lab">Run Reaction ⚗️</a>
         </div>
       </div>
 
@@ -553,32 +556,32 @@
     <section id="reactor">
       <div class="sec-head">
         <div class="sec-code" id="lab-code">// INTERACTIVE SYNTHESIS LAB</div>
-        <h2 class="sec-title" id="lab-title">ჩვენ ვქმნით საიტებს — სცადე რეაქცია</h2>
+        <h2 class="sec-title" id="lab-title">We Build Websites — Test the Reaction</h2>
       </div>
 
       <div class="reactor-box">
         <div>
-          <p id="lab-inst" style="color:#cbd5e1; font-size:16px;">დაამატე სამივე კომპონენტი რეაქტორში და ნახე, როგორ იბადება თანამედროვე ვებ-გვერდი:</p>
+          <p id="lab-inst" style="color:#cbd5e1; font-size:16px;">Combine all three core elements in the reactor to synthesize a modern, high-converting web experience:</p>
           <div class="reagents-list">
             <button class="reagent-btn" id="r-html" onclick="toggleReagent('html')">
-              <span>[01] HTML5 + არქიტექტურა</span>
-              <span id="st-html">+ დამატება</span>
+              <span id="lbl-r-html">[01] HTML5 + Semantic Architecture</span>
+              <span id="st-html">+ Add</span>
             </button>
             <button class="reagent-btn" id="r-css" onclick="toggleReagent('css')">
-              <span>[02] CSS3 + ვიზუალური ალქიმია</span>
-              <span id="st-css">+ დამატება</span>
+              <span id="lbl-r-css">[02] CSS3 + Visual Alchemy &amp; Motion</span>
+              <span id="st-css">+ Add</span>
             </button>
             <button class="reagent-btn" id="r-js" onclick="toggleReagent('js')">
-              <span>[03] JavaScript + ცოცხალი ექშენი</span>
-              <span id="st-js">+ დამატება</span>
+              <span id="lbl-r-js">[03] JavaScript + Interactive Logic</span>
+              <span id="st-js">+ Add</span>
             </button>
           </div>
         </div>
 
         <div class="reaction-monitor" id="monitorBox">
           <div class="liquid-glow" id="reactorOrb">🧪</div>
-          <h3 id="reactorStatusTitle" style="color:#ffffff; font-size:20px;">რეაქტორი მოლოდინის რეჟიმშია</h3>
-          <p id="reactorStatusDesc" style="color:#94a3b8; font-size:14px; margin-top:6px;">აირჩიე ელემენტები მარცხნივ სინთეზის დასაწყებად.</p>
+          <h3 id="reactorStatusTitle" style="color:#ffffff; font-size:20px;">Reactor on Standby</h3>
+          <p id="reactorStatusDesc" style="color:#94a3b8; font-size:14px; margin-top:6px;">Select elements on the left to start synthesis.</p>
           <div class="formula-log" id="formulaLog">H₂O + 0% CODE</div>
         </div>
       </div>
@@ -586,12 +589,12 @@
 
     <section id="projects">
       <div class="sec-head">
-        <div class="sec-code" id="proj-code">// COMPLETED FORMULAS</div>
-        <h2 class="sec-title" id="proj-title">შექმნილი პროექტები</h2>
+        <div class="sec-code" id="proj-code">// PERIODIC TABLE OF COMPLETED FORMULAS</div>
+        <h2 class="sec-title" id="proj-title">Synthesized Projects</h2>
       </div>
 
       <div class="projects-grid">
-        <!-- პროექტი 1: Aroma Reserve -->
+        <!-- ელემენტი 01: Aroma Reserve -->
         <div class="element-card">
           <div>
             <div class="element-badge">
@@ -599,34 +602,53 @@
               <strong>Ar</strong>
             </div>
             <h3 id="p1-title">Aroma Reserve — Specialty Coffee</h3>
-            <p id="p1-desc">Quiet Luxury სტილის ინტერაქციული ყავის სახლი: ბარისტას გემოს გიდი, ფილტრირებადი კოლექცია, წინასწარი შეკვეთის კალათა, მაგიდის რეზერვაცია, KA/EN რეჟიმი და კაფეს ხმოვანი სცენარი.</p>
+            <p id="p1-desc">Quiet Luxury interactive coffee house: personal taste sommelier, filterable menu, pre-order basket, table booking, bilingual EN/KA mode, and ambient cafe soundscape.</p>
             <div class="tags">
               <span>HTML5</span>
               <span>CSS3 / SVG</span>
               <span>JavaScript</span>
-              <span>Audio FX</span>
+              <span>Web Audio FX</span>
             </div>
           </div>
-          <a href="https://ttmikhanashvili-ship-it.github.io/Cafe/" target="_blank" class="card-link" id="p1-btn">პროექტის გახსნა ↗</a>
+          <a href="https://ttmikhanashvili-ship-it.github.io/Cafe/" target="_blank" class="card-link" id="p1-btn">Launch Project ↗</a>
         </div>
 
-        <!-- პროექტი 2: Flora Boutique -->
+        <!-- ელემენტი 02: Flora Boutique -->
         <div class="element-card">
           <div>
             <div class="element-badge" style="border-color:#00ff87; background:rgba(0,255,135,0.08);">
               <small>02 • SHOP</small>
               <strong>Fl</strong>
             </div>
-            <h3 id="p2-title">Flora Boutique — ყვავილების ატელიე</h3>
-            <p id="p2-desc">სრულეკრანიანი ბოტანიკური ფასადის გრავიურით, ოქროსფერი გვირილების გირლანდებით, ფლორისტის გიდით, ინდივიდუალური თაიგულის კონსტრუქტორითა და მცურავი კალათით.</p>
+            <h3 id="p2-title">Flora Boutique — Botanical Atelier</h3>
+            <p id="p2-desc">Full-screen vintage botanical facade engraving with chamomile garlands, florist mood matcher, bespoke bouquet builder, persistent localStorage basket, and EN/KA switch.</p>
             <div class="tags">
               <span>HTML5</span>
-              <span>CSS3 / SVG Art</span>
-              <span>Interactive Builder</span>
-              <span>KA / EN</span>
+              <span>SVG Engraving</span>
+              <span>Bouquet Builder</span>
+              <span>localStorage</span>
             </div>
           </div>
-          <a href="https://ttmikhanashvili-ship-it.github.io/flowers/" target="_blank" class="card-link" id="p2-btn">პროექტის გახსნა ↗</a>
+          <a href="https://ttmikhanashvili-ship-it.github.io/flowers/" target="_blank" class="card-link" id="p2-btn">Launch Project ↗</a>
+        </div>
+
+        <!-- ელემენტი 03: L'Essence Mayfair -->
+        <div class="element-card">
+          <div>
+            <div class="element-badge" style="border-color:#a78bfa; background:rgba(139,92,246,0.12);">
+              <small>03 • LUXURY</small>
+              <strong>Es</strong>
+            </div>
+            <h3 id="p3-title">L'Essence Mayfair — London Perfumery</h3>
+            <p id="p3-desc">London haute parfumerie experience featuring shimmering gold dust particles, Scent Alchemist consultation, live bottle monogram engraving, handwritten gift cards, and French chanson waltz.</p>
+            <div class="tags">
+              <span>London UK</span>
+              <span>Live Engraving</span>
+              <span>Chanson Audio</span>
+              <span>localStorage</span>
+            </div>
+          </div>
+          <a href="https://ttmikhanashvili-ship-it.github.io/perfume/" target="_blank" class="card-link" id="p3-btn">Launch Project ↗</a>
         </div>
       </div>
     </section>
@@ -634,40 +656,40 @@
     <!-- კომუნიკაციის რეაქტორი -->
     <section id="contact">
       <div class="sec-head">
-        <div class="sec-code">// INITIATE COLLABORATION</div>
-        <h2 class="sec-title" id="cont-title">გაქვს იდეა? ვაქციოთ რეალურ საიტად</h2>
+        <div class="sec-code">// INITIATE COLLABORATION • LONDON, UK</div>
+        <h2 class="sec-title" id="cont-title">Have an Idea? Let’s Synthesize It</h2>
       </div>
 
       <div class="contact-grid">
         <div>
-          <p id="cont-desc" style="color:#cbd5e1; font-size:16px;">აირჩიე სასურველი საკომუნიკაციო არხი ან შეავსე განაცხადი მარჯვნივ — ჩვენი ლაბორატორია მზადაა ახალი ციფრული რეაქციისთვის.</p>
+          <p id="cont-desc" style="color:#cbd5e1; font-size:16px;">Choose your preferred channel or send a direct project brief — our London studio is ready to engineer a bespoke website for your brand.</p>
           <div class="social-pills">
-            <a href="https://wa.me/995555000000" target="_blank" class="social-pill">
-              <span>💬 WhatsApp Direct</span>
+            <a href="https://wa.me/447474611593" target="_blank" class="social-pill">
+              <span>💬 WhatsApp UK Direct</span>
               <span style="color:#00ff87;">ONLINE ↗</span>
             </a>
             <a href="https://instagram.com" target="_blank" class="social-pill">
               <span>📸 Instagram Studio</span>
-              <span style="color:#00f5d4;">@weblab ↗</span>
+              <span style="color:#00f5d4;">@weblab.london ↗</span>
             </a>
             <a href="https://github.com/ttmikhanashvili-ship-it" target="_blank" class="social-pill">
               <span>💻 GitHub Repositories</span>
-              <span style="color:#c4b5fd;">CODE ↗</span>
+              <span style="color:#c4b5fd;">SOURCE ↗</span>
             </a>
           </div>
         </div>
 
         <div class="lab-form">
-          <input type="text" id="leadName" placeholder="თქვენი სახელი / კომპანია...">
+          <input type="text" id="leadName" placeholder="Your Name / Brand...">
           <select id="leadType">
-            <option value="landing">სავიზიტო / ლენდინგ გვერდი</option>
-            <option value="shop">ონლაინ მაღაზია / კატალოგი</option>
-            <option value="cafe">კაფე / რესტორანი / ბუტიკი</option>
-            <option value="custom">ინდივიდუალური ვებ-პროექტი</option>
+            <option value="landing">Landing Page / Personal Brand</option>
+            <option value="shop">E-Commerce / Boutique Store</option>
+            <option value="cafe">Cafe / Restaurant / Hospitality</option>
+            <option value="custom">Custom Interactive Web App</option>
           </select>
-          <input type="text" id="leadContact" placeholder="ტელეფონი ან ელფოსტა...">
-          <textarea id="leadNote" rows="2" placeholder="მოკლედ აღწერეთ თქვენი იდეა..."></textarea>
-          <button class="btn-neon" onclick="sendLabSignal()" id="sendSignalBtn">სიგნალის გაგზავნა ⚡</button>
+          <input type="text" id="leadContact" placeholder="Phone (+44...) or Email...">
+          <textarea id="leadNote" rows="2" placeholder="Briefly describe your vision..."></textarea>
+          <button class="btn-neon" onclick="sendLabSignal()" id="sendSignalBtn">Transmit Signal ⚡</button>
           <div class="signal-status" id="signalStatus"></div>
         </div>
       </div>
@@ -675,11 +697,11 @@
   </div>
 
   <footer>
-    <p>© 2026 WEB LAB — <span id="foot-txt">აქ მზადდება თანამედროვე საიტები</span></p>
+    <p>© 2026 WEB LAB LONDON — <span id="foot-txt">Bespoke Websites Crafted Here • United Kingdom</span></p>
   </footer>
 
   <script>
-    let labLang = 'ka';
+    let labLang = 'en';
     const reagents = { html: false, css: false, js: false };
 
     function toggleReagent(key) {
@@ -735,7 +757,10 @@
 
     function sendLabSignal() {
       const name = document.getElementById('leadName').value.trim();
+      const typeEl = document.getElementById('leadType');
+      const projectType = typeEl.options[typeEl.selectedIndex].text;
       const contact = document.getElementById('leadContact').value.trim();
+      const note = document.getElementById('leadNote').value.trim();
       const status = document.getElementById('signalStatus');
 
       if (!name || !contact) {
@@ -746,19 +771,19 @@
         return;
       }
 
+      const text = `Hello WEB LAB! I would like to discuss a website project:%0A• Name: ${name}%0A• Type: ${projectType}%0A• Contact: ${contact}%0A• Idea: ${note}`;
+      window.open(`https://wa.me/447474611593?text=${text}`, '_blank');
+
       status.style.color = '#00ff87';
       status.innerText = labLang === 'en'
-        ? `✔ Signal received, ${name}! We will contact you shortly.`
-        : `✔ სიგნალი მიღებულია, ${name}! მალე დაგიკავშირდებით.`;
-      document.getElementById('leadName').value = '';
-      document.getElementById('leadContact').value = '';
-      document.getElementById('leadNote').value = '';
+        ? `✔ Signal transmitted, ${name}! Opening WhatsApp...`
+        : `✔ სიგნალი გაიგზავნა, ${name}! იხსნება WhatsApp...`;
     }
 
     function setLabLang(lang) {
       labLang = lang;
-      document.getElementById('btn-ka').classList.toggle('active', lang === 'ka');
       document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-ka').classList.toggle('active', lang === 'ka');
       document.getElementById('signalStatus').innerText = '';
 
       const typeSel = document.getElementById('leadType');
@@ -766,57 +791,69 @@
         document.getElementById('nav-lab').innerText = 'Laboratory';
         document.getElementById('nav-proj').innerText = 'Formulas';
         document.getElementById('nav-cont').innerText = 'Contact';
-        document.getElementById('hero-badge').innerText = 'REACTION ACTIVE • DIGITAL ALCHEMY';
+        document.getElementById('hero-badge').innerText = 'BASED IN LONDON, UK • DIGITAL ALCHEMY';
         document.getElementById('hero-title').innerText = 'Websites Crafted Here';
-        document.getElementById('hero-desc').innerText = 'We fuse clean code, refined aesthetics, and interactive motion — engineering living digital experiences that captivate from the first second.';
-        document.getElementById('btn-see-proj').innerText = 'Explore Projects';
+        document.getElementById('hero-desc').innerText = 'We fuse clean code, bespoke luxury aesthetics, and interactive motion — engineering living digital experiences in London for brands that want to stand out from the first second.';
+        document.getElementById('btn-see-proj').innerText = 'Explore Formulas';
         document.getElementById('btn-try-lab').innerText = 'Run Reaction ⚗️';
         document.getElementById('lab-title').innerText = 'We Build Websites — Test the Reaction';
-        document.getElementById('lab-inst').innerText = 'Combine all three elements in the reactor to synthesize a modern web experience:';
+        document.getElementById('lab-inst').innerText = 'Combine all three core elements in the reactor to synthesize a modern, high-converting web experience:';
+        document.getElementById('lbl-r-html').innerText = '[01] HTML5 + Semantic Architecture';
+        document.getElementById('lbl-r-css').innerText = '[02] CSS3 + Visual Alchemy & Motion';
+        document.getElementById('lbl-r-js').innerText = '[03] JavaScript + Interactive Logic';
         document.getElementById('proj-title').innerText = 'Synthesized Projects';
-        document.getElementById('p1-desc').innerText = 'Quiet Luxury interactive coffee house: personal taste sommelier, filterable menu, pre-order cart, table booking, KA/EN mode, and cafe soundscape.';
+        document.getElementById('p1-desc').innerText = 'Quiet Luxury interactive coffee house: personal taste sommelier, filterable menu, pre-order basket, table booking, bilingual EN/KA mode, and ambient cafe soundscape.';
         document.getElementById('p1-btn').innerText = 'Launch Project ↗';
         document.getElementById('p2-title').innerText = 'Flora Boutique — Botanical Atelier';
-        document.getElementById('p2-desc').innerText = 'Full-screen vintage botanical facade engraving with chamomile garlands, florist mood guide, custom bouquet builder, and sliding basket.';
+        document.getElementById('p2-desc').innerText = 'Full-screen vintage botanical facade engraving with chamomile garlands, florist mood matcher, bespoke bouquet builder, persistent localStorage basket, and EN/KA switch.';
         document.getElementById('p2-btn').innerText = 'Launch Project ↗';
+        document.getElementById('p3-title').innerText = "L'Essence Mayfair — London Perfumery";
+        document.getElementById('p3-desc').innerText = 'London haute parfumerie experience featuring shimmering gold dust particles, Scent Alchemist consultation, live bottle monogram engraving, handwritten gift cards, and French chanson waltz.';
+        document.getElementById('p3-btn').innerText = 'Launch Project ↗';
         document.getElementById('cont-title').innerText = 'Have an Idea? Let’s Synthesize It';
-        document.getElementById('cont-desc').innerText = 'Choose your preferred channel or send a direct brief — our lab is ready for a new digital reaction.';
-        document.getElementById('leadName').placeholder = 'Your name / brand...';
-        document.getElementById('leadContact').placeholder = 'Phone or email...';
-        document.getElementById('leadNote').placeholder = 'Briefly describe your project...';
+        document.getElementById('cont-desc').innerText = 'Choose your preferred channel or send a direct project brief — our London studio is ready to engineer a bespoke website for your brand.';
+        document.getElementById('leadName').placeholder = 'Your Name / Brand...';
+        document.getElementById('leadContact').placeholder = 'Phone (+44...) or Email...';
+        document.getElementById('leadNote').placeholder = 'Briefly describe your vision...';
         document.getElementById('sendSignalBtn').innerText = 'Transmit Signal ⚡';
-        document.getElementById('foot-txt').innerText = 'Modern Websites Crafted Here';
-        typeSel.options[0].text = 'Landing Page / Portfolio';
-        typeSel.options[1].text = 'Online Store / Catalog';
-        typeSel.options[2].text = 'Cafe / Restaurant / Boutique';
-        typeSel.options[3].text = 'Custom Web Application';
+        document.getElementById('foot-txt').innerText = 'Bespoke Websites Crafted Here • United Kingdom';
+        typeSel.options[0].text = 'Landing Page / Personal Brand';
+        typeSel.options[1].text = 'E-Commerce / Boutique Store';
+        typeSel.options[2].text = 'Cafe / Restaurant / Hospitality';
+        typeSel.options[3].text = 'Custom Interactive Web App';
       } else {
         document.getElementById('nav-lab').innerText = 'ლაბორატორია';
         document.getElementById('nav-proj').innerText = 'ფორმულები';
         document.getElementById('nav-cont').innerText = 'კონტაქტი';
-        document.getElementById('hero-badge').innerText = 'რეაქცია აქტიურია • DIGITAL ALCHEMY';
+        document.getElementById('hero-badge').innerText = 'LONDON, UK • DIGITAL ALCHEMY';
         document.getElementById('hero-title').innerText = 'აქ მზადდება საიტები';
-        document.getElementById('hero-desc').innerText = 'ჩვენ ვაერთიანებთ სუფთა კოდს, დახვეწილ დიზაინსა და ინტერაქციულ ანიმაციებს — ვქმნით ცოცხალ ციფრულ პროდუქტებს, რომლებიც მომხმარებელს პირველივე წამიდან იზიდავს.';
-        document.getElementById('btn-see-proj').innerText = 'ნამუშევრების ნახვა';
+        document.getElementById('hero-desc').innerText = 'ჩვენ ვაერთიანებთ სუფთა კოდს, დახვეწილ დიზაინსა და ინტერაქციულ ანიმაციებს — ვქმნით ცოცხალ ციფრულ პროდუქტებს ლონდონში ბრენდებისთვის, რომლებსაც გამორჩეულობა სურთ.';
+        document.getElementById('btn-see-proj').innerText = 'ფორმულების ნახვა';
         document.getElementById('btn-try-lab').innerText = 'რეაქციის გაშვება ⚗️';
         document.getElementById('lab-title').innerText = 'ჩვენ ვქმნით საიტებს — სცადე რეაქცია';
         document.getElementById('lab-inst').innerText = 'დაამატე სამივე კომპონენტი რეაქტორში და ნახე, როგორ იბადება თანამედროვე ვებ-გვერდი:';
+        document.getElementById('lbl-r-html').innerText = '[01] HTML5 + არქიტექტურა';
+        document.getElementById('lbl-r-css').innerText = '[02] CSS3 + ვიზუალური ალქიმია';
+        document.getElementById('lbl-r-js').innerText = '[03] JavaScript + ცოცხალი ექშენი';
         document.getElementById('proj-title').innerText = 'შექმნილი პროექტები';
-        document.getElementById('p1-desc').innerText = 'Quiet Luxury სტილის ინტერაქციული ყავის სახლი: ბარისტას გემოს გიდი, ფილტრირებადი კოლექცია, წინასწარი შეკვეთის კალათა, მაგიდის რეზერვაცია, KA/EN რეჟიმი და კაფეს ხმოვანი სცენარი.';
+        document.getElementById('p1-desc').innerText = 'Quiet Luxury სტილის ინტერაქციული ყავის სახლი: ბარისტას გემოს გიდი, ფილტრირებადი კოლექცია, კალათა, მაგიდის რეზერვაცია, EN/KA რეჟიმი და კაფეს ხმოვანი სცენარი.';
         document.getElementById('p1-btn').innerText = 'პროექტის გახსნა ↗';
         document.getElementById('p2-title').innerText = 'Flora Boutique — ყვავილების ატელიე';
-        document.getElementById('p2-desc').innerText = 'სრულეკრანიანი ბოტანიკური ფასადის გრავიურით, ოქროსფერი გვირილების გირლანდებით, ფლორისტის გიდით, ინდივიდუალური თაიგულის კონსტრუქტორითა და მცურავი კალათით.';
+        document.getElementById('p2-desc').innerText = 'სრულეკრანიანი ბოტანიკური ფასადის გრავიურით, გვირილების გირლანდებით, ფლორისტის გიდით, თაიგულის კონსტრუქტორითა და მუდმივი კალათით.';
         document.getElementById('p2-btn').innerText = 'პროექტის გახსნა ↗';
+        document.getElementById('p3-title').innerText = "L'Essence Mayfair — ლონდონის პარფიუმერია";
+        document.getElementById('p3-desc').innerText = 'ნიშური პარფიუმერიის ბუტიკი ოქროსფერი მტვრის ნაწილაკებით, სურნელის ალქიმიკოსით, ფლაკონზე გრავირებით, ხელნაწერი სასაჩუქრე ბარათითა და ფრანგული ვალსით.';
+        document.getElementById('p3-btn').innerText = 'პროექტის გახსნა ↗';
         document.getElementById('cont-title').innerText = 'გაქვს იდეა? ვაქციოთ რეალურ საიტად';
         document.getElementById('cont-desc').innerText = 'აირჩიე სასურველი საკომუნიკაციო არხი ან შეავსე განაცხადი მარჯვნივ — ჩვენი ლაბორატორია მზადაა ახალი ციფრული რეაქციისთვის.';
-        document.getElementById('leadName').placeholder = 'თქვენი სახელი / კომპანია...';
-        document.getElementById('leadContact').placeholder = 'ტელეფონი ან ელფოსტა...';
+        document.getElementById('leadName').placeholder = 'თქვენი სახელი / ბრენდი...';
+        document.getElementById('leadContact').placeholder = 'ტელეფონი (+44...) ან ელფოსტა...';
         document.getElementById('leadNote').placeholder = 'მოკლედ აღწერეთ თქვენი იდეა...';
         document.getElementById('sendSignalBtn').innerText = 'სიგნალის გაგზავნა ⚡';
-        document.getElementById('foot-txt').innerText = 'აქ მზადდება თანამედროვე საიტები';
+        document.getElementById('foot-txt').innerText = 'აქ მზადდება თანამედროვე საიტები • ლონდონი, დიდი ბრიტანეთი';
         typeSel.options[0].text = 'სავიზიტო / ლენდინგ გვერდი';
-        typeSel.options[1].text = 'ონლაინ მაღაზია / კატალოგი';
-        typeSel.options[2].text = 'კაფე / რესტორანი / ბუტიკი';
+        typeSel.options[1].text = 'ონლაინ მაღაზია / ბუტიკი';
+        typeSel.options[2].text = 'კაფე / რესტორანი';
         typeSel.options[3].text = 'ინდივიდუალური ვებ-პროექტი';
       }
 
